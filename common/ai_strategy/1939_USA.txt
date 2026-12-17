@@ -1,0 +1,195 @@
+## These strategies only work in historical industry setup - intended to push USA to produce specific ships and not just spam CLs for example ##
+
+USA_1939_production_trim = {
+	allowed = {
+		tag = USA
+	}
+	enable = {
+		has_completed_focus = USA_wartime_industry
+		has_war = yes
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {		#don't overproduce INF equip so much
+		type = equipment_production_factor
+		id = infantry
+		value = -60
+	}
+	ai_strategy = {
+		type = equipment_production_factor
+		id = artillery
+		value = 30
+	}
+	ai_strategy = {
+		type = equipment_variant_production_factor
+		id = support_equipment
+		value = 40
+	}
+	
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = artillery_equipment
+		value = 12
+	}
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = anti_tank_equipment
+		value = 7
+	}
+	ai_strategy = {		#for other countries
+		type = equipment_production_min_factories_archetype
+		id = anti_air_equipment
+		value = 3
+	}
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = train
+		value = 2
+	}
+	ai_strategy = {		#due to buffs only few dockyards are needed for 1/day
+		type = equipment_production_min_factories
+		id = convoy
+		value = 8
+	}
+	
+	ai_strategy = {
+		type = air_factory_balance
+		value = 20
+	}
+	ai_strategy = {	#note: it adds up with EHAI strategies (3)
+		type = equipment_production_min_factories
+		id = air_transport
+		value = 2
+	}
+}
+
+USA_1939_production_trim_lar = {
+	allowed = {
+		tag = USA
+		has_dlc = "La Resistance"
+	}
+	enable = {
+		has_global_flag = improvedaimod_active	#vanilla templates don't use many armored cars
+		has_completed_focus = USA_wartime_industry
+		has_war = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = armored_car_equipment
+		value = 3
+	}
+}
+
+#Navy
+
+USA_1939_build_dockyards = {			#AI builds very few dockyards only
+	allowed = { 
+		tag = USA
+	}
+	enable = {
+		has_global_flag = industry_historical_setting		#historical industry option selected
+		NOT = { has_global_flag = improvedaimod_active }	#EHAI has USA_lets_do_a_navy_war
+		any_enemy_country = {
+			is_major = yes
+		}
+		num_of_military_factories > 80	#some factories first
+		dockyard < 105
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {	
+		type = building_target
+		id = dockyard
+		value = 105
+	}
+}
+
+USA_1939_navy_production_minimums = {
+	allowed = {
+		tag = USA
+	}
+	enable = {
+		has_completed_focus = USA_wartime_industry
+		dockyard > 65
+		has_war = yes
+	}
+
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = ship_hull_submarine
+		value = 3
+	}
+}
+
+USA_1939_produce_carriers = {
+	allowed = {
+		tag = USA
+	}
+	enable = {
+		has_completed_focus = USA_wartime_industry
+		has_navy_size = {	#historically US had 111 CVs! 24 Fleet, 9 converted, 78 escort
+			unit = carrier
+			size < 40		#note: the ingame US taskforces can't really take up more than 40 carriers
+		}
+		has_navy_size = {	#if we somehow lost too many
+			unit = destroyer
+			size > 120
+		}
+		dockyard > 80
+		has_war = yes
+	}
+
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_carrier
+		value = 40
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_carrier_light
+		value = 250
+	}
+	ai_strategy = {		#stop spamming these 
+		type = role_ratio
+		id = naval_cruiser_light
+		value = -40
+	}
+}
+
+USA_1939_produce_battleships = {
+	allowed = {
+		tag = USA
+	}
+	enable = {
+		has_completed_focus = USA_wartime_industry
+		has_navy_size = {		#historically 25 BBs (15 old, 10 new)
+			unit = battleship
+			size < 20
+		}
+		has_navy_size = {	#if we somehow lost too many
+			unit = destroyer
+			size > 120
+		}
+		dockyard > 70
+		has_war = yes
+	}
+
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bb
+		value = 60
+	}
+	ai_strategy = {		#stop spamming these 
+		type = role_ratio
+		id = naval_screen
+		value = -50
+	}
+}

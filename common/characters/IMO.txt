@@ -1,0 +1,25 @@
+characters = {
+
+
+	IMO_muhammad_khalili = {
+
+		name = IMO_muhammad_khalili
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IMO/portrait_Muhammad_Khalili.dds"
+			}
+		}
+
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+			expire = "1954.1.1.1"
+			id = -1
+		}
+
+	}
+
+	
+
+}

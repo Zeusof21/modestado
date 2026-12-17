@@ -1,0 +1,21 @@
+# Croatia should have lowered cost to avoid bugs
+
+peace_action_modifiers = {
+
+    CRO_relieve = {
+        category = is_core
+        peace_action_type = { take_states }
+        enable = {
+            ROOT = {
+                tag = CRO
+            }
+            FROM.FROM.FROM= {
+                    OR = {
+			is_core_of = CRO
+			is_claimed_by = CRO
+                    }
+            }
+        }
+        cost_multiplier = 0.4
+    }
+}

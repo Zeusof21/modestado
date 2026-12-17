@@ -1,0 +1,78 @@
+﻿add_namespace = mexicofix
+# Remove the embargo automatically after MEX compensates the countries (since the events themselves are outdated and not use embargo mechanic)
+country_event = {
+	id = mexicofix.1
+	title = mexicofix.1.t
+	desc = mexicofix.1.d
+	picture = GFX_report_event_bunker_01
+	
+	trigger = {
+		has_start_date > 1939.01.01
+		has_dlc = "By Blood Alone"
+		MEX = {
+			has_completed_focus = MEX_focus_compensation
+		}
+		OR = {
+			USA = {
+				NOT = { has_opinion_modifier = embargo }
+			}
+			ENG = {
+				NOT = { has_opinion_modifier = embargo }
+			}
+		}
+	}
+	mean_time_to_happen = {
+		days = 15
+	}
+	fire_only_once = yes
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				USA = {
+					NOT = { has_opinion_modifier = embargo }
+				}
+			}
+			USA = {
+				diplomatic_relation = {
+					country = MEX
+					relation = embargo
+					active = no
+				}
+				remove_opinion_modifier = {
+					target = MEX
+					modifier = embargo
+				}
+				remove_opinion_modifier = {
+					target = MEX
+					modifier = sanctions
+				}
+			}
+		}
+		if = {
+			limit = {
+				ENG = {
+					NOT = { has_opinion_modifier = embargo }
+				}
+			}
+			ENG = {
+				diplomatic_relation = {
+					country = MEX
+					relation = embargo
+					active = no
+				}
+				remove_opinion_modifier = {
+					target = MEX
+					modifier = embargo
+				}
+				remove_opinion_modifier = {
+					target = MEX
+					modifier = sanctions
+				}
+			}
+		}
+	}
+	option = {
+		name = mexicofix.1.a	#dummy option
+	}
+}

@@ -1,0 +1,429 @@
+﻿#Sometimes the Soviets are about to lose, meanwhile the Allies make Germany surrender, but Yalta was triggered earlier. Soviets won't have enough VP to take the agreed lands from Germany. This event hands the German states to the soviets that were agreed at Yalta.
+
+add_namespace = sovgerocc
+
+country_event = { #English-controlled to Soviets
+	id = sovgerocc.1
+	title = sovgerocc.1.t
+	desc = sovgerocc.1.d
+	picture = GFX_report_event_soviet_army_greeted
+
+	fire_only_once = yes
+
+	trigger = {
+		TAG = ENG
+		has_global_flag = yalta_agreed_flag
+		OR = {
+			AND = {
+				OR = {
+					60 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					61 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					62 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					64 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					65 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					4 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					975 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				OR = {
+					NOT = { 60 = { is_owned_by = GER } }
+					NOT = { 61 = { is_owned_by = GER } }
+					NOT = { 62 = { is_owned_by = GER } }
+					NOT = { 64 = { is_owned_by = GER } }
+					NOT = { 65 = { is_owned_by = GER } }
+					NOT = { 4 = { is_owned_by = GER } }
+					NOT = { 975 = { is_owned_by = GER } }
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = { 
+		days = 1
+	}
+
+	option = {
+		name = usgerocc.1.a #intentional, no need for a new loc
+
+		SOV = {
+			if = {
+				limit = {
+					60 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 60
+			}
+			if = {
+				limit = {
+					61 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 61
+			}
+			if = {
+				limit = {
+					62 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 62
+			}
+			if = {
+				limit = {
+					64 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 64
+			}
+			if = {
+				limit = {
+					65 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 65
+			}
+			if = {
+				limit = {
+					4 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 4
+			}
+			if = {
+				limit = {
+					975 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 975
+			}
+			hidden_effect = {
+				SOV = { country_event = { id = sovgerocc.3 hours = 2 } }
+			}
+		}
+	}
+}
+
+country_event = { #English-controlled to Soviets
+	id = sovgerocc.2
+	title = sovgerocc.1.t #intentional, no need for a new loc
+	desc = sovgerocc.1.d #intentional, no need for a new loc
+	picture = GFX_report_event_soviet_army_greeted
+
+	fire_only_once = yes
+
+	trigger = {
+		TAG = USA
+		has_global_flag = yalta_agreed_flag
+		OR = {
+			AND = {
+				OR = {
+					60 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+					61 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+					62 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+					64 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+					65 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+					4 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+					975 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+				}
+				OR = {
+					NOT = { 60 = { is_owned_by = GER } }
+					NOT = { 61 = { is_owned_by = GER } }
+					NOT = { 62 = { is_owned_by = GER } }
+					NOT = { 64 = { is_owned_by = GER } }
+					NOT = { 65 = { is_owned_by = GER } }
+					NOT = { 4 = { is_owned_by = GER } }
+					NOT = { 975 = { is_owned_by = GER } }
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = { 
+		days = 1
+	}
+
+	option = {
+		name = usgerocc.1.a #intentional, no need for a new loc
+
+		SOV = {
+			if = {
+				limit = {
+					60 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+				}
+				transfer_state = 60
+			}
+			if = {
+				limit = {
+					61 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+				}
+				transfer_state = 61
+			}
+			if = {
+				limit = {
+					62 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+				}
+				transfer_state = 62
+			}
+			if = {
+				limit = {
+					64 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+				}
+				transfer_state = 64
+			}
+			if = {
+				limit = {
+					65 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+				}
+				transfer_state = 65
+			}
+			if = {
+				limit = {
+					4 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+				}
+				transfer_state = 4
+			}
+			if = {
+				limit = {
+					975 = {
+						OR = {
+							is_owned_by = USA
+							owner = { is_subject_of = USA }
+						}
+					}
+				}
+				transfer_state = 975
+			}
+			hidden_effect = {
+				SOV = { country_event = { id = sovgerocc.3 hours = 2 } }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = sovgerocc.3
+	title = sovgerocc.3.t
+	desc = sovgerocc.3.d
+	picture = GFX_report_event_soviet_army_greeted
+
+	is_triggered_only = yes
+
+	option = {
+		name = usgerocc.2.a #intentional, no need for a new loc
+		random_other_country = {
+			limit = { original_tag = GER is_puppet_of = SOV }
+			save_event_target_as = sov_zone
+		}
+		if = {
+			limit = {
+				any_country_with_original_tag = {
+					original_tag_to_check = GER
+					is_puppet_of = SOV # Check if the Soviet occupoation zone already exists (just on less states)
+				}
+			}
+			every_state = {
+				limit = {
+					AND = {
+						is_owned_by = SOV
+						OR = {
+							is_core_of = GER
+							is_core_of = AUS
+						}
+						NOT = { 
+							OR = {
+								state = 5
+								state = 63
+								state = 67
+								state = 68
+								state = 72
+								state = 85
+								state = 86
+								state = 87
+								state = 98
+								state = 188
+								state = 762
+								state = 763
+								state = 807
+							}
+						}
+					}
+				}
+				event_target:sov_zone = { transfer_state = PREV }
+			}
+			event_target:sov_zone = {
+				set_cosmetic_tag = GER_provisional_gvt
+			}
+		}
+		else = {
+			create_dynamic_country = {
+				original_tag = GER
+				save_event_target_as = sov_zone
+				every_state = {
+					limit = {
+						AND = {
+							is_owned_by = SOV
+							OR = {
+								is_core_of = GER
+								is_core_of = AUS
+							}
+							NOT = { 
+								OR = {
+									state = 5
+									state = 63
+									state = 67
+									state = 68
+									state = 72
+									state = 85
+									state = 86
+									state = 87
+									state = 98
+									state = 188
+									state = 762
+									state = 763
+									state = 807
+								}
+							}
+						}
+					}
+					event_target:sov_zone = { transfer_state = PREV }
+				}
+				SOV = {
+					puppet = event_target:sov_zone
+					set_autonomy = { 
+						target = event_target:sov_zone 
+						autonomy_state = autonomy_supervised_state
+					}
+				}
+				event_target:sov_zone = {
+					set_cosmetic_tag = GER_provisional_gvt
+				}
+			}
+		}
+	}
+}

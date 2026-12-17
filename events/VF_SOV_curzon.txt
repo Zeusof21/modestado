@@ -1,0 +1,102 @@
+﻿#If Poland remains independent but Soviets took their intended western territories, this event will return those
+
+add_namespace = sovcurzon
+
+country_event = {
+	id = sovcurzon.1
+	title = sovcurzon.1.t
+	desc = sovcurzon.1.d
+	picture = GFX_report_event_polish_army
+
+	fire_only_once = yes
+
+	trigger = {
+		TAG = SOV
+		has_global_flag = yalta_agreed_flag
+		POL = {
+			exists = yes
+			NOT = { is_subject_of = ROOT }
+			NOT = { has_war_with = ROOT }
+		}
+		OR = {
+			AND = {
+				OR = {
+					63 = { is_owned_by = SOV }
+					66 = { is_owned_by = SOV }
+					67 = { is_owned_by = SOV }
+					68 = { is_owned_by = SOV }
+					85 = { is_owned_by = SOV }
+					86 = { is_owned_by = SOV }
+					88 = { is_owned_by = SOV }
+					762 = { is_owned_by = SOV }
+					807 = { is_owned_by = SOV }
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = { 
+		days = 1
+	}
+
+	option = {
+		name = sovcurzon.1.a
+
+		POL = {
+			if = {
+				limit = {
+					63 = { is_owned_by = SOV }
+				}
+				transfer_state = 63
+			}
+			if = {
+				limit = {
+					66 = { is_owned_by = SOV }
+				}
+				transfer_state = 66
+			}
+			if = {
+				limit = {
+					67 = { is_owned_by = SOV }
+				}
+				transfer_state = 67
+			}
+			if = {
+				limit = {
+					68 = { is_owned_by = SOV }
+				}
+				transfer_state = 68
+			}
+			if = {
+				limit = {
+					85 = { is_owned_by = SOV }
+				}
+				transfer_state = 85
+			}
+			if = {
+				limit = {
+					86 = { is_owned_by = SOV }
+				}
+				transfer_state = 86
+			}
+			if = {
+				limit = {
+					88 = { is_owned_by = SOV }
+				}
+				transfer_state = 88
+			}
+			if = {
+				limit = {
+					762 = { is_owned_by = SOV }
+				}
+				transfer_state = 762
+			}
+			if = {
+				limit = {
+					807 = { is_owned_by = SOV }
+				}
+				transfer_state = 807
+			}
+		}
+	}
+}

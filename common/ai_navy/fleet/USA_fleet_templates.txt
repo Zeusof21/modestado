@@ -1,0 +1,73 @@
+USA_dominance_fleet_1 = {
+	required_taskforces = {
+		USA_StrikeForce_1 = 2
+		USA_PatrolReconForce_1 = 5
+		USA_NavalInvasionSupport_1 = 2
+	}	
+	optional_taskforces = {
+		USA_PatrolDominanceForce_1 = 2
+		USA_PatrolReconForce_1 = 2
+		USA_fast_cv_strike_force = 3
+	}
+}
+
+USA_dominance_fleet_2 = {
+	required_taskforces = {
+		USA_StrikeForce_1 = 1
+		USA_PatrolReconForce_1 = 3
+	}	
+	optional_taskforces = {
+		USA_PatrolReconForce_1 = 5
+		USA_PatrolDominanceForce_1 = 2
+		USA_NavalInvasionSupport_1 = 2
+		USA_fast_cv_strike_force = 3
+	}
+}
+
+USA_raiding_fleet_1 = {
+	required_taskforces = {
+		USA_ConvoyRaiding_1 = 5
+	}	
+	optional_taskforces = {
+		USA_ConvoyRaiding_1 = 3
+	}
+}
+
+USA_raiding_fleet_2 = {	
+	optional_taskforces = {
+		USA_ConvoyRaiding_1 = 8
+	}
+}
+
+USA_raiding_fleet_3 = {
+	optional_taskforces = {
+		USA_ConvoyRaiding_1 = 8
+	}
+}
+
+USA_surface_raiding_fleet = {
+	required_taskforces = {
+		USA_convoy_raiding_cv_surface = 1
+	}	
+	optional_taskforces = {
+		USA_convoy_raiding_cv_surface = 2
+		USA_ConvoySurfaceRaiding_1 = 1
+	}
+}
+
+USA_escort_fleet_1 = {
+	required_taskforces = {
+		USA_ConvoyEscort_1 = 6
+	}
+	optional_taskforces = {
+		USA_ConvoyEscort_1 = 4
+		USA_ConvoyEscort_cv_2 = 4
+	}
+}
+
+USA_minelaying_fleet_4 = {
+	optional_taskforces = {
+		USA_MineLaying_1 = 1
+		USA_MineLaying_2_sub = 1
+	}
+}

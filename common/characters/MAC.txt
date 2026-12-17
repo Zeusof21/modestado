@@ -1,0 +1,51 @@
+characters = {
+	MAC_ivan_mihajlov = {
+		name = "Ivan Mihajlov"
+		portraits = {
+			civilian={
+				large = "gfx/leaders/MAC/MAC_ivan_mihajlov.png"
+			}
+		}
+		country_leader = {
+			ideology=oligarchism
+			expire="1990.9.5.1"
+			id=-1
+		}
+		country_leader = {
+			ideology=fascism_ideology
+			expire="1990.9.5.1"
+			id=-1
+		}
+		corps_commander = {
+			desc = MAC_ivan_mihajlov_leader_desc
+			traits = { trickster guerilla_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	MAC_metodi_shatorov = {
+		name = "Metodi Shatorov"
+		portraits = {
+			civilian={
+				large = "gfx/leaders/MAC/portrait_MAC_Metodi_Shatorov.dds"
+			}
+		}
+		country_leader = {
+			ideology=marxism
+			expire="1965.1.1.1"
+			id=-1
+		}
+		corps_commander = {
+			desc = MAC_ivan_mihajlov_leader_desc
+			traits = { trickster guerilla_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+}

@@ -1,0 +1,112 @@
+
+peace_ai_desires = {
+
+    # Always take the Mura territory first
+    HUN_mura1 = {
+        peace_action_type = take_states
+        enable = {
+           tag = HUN
+            FROM.FROM.FROM = {
+                state = 1100
+            }
+        }
+        ai_desire = 350
+    }
+    HUN_mura2 = {
+        peace_action_type = take_states
+        enable = {
+           tag = HUN
+            FROM.FROM.FROM = {
+                state = 1099
+            }
+        }
+        ai_desire = 300
+    }
+
+    # Always take Vojvodina
+    HUN_vojvodina = {
+        peace_action_type = take_states
+        enable = {
+           tag = HUN
+            FROM.FROM.FROM = {
+                state = 45
+            }
+        }
+        ai_desire = 250
+    }
+
+    # Try to get West Banat
+    HUN_banat = {
+        peace_action_type = take_states
+        enable = {
+            FROM.FROM.FROM = {
+                state = 764
+            }
+            ROOT = {  original_tag = HUN  }
+        }
+        ai_desire = 50
+    }
+
+    # dont take anything but Vojvodina
+    HUN_yugo_claims = {
+        peace_action_type = { take_states puppet liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+           is_in_faction_with = GER
+           GER = { has_war_with = YUG }
+           ROOT = { tag = HUN }
+           ROOT.FROM.FROM.FROM = {
+                OR = {
+                    state = 102
+                    state = 103
+                    state = 104
+                    state = 105
+                    state = 106
+                    state = 107
+                    state = 108
+                    state = 109
+                    state = 163
+                    state = 736
+                    state = 802
+                    state = 803
+                    state = 804
+                    state = 852
+                    state = 853
+                    state = 970
+                    state = 1102
+                    state = 1104
+                    state = 1105
+                    state = 1106
+                    state = 1107
+                    state = 1108
+                    state = 1109
+                    state = 1110
+                    state = 1111
+                    state = 1112
+                    state = 1113
+                    state = 1114
+                    state = 1115
+                    state = 1116
+                    state = 1117
+                    state = 1118
+                    state = 1119
+                    state = 1120
+                    state = 1121
+                    state = 1122
+                    state = 1123
+                    state = 1124
+                    state = 1125
+                    state = 1126
+                    state = 1127
+                    state = 1128
+                }
+            }
+        }
+        ai_desire = -250
+    }
+}

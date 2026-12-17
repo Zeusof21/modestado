@@ -1,0 +1,355 @@
+﻿#Germany will get an event when the italian CW happens to occupy the Italian-occupied Balkans + seize South Tirol ( Bulgaria will get Central Macedonia by on_actions )
+add_namespace = itcwger
+add_namespace = itcweng
+add_namespace = itcweth
+
+country_event = {
+	id = itcwger.1
+	title = itcwger.1.t
+	desc = itcwger.1.d
+	picture = GFX_report_event_ITA_italian_civil_war
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = itcwger.1.a
+		ITA = {
+			every_controlled_state = {
+				limit = {
+					AND = {
+						is_core_of = CRO
+						NOT = { state = 163 }
+						NOT = { state = 852 }
+						NOT = { state = 1100 }
+						NOT = { state = 1101 }
+						NOT = { state = 1102 }
+						NOT = { state = 1103 }
+						NOT = { state = 1107 }
+						NOT = { state = 1108 }
+					}
+				}
+				transfer_state_to = CRO
+				set_state_controller_to = CRO
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = ALB
+						is_core_of = MNT
+						is_core_of = GRE
+						is_core_of = BUL
+						is_core_of = LBA
+						is_core_of = ETH
+						is_core_of = TUR
+						state = 1104
+						state = 1105
+						state = 1106
+						state = 853
+						state = 550
+						state = 908
+						state = 268
+						state = 269
+						state = 177
+						state = 116
+					}
+				}
+				remove_claim_by = ITA
+			}
+			every_controlled_state = {
+				limit = {
+					AND = {
+						is_owned_and_controlled_by = ITA
+						is_core_of = LBA
+					}
+				}
+				transfer_state_to = GER # Give ownership over France and French colonies
+			}
+			every_controlled_state = {
+				limit = {
+					AND = {
+						is_owned_and_controlled_by = ITA
+						OR = {
+							is_core_of = FRA
+							is_claimed_by = FRA
+						}
+					}
+				}
+				transfer_state_to = GER # Give ownership over Tunis if somehow allies still didnt occupy it
+			}
+			every_controlled_state = {
+				limit = {
+					NOT = { is_core_of = ITA }
+					NOT = { state = 163 }
+				}
+				set_state_controller_to = GER
+			}
+		}
+		ALB = {
+			every_controlled_state = {
+				limit = {
+					NOT = { is_core_of = ALB }
+				}
+				set_state_controller_to = GER
+			}
+		}
+		MNT = {
+			every_controlled_state = {
+				limit = {
+					NOT = { is_core_of = MNT }
+				}
+				set_state_controller_to = GER
+			}
+		}
+		GER = {
+			IF = {
+				limit = { 
+					39 = { is_owned_by = ITA }
+				}
+				transfer_state = 39
+				GER = { add_state_core = 39 }
+			}
+			IF = {
+				limit = { 
+					850 = { is_owned_by = ITA }
+				}
+				transfer_state = 850
+				GER = { add_state_core = 850 }
+			}
+			IF = {
+				limit = { 
+					736 = { is_owned_by = ITA }
+				}
+				transfer_state = 736
+				736 = { add_claim_by = GER }
+			}
+			IF = {
+				limit = { 
+					852 = { is_owned_by = ITA }
+				}
+				transfer_state = 852
+				852 = { add_claim_by = GER }
+			}
+			IF = {
+				limit = { 
+					853 = { is_owned_by = ITA }
+				}
+				transfer_state = 853
+				853 = { add_claim_by = GER }
+			}
+			IF = {
+				limit = { 
+					164 = { is_owned_by = ITA }
+				}
+				transfer_state = 164
+			}
+			IF = {
+				limit = { 
+					103 = { is_owned_by = ITA }
+				}
+				transfer_state = 103
+			}
+			IF = {
+				limit = { 
+					109 = { is_owned_by = ITA }
+				}
+				transfer_state = 109
+			}
+			IF = {
+				limit = { 
+					104 = { is_owned_by = ITA }
+				}
+				transfer_state = 104
+			}
+			IF = {
+				limit = { 
+					804 = { is_owned_by = ITA }
+				}
+				transfer_state = 804
+			}
+			IF = {
+				limit = { 
+					107 = { is_owned_by = ITA }
+				}
+				transfer_state = 107
+			}
+			IF = {
+				limit = { 
+					108 = { is_owned_by = ITA }
+				}
+				transfer_state = 108
+			}
+			IF = {
+				limit = { 
+					45 = { is_owned_by = ITA }
+				}
+				transfer_state = 45
+			}
+			IF = {
+				limit = { 
+					764 = { is_owned_by = ITA }
+				}
+				transfer_state = 764
+			}
+			IF = {
+				limit = { 
+					105 = { is_owned_by = ITA }
+				}
+				transfer_state = 105
+			}
+			IF = {
+				limit = { 
+					44 = { is_owned_by = ITA }
+				}
+				transfer_state = 44
+			}
+			IF = {
+				limit = { 
+					802 = { is_owned_by = ITA }
+				}
+				transfer_state = 802
+			}
+			IF = {
+				limit = { 
+					805 = { is_owned_by = ITA }
+				}
+				transfer_state = 805
+			}
+			IF = {
+				limit = { 
+					934 = { is_owned_by = ITA }
+				}
+				transfer_state = 934
+			}
+			IF = {
+				limit = { 
+					970 = { is_owned_by = ITA }
+				}
+				transfer_state = 970
+			}
+			IF = {
+				limit = { 
+					803 = { is_owned_by = ITA }
+				}
+				transfer_state = 803
+			}
+			IF = {
+				limit = { 
+					907 = { is_owned_by = ITA }
+				}
+				transfer_state = 907
+			}
+		}
+	}
+}
+
+country_event = {
+	id = itcweng.1
+	title = itcweng.1.t
+	desc = itcweng.1.d
+	picture = GFX_report_event_ITA_italian_civil_war
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = itcweng.1.a
+
+		every_state = {
+			limit = {
+				AND = {
+					is_core_of = LBA
+					is_owned_by = ITA
+					OR = {
+						is_controlled_by = ENG
+						AND = {
+							is_controlled_by = FRA
+							FRA = {
+								is_in_faction_with = ENG
+								has_war_with = ITA
+							}
+						}
+						AND = {
+							is_controlled_by = USA
+							USA = {
+								is_in_faction_with = ENG
+								has_war_with = ITA
+							}
+						}
+					}
+				}
+			}
+			transfer_state_to = ENG
+			set_state_controller_to = ENG
+		}
+		every_state = {
+			limit = {
+				AND = {
+					ETH = {
+						is_in_faction_with = ENG
+						has_war_with = ITA
+					}
+					OR = {
+						is_core_of = ETH
+						is_claimed_by = ETH
+					}
+					is_owned_by = ITA
+					OR = {
+						is_controlled_by = ENG
+						AND = {
+							is_controlled_by = FRA
+							FRA = {
+								is_in_faction_with = ENG
+								has_war_with = ITA
+							}
+						}
+						AND = {
+							is_controlled_by = USA
+							USA = {
+								is_in_faction_with = ENG
+								has_war_with = ITA
+							}
+						}
+					}
+				}
+			}
+			transfer_state_to = ETH
+			set_state_controller_to = ETH
+		}
+	}
+}
+
+country_event = {
+	id = itcweth.1
+	title = itcweth.1.t
+	desc = itcweth.1.d
+	picture = GFX_report_event_ITA_italian_civil_war
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = itcweth.1.a
+
+		every_state = {
+			limit = {
+				AND = {
+					OR = {
+						is_core_of = ETH
+						is_claimed_by = ETH
+					}
+					is_owned_by = ITA
+					is_controlled_by = ETH
+				}
+			}
+			transfer_state_to = ETH
+			set_state_controller_to = ETH
+		}
+	}
+}

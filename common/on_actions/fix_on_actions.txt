@@ -1,0 +1,416 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			549 = { add_claim_by = EGY }
+			551 = { add_claim_by = EGY }
+			767 = { add_claim_by = EGY }
+			883 = { add_claim_by = EGY }
+			884 = { add_claim_by = EGY }
+			885 = { add_claim_by = EGY }
+			886 = { add_claim_by = EGY }
+			887 = { add_claim_by = EGY }
+			IRQ = {
+				give_resource_rights = { receiver = ENG state = 291 }
+				give_resource_rights = { receiver = FRA state = 676 }
+			}
+			SAU = {
+				give_resource_rights = { receiver = USA state = 859 }
+			}
+			PER = {
+				give_resource_rights = { receiver = ENG state = 413 }
+				give_resource_rights = { receiver = ENG state = 412 }
+			}
+			OMA = {
+				give_resource_rights = { receiver = ENG state = 294 }
+			}
+		}
+	}
+# ROOT is capitulated country, FROM is winner
+	on_weekly_BUL = {
+		effect = {
+			# BULGARIAN CLAIMS IN THE BALKANS - Central Macedonia transfer after the Italian civil war
+			if = {
+				limit = {
+					ITA = { has_country_flag = ITA_fascist_side_for_character_split_flag }
+					has_global_flag = BUL_germany_recognizes_bulgarian_claims_flag
+					is_in_faction_with = GER
+					any_state = {
+						AND = {
+							state = 731
+							has_state_flag = BUL_bulgarian_claim_warranted_flag
+						}
+						OR = {
+							is_controlled_by = GER
+							controller = {
+								is_in_faction_with = GER
+								NOT = { tag = BUL }
+								NOT = { owns_state = PREV } #Not owner (it should be actually occupating the state -> Also prevents the issue in YUG with IMRO removing the core)
+								#NOT = { PREV.PREV = { is_core_of = PREV } }
+							}
+						}
+					}
+				}
+				country_event = bftb_bulgarian_claims_fix.4
+			}
+		}
+	}
+
+	#ROOT is new controller #FROM is old controller #FROM.FROM is state ID
+	on_state_control_changed = {
+		effect = { #Remove Spanish negative modifier
+			if = {
+				limit = {
+					FROM.FROM = {
+						OR = {
+							state = 165
+							state = 171
+							state = 792
+						}
+						has_dynamic_modifier = { modifier = autonomous_state }
+					}
+					ROOT = {
+						original_tag = SPR
+						OR = {
+							has_completed_focus = SPA_strengthen_the_supreme_reality_of_spain
+							has_completed_focus = SPA_adopt_the_26_points
+							has_completed_focus = SPA_confirm_the_fueros
+							has_completed_focus = SPR_all_must_bear_the_torch
+						}
+					}
+				}
+				every_controlled_state = {
+					limit = {
+						OR = {
+							state = 165
+							state = 171
+							state = 792
+						}
+					}
+					remove_dynamic_modifier = { modifier = autonomous_state }
+				}
+			}
+		}
+		effect = { #Swap Spanish negative modifers
+			if = {
+				limit = {
+					FROM.FROM = {
+						OR = {
+							state = 165
+							state = 171
+							state = 792
+						}
+						has_dynamic_modifier = { modifier = autonomous_state }
+					}
+					ROOT = {
+						original_tag = SPR
+						OR = {
+							has_completed_focus = SPR_united_under_socialism
+							has_completed_focus = SPR_solidify_government_control
+						}
+					}
+				}
+				every_controlled_state = {
+					limit = {
+						OR = {
+							state = 165
+							state = 171
+							state = 792
+						}
+					}
+					remove_dynamic_modifier = { modifier = autonomous_state }
+					add_dynamic_modifier = { modifier = semi_autonomous_state }
+				}
+			}
+		}
+		effect = { #Remove Spanish negative modifer 2
+			if = {
+				limit = {
+					FROM.FROM = {
+						OR = {
+							state = 165
+							state = 171
+							state = 792
+						}
+						has_dynamic_modifier = { modifier = semi_autonomous_state }
+					}
+					ROOT = {
+						original_tag = SPR
+						OR = {
+							has_completed_focus = SPR_all_must_do_their_part
+							has_completed_focus = SPR_red_bulwark_in_the_west
+						}
+					}
+				}
+				every_controlled_state = {
+					limit = {
+						OR = {
+							state = 165
+							state = 171
+							state = 792
+						}
+					}
+					remove_dynamic_modifier = { modifier = semi_autonomous_state }
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					original_tag = FSA
+					FROM.FROM = {
+						state = 992
+					}
+				}
+				set_capital = { state = 992 remember_old_capital = no }
+			}
+		}
+	}
+
+#Assign Liu Wenhui to Xikang if it's released - only for NCNS
+	on_release_as_free = {
+		effect = {
+			if = {
+				limit = {
+					AND = {
+						tag = XIK
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+				SIC = {
+					SIC_liu_wenhui = { set_nationality = XIK }
+				}
+				add_field_marshal_role = {
+					character = SIC_liu_wenhui
+					traits={ harsh_leader }
+					skill=2
+					attack_skill=3
+					defense_skill=1
+					planning_skill=1
+					logistics_skill=2
+					legacy_id=-1
+				}
+
+				if = {
+					limit = {
+						has_character = SIC_liu_wenhui
+					}
+					promote_character = SIC_liu_wenhui
+				}
+			}
+			else_if = {
+				limit = {
+					tag = RUT
+				}
+				set_popularities = {
+					democratic = 0
+					fascism = 9
+					communism = 14
+					neutrality = 76
+				}
+				set_politics = { ruling_party = neutrality }
+			}
+			else_if = {
+				limit = {
+					OR = {
+						original_tag = BHR
+						original_tag = FSA
+						original_tag = QAT
+						original_tag = RHO
+						original_tag = UAE
+					}
+				}
+				colony_tag_change = yes
+			}
+		}
+	}
+
+	# ROOT is the nation being released, FROM is the overlord
+	on_release_as_puppet = {
+		effect = {
+			if = {
+				limit = {
+					AND = {
+						tag = XIK
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+				SIC = {
+					SIC_liu_wenhui = { set_nationality = XIK }
+				}
+				add_field_marshal_role = {
+					character = SIC_liu_wenhui
+					traits={ harsh_leader SIC_dubious_loyalty }
+					skill=2
+					attack_skill=3
+					defense_skill=1
+					planning_skill=1
+					logistics_skill=2
+					legacy_id=-1
+				}
+				retire_country_leader = yes
+			}
+		}
+	}
+
+#Revert Denmark to democratic if Germany capitulates
+	on_capitulation_immediate = {
+		effect = {
+			if = {
+				limit = {
+					original_tag = GER
+					has_government = fascism
+				}
+				set_autonomy = { target = DEN autonomy_state = autonomy_free }
+				DEN = {
+					drop_cosmetic_tag = yes
+					set_politics = {
+						ruling_party = democratic
+						elections_allowed = yes
+					}
+					set_popularities = {
+						democratic = 77
+						neutrality = 3
+						fascism = 15
+						communism = 5
+					}
+				}
+			}
+		}
+	}
+	on_peaceconference_ended = {
+		effect = {
+			if = {
+				limit = {
+					original_tag = ENG
+					GER = {
+						OR = {
+							exists = no
+							is_subject = yes
+						}
+						NOT = { has_government = fascism }
+					}
+				}
+				DEN = {
+					drop_cosmetic_tag = yes
+					set_politics = {
+						ruling_party = democratic
+						elections_allowed = yes
+					}
+					set_popularities = {
+						democratic = 77
+						neutrality = 3
+						fascism = 15
+						communism = 5
+					}
+				}
+			}
+		}
+
+#set a global flag when Germany lose
+
+		effect = {
+			if = {
+				limit = {
+					date > 1941.01.01
+					OR = {
+						original_tag = ENG
+						original_tag = USA
+						original_tag = SOV
+					}
+					GER = {
+						OR = {
+							exists = no
+							is_subject = yes
+						}
+						NOT = { has_government = fascism }
+						NOT = { has_completed_focus = GER_tend_to_the_future_of_germany }
+					}
+				}
+				set_global_flag = germany_peaced_out
+			}
+		}
+
+#set the correct Soviet occupation zone's flag
+
+		effect = {
+			random_country = {
+				limit = {
+					NOT = { has_global_flag = germany_provisional_gvt }
+					original_tag = GER
+					is_subject_of = SOV
+				}
+				set_cosmetic_tag = GER_provisional_gvt
+				set_global_flag = germany_provisional_gvt
+			}
+		}
+	}
+
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					date > 1941.01.01
+					original_tag = GER
+					NOT = { has_completed_focus = GER_tend_to_the_future_of_germany }
+				}
+				set_global_flag = germany_capitulated
+			}
+		}
+	}
+
+	on_monthly_PER = {
+		effect = {
+			IF = {
+				limit = {
+					AND = {
+						OR = {
+							AZR = { exists = no }
+							AND = {
+								AZR = { exists = yes }
+								AZR = { is_puppet_of = SOU } 
+							}
+						}
+						1000 = {
+							is_owned_by = SOU
+						}
+						420 = {
+							is_owned_by = SOU
+						}
+						SOU = {
+							has_government = communism
+						}
+					}
+				}
+				SOU = {
+					country_event = {
+						id = azr.1
+						hours = 1
+					}
+				}
+			}
+		}
+	}
+	on_civil_war_end = {
+		effect = {
+			if = {
+				limit = {
+					original_tag = FSA
+					659 = { is_capital = no }
+					992 = { is_capital = no }
+					OR = {
+						controls_state = 659
+						controls_state = 992
+					}
+				}
+				if = {
+					limit = { controls_state = 992 }
+					set_capital = { state = 992 }
+				}
+				if = {
+					limit = { controls_state = 659 }
+					set_capital = { state = 659 }
+				}
+			}
+		}
+	}
+}

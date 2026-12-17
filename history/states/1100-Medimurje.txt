@@ -1,0 +1,20 @@
+
+state={
+	id=1100
+	name="STATE_1100"
+	manpower=31894
+
+	state_category = enclave
+
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+		victory_points = { 13420 1 }
+		buildings = { infrastructure = 2 }
+	}
+
+	provinces={ 13420 }
+
+	buildings_max_level_factor=1.000
+}

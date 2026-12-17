@@ -1,0 +1,72 @@
+
+peace_ai_desires = {
+
+    # Always take back Bessarabia
+    ROM_bessarabia = {
+        peace_action_type = take_states
+        enable = {
+           tag = ROM
+            ROOT.FROM.FROM.FROM = { is_core_of = ROM }
+        }
+        ai_desire = 250
+    }
+
+    # Take Transnistria
+    ROM_transnistria = {
+        peace_action_type = take_states
+        enable = {
+           tag = ROM
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 192
+                    state = 834
+                    state = 198
+                }
+            }
+        }
+        ai_desire = 200
+    }
+
+    # Don't take other soviet territories
+    rom_dont_take_the_rest_at_east = {
+        peace_action_type = { take_states puppet liberate force_government }
+        enable = {
+            ROOT = {
+                original_tag = ROM
+                is_in_faction_with = GER
+            }
+            ROOT.FROM.FROM = {
+                tag = SOV
+            }
+            FROM.FROM.FROM = {
+                NOT = {
+                    OR = {
+                        is_core_of = ROM
+                        state = 192
+                        state = 834
+                        state = 198
+                    }
+                }
+            }
+        }
+        ai_desire = -1500
+    }
+
+    # dont lay any claims in yugoslavia in historical mode
+
+    ROM_leave_yugoslavia_alone = {
+        peace_action_type = { take_states puppet liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            is_historical_focus_on = yes
+            ROOT = { tag = ROM }
+            FROM.FROM.FROM = { is_core_of = YUG }
+        }
+        ai_desire = -50
+    }
+}

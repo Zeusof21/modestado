@@ -1,0 +1,151 @@
+
+peace_ai_desires = {
+
+    uk_dont_liberate_kurdistan_on_syria = {
+        peace_action_type = { liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            is_historical_focus_on = yes
+            FROM = {
+                original_tag = KUR
+            }
+            FROM.FROM.FROM = {
+		state = 680
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = -1000
+    }
+    fra_dont_liberate_kurdistan_on_syria = {
+        peace_action_type = { liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            is_historical_focus_on = yes
+            FROM = {
+                original_tag = KUR
+            }
+            FROM.FROM.FROM = {
+		state = 680
+            }
+            ROOT = {
+                original_tag = FRA
+            }
+        }
+        ai_desire = -1000
+    }
+    usa_dont_liberate_kurdistan_on_syria = {
+        peace_action_type = { liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            is_historical_focus_on = yes
+            FROM = {
+                original_tag = KUR
+            }
+            FROM.FROM.FROM = {
+		state = 680
+            }
+            ROOT = {
+                original_tag = USA
+            }
+        }
+        ai_desire = -1000
+    }
+    uk_dont_take_kurdish_syria = {
+        peace_action_type = { puppet take_states }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            is_historical_focus_on = yes
+            FROM.FROM.FROM = {
+		state = 680
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = -1000
+    }
+    uk_force_gov_kurdish_syria = {
+        peace_action_type = { force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            FROM = {
+                original_tag = SYR
+            }
+            is_historical_focus_on = yes
+            FROM.FROM.FROM = {
+		state = 680
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = 100
+    }
+    uk_dont_liberate_assyria = {
+        peace_action_type = { liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            is_historical_focus_on = yes
+            FROM = {
+                original_tag = ASY
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = -1000
+    }
+    usa_dont_liberate_assyria = {
+        peace_action_type = { liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            is_historical_focus_on = yes
+            FROM = {
+                original_tag = ASY
+            }
+            ROOT = {
+                original_tag = USA
+            }
+        }
+        ai_desire = -1000
+    }
+}
+
+

@@ -1,0 +1,21 @@
+
+state={
+	id=1122
+	name="STATE_1122"
+	manpower=16827
+
+	state_category = enclave
+	
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = MNT
+		add_core_of = NOV
+		add_claim_by = SER
+		buildings = { infrastructure = 1 }
+	}
+	
+	provinces={ 13435 }
+
+	buildings_max_level_factor=1.000
+}

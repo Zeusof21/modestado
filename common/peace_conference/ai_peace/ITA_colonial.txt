@@ -1,0 +1,38 @@
+peace_ai_desires = {
+
+    ita_keep_somalia = {
+        peace_action_type = take_states
+        enable = {
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 559
+                    state = 844
+            	}
+            }
+            ROOT = {
+                original_tag = ITA
+            }
+        }
+        ai_desire = 200
+    }
+    uk_fix_somalia = {
+        peace_action_type = take_states
+        enable = {
+            FROM.FROM = {
+                original_tag = ITA
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 556
+                    state = 844
+            	}
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = 100
+    }
+}
+
+

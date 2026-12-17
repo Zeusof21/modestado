@@ -1,0 +1,86 @@
+﻿#Ili Rebellion (Second East Turkestan republic)
+add_namespace = ilirebellion
+
+# East Turkestan declares independence
+country_event = {
+	id = ilirebellion.1
+	title = ilirebellion.1.t
+	desc = ilirebellion.1.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SIK
+		owns_state = 618
+		618 = { is_controlled_by = SIK }
+		date > 1944.1.1
+		date < 1947.1.1
+		SOV = { 
+			has_government = communism
+			surrender_progress < 0.9
+		}
+		OR = {
+			588 = { is_controlled_by = SOV }
+			589 = { is_controlled_by = SOV }
+			654 = { is_controlled_by = SOV }
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 35
+	}
+
+	option = {
+		name = ilirebellion.1.a
+		618 = { transfer_state_to = ETR }
+		hidden_effect = {
+			ETR  = {
+				set_cosmetic_tag = ETR_1944
+				promote_character = ETR_elihan_tore
+			}
+			# Capture any Sinkiangi soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = ETR }
+				SIK = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			ETR  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = ETR 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = ETR count = 2
+					}
+				}
+			}
+			ETR = {
+				declare_war_on = {
+					target = SIK
+					type = take_core_state
+					generator = { 617 619 759 760 1042 287 }
+				}
+			}
+		}
+	}
+}

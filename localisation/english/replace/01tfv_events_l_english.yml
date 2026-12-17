@@ -1,0 +1,11 @@
+﻿l_english:
+ tfv_australia.1.t:0 "[From.GetAdjective] Proposal to take over some islands"
+ tfv_australia.1.d:0 "The British and Australian government officials are contemplating about transferring sovereignty of some islands from the United Kingdom to Australia: the Christmas, the Cocos and the Solomon Islands. These islands had close ties to Australia, they the Australian pound, relies on Australian air and shipping services, employs many Australians as civil servants, and their businesses are dependent upon Australian capital. Some Australian officials argue that the British had shown little interest in the development of the islands, while British officials believe Australia doesn't not have sufficient trained staff to take over the administration."
+ tfv_australia.1.a:1 "Australia should have the islands."
+ tfv_australia.1.b:0 "Our sovereignty over the islands will remain as it always has."
+ tfv_australia.2.t:0 "[From.GetNameDefCap] Transfers Colonial Holdings"
+ tfv_australia.2.d:1 "The [From.GetAdjective] has passed the law that will transfer control of all [From.GetAdjective] colonial possessions near [Root.GetNameDef].\n\nThe fate of our nation is finally in our own hands."
+ tfv_australia.2.a:0 "We will not disappoint."
+ tfv_australia.3.t:0 "[From.GetNameDefCap] Rejects the transfer"
+ tfv_australia.3.d:0 "Despite our valid concerns about the islands, our suggestions to change it have been rejected in the [From.GetAdjective] parliament."
+ tfv_australia.3.a:0 "With or without [From.GetAdjective] support, [Root.GetNameDef] will stand tall!"

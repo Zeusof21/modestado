@@ -1,0 +1,1247 @@
+﻿#Events for the independence of various Soviet territories if the A-A line was established
+add_namespace = sovcrumble
+
+# Turkestan declares independence
+country_event = {
+	id = sovcrumble.1
+	title = sovcrumble.1.t
+	desc = sovcrumble.1.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = TRK
+			is_controlled_by = SOV
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 35
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				every_owned_state = {
+					limit = { is_core_of = TRK }
+					TRK = { transfer_state = PREV }
+				}
+			}
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = TRK }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			TRK  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = TRK }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = TRK count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = TRK 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = TRK count = 2
+					}
+				}
+
+
+			}
+			TRK = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+			}
+			# Renaming of cities where apropriate 
+			IF = {
+				limit = { TRK = { tag = KYR }}
+				set_province_name = {
+					id = 12583
+					name = SOV_Bishkek
+				}
+			}
+			ELSE_IF = {
+				limit = { TRK = { tag = MEL }}
+				set_province_name = {
+					id = 9402
+					name = SOV_Krasnokokshaysk
+				}
+			}
+		}
+	}
+}
+
+# Idel-Ural declares independence
+country_event = {
+	id = sovcrumble.2
+	title = sovcrumble.2.t
+	desc = sovcrumble.2.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		TRK = { exists = yes }
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = IDU
+			is_controlled_by = SOV
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 45
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				every_owned_state = {
+					limit = { is_core_of = IDU }
+					IDU = { transfer_state = PREV }
+				}
+			}
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = IDU }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			IDU  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = IDU }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = IDU count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = IDU 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = IDU count = 2
+					}
+				}
+
+
+			}
+			IDU = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+			}
+		}
+	}
+}
+
+# Yakutia declares independence
+country_event = {
+	id = sovcrumble.3
+	title = sovcrumble.3.t
+	desc = sovcrumble.3.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = YAK
+			is_controlled_by = SOV
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 40
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				every_owned_state = {
+					limit = { is_core_of = YAK }
+					YAK = { transfer_state = PREV }
+				}
+			}
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = YAK }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			YAK  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = YAK }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = YAK count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = YAK 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = YAK count = 2
+					}
+				}
+
+
+			}
+			YAK = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+			}
+		}
+	}
+}
+
+# Chukotka declares independence
+country_event = {
+	id = sovcrumble.4
+	title = sovcrumble.4.t
+	desc = sovcrumble.4.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = CKK
+			is_controlled_by = SOV
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 44
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				every_owned_state = {
+					limit = { is_core_of = CKK }
+					CKK = { transfer_state = PREV }
+				}
+			}
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = CKK }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			CKK  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = CKK }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = CKK count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = CKK 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = CKK count = 2
+					}
+				}
+
+
+			}
+			CKK = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+			}
+		}
+	}
+}
+
+# Kamchatka declares independence
+country_event = {
+	id = sovcrumble.5
+	title = sovcrumble.5.t
+	desc = sovcrumble.5.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = KMC
+			is_controlled_by = SOV
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 43
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				every_owned_state = {
+					limit = { is_core_of = KMC }
+					KMC = { transfer_state = PREV }
+				}
+			}
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = KMC }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			KMC  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = KMC }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = KMC count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = KMC 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = KMC count = 2
+					}
+				}
+
+
+			}
+			KMC = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+			}
+		}
+	}
+}
+
+# Tungus declares independence
+country_event = {
+	id = sovcrumble.6
+	title = sovcrumble.6.t
+	desc = sovcrumble.6.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = TUG
+			is_controlled_by = SOV
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 42
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				every_owned_state = {
+					limit = { is_core_of = TUG }
+					TUG = { transfer_state = PREV }
+				}
+			}
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = TUG }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			TUG  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = TUG }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = TUG count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = TUG 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = TUG count = 2
+					}
+				}
+
+
+			}
+			TUG = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+			}
+		}
+	}
+}
+
+# Buryatia declares independence
+country_event = {
+	id = sovcrumble.7
+	title = sovcrumble.7.t
+	desc = sovcrumble.7.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = BYA
+			is_controlled_by = SOV
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 50
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				563 = { add_core_of = BYA }
+				565 = { add_core_of = BYA }
+				every_owned_state = {
+					limit = { is_core_of = BYA }
+					BYA = { transfer_state = PREV }
+				}
+			}
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = BYA }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			BYA  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = BYA }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = BYA count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = BYA 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = BYA count = 2
+					}
+				}
+
+
+			}
+			BYA = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+			}
+		}
+	}
+}
+
+# Altai declares independence
+country_event = {
+	id = sovcrumble.8
+	title = sovcrumble.8.t
+	desc = sovcrumble.8.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = ALT
+			is_controlled_by = SOV
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 52
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				654 = {
+					if = {
+						limit = { is_controlled_by = ROOT }
+						ALT = { transfer_state = PREV }
+					}
+				}
+			}
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = ALT }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			ALT  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = ALT }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = ALT count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = ALT 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = ALT count = 2
+					}
+				}
+
+
+			}
+			ALT = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+			}
+		}
+	}
+}
+
+# Primorye declares independence
+country_event = {
+	id = sovcrumble.9
+	title = sovcrumble.9.t
+	desc = sovcrumble.9.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = VLA
+			is_controlled_by = SOV
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 35
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			MAN = {
+				SOV_grigory_semyonov = {
+					set_nationality = VLA
+				}
+			}
+			VLA = {
+				SOV_grigory_semyonov = {
+					add_country_leader_role = {
+						promote_leader = yes
+						country_leader = {
+							ideology = despotism
+							expire = "1965.1.1.1"
+							traits = {}
+						}
+					}
+				}
+			}
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				every_owned_state = {
+					limit = { is_core_of = VLA }
+					VLA = { transfer_state = PREV }
+				}
+			}
+			VLA = { set_cosmetic_tag = VLA_PRI }
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = VLA }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			VLA  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = VLA }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = VLA count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = VLA 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = VLA count = 2
+					}
+				}
+
+
+			}
+			VLA = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+				set_country_flag = vladivostok_primorye
+			}
+		}
+	}
+}
+
+# Primorye asks for Japanese protection
+country_event = {
+	id = sovcrumble.10
+	title = sovcrumble.10.t
+	desc = sovcrumble.10.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = VLA
+		has_country_flag = vladivostok_primorye
+	}
+
+	mean_time_to_happen = {
+		days = 3
+	}
+
+	option = {
+		name = sovcrumble.10.a
+		JAP = {
+			if = {
+				limit = {
+					JAP = {
+						is_puppet = no
+					}
+				}
+				set_autonomy = {
+					target = VLA
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+		}
+		set_cosmetic_tag = VLA_JAP
+	}
+
+	option = {
+		name = sovcrumble.10.b
+	}
+}
+
+# Japanese occupies North Sakhalin
+country_event = {
+	id = sovcrumble.11
+	title = sovcrumble.11.t
+	desc = sovcrumble.11.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		655 = { is_controlled_by = SOV }
+	}
+
+	mean_time_to_happen = {
+		days = 3
+	}
+
+	option = {
+		name = sovcrumble.11.a
+		655 = { transfer_state_to = JAP }
+		hidden_effect = {
+			# Capture any Stalinist soldiers there
+			655 = {
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+		}
+	}
+}
+
+# Amur region joins Primorye
+country_event = {
+	id = sovcrumble.12
+	title = sovcrumble.12.t
+	desc = sovcrumble.12.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = VLA
+		has_country_flag = vladivostok_primorye
+		560 = { is_controlled_by = SOV }
+		561 = { is_controlled_by = SOV }
+		657 = { is_controlled_by = SOV }
+	}
+
+	mean_time_to_happen = {
+		days = 12
+	}
+
+	option = {
+		name = sovcrumble.12.a
+		560 = { transfer_state_to = VLA add_core_of = VLA }
+		561 = { transfer_state_to = VLA add_core_of = VLA }
+		657 = { transfer_state_to = VLA add_core_of = VLA }
+		560 = {
+			create_unit = { 
+				division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = VLA count = 2
+			}
+		}
+		561 = {
+			create_unit = { 
+				division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = VLA count = 2
+			}
+		}
+		657 = {
+			create_unit = { 
+				division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = VLA count = 2
+			}
+		}
+		hidden_effect = {
+			set_country_flag = amur_primorye
+		}
+	}
+}
+
+# Siberia declares independence
+country_event = {
+	id = sovcrumble.13
+	title = sovcrumble.13.t
+	desc = sovcrumble.13.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = SIB
+			is_controlled_by = SOV
+		}
+		TRK = { exists = yes }
+		IDU = { exists = yes }
+		YAK = { exists = yes }
+		CKK = { exists = yes }
+		KMC = { exists = yes }
+		TUG = { exists = yes }
+		BYA = { exists = yes }
+		ALT = { exists = yes }
+		VLA = { exists = yes }
+		VLA  = {
+			has_country_flag = amur_primorye
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 15
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				every_owned_state = {
+					limit = { is_core_of = SIB }
+					SIB = { transfer_state = PREV }
+				}
+			}
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = SIB }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			SIB  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = SIB }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = SIB count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = SIB 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = SIB count = 2
+					}
+				}
+
+
+			}
+			SIB = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+				set_country_flag = siberia_government
+			}
+		}
+	}
+}
+
+# Tannu Tuva declares independence
+country_event = {
+	id = sovcrumble.14
+	title = sovcrumble.14.t
+	desc = sovcrumble.14.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+		any_state = {
+			is_core_of = TAN
+			is_controlled_by = SOV
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 5
+	}
+
+	option = {
+		name = sovcrumble.1.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					original_tag = SOV
+				}
+				every_owned_state = {
+					limit = { is_core_of = TAN }
+					TAN = { transfer_state = PREV }
+				}
+			}
+			# Capture any Stalinist soldiers in our territory
+			every_state = {
+				limit = { is_owned_by = TAN }
+				SOV = { 
+					delete_unit = { 
+						state = PREV 
+						disband = no 
+					}
+				}
+			}
+			TAN  = {
+				division_template = {
+				    name = "Resistance Fighters"
+					is_locked = yes
+					priority = 1
+					template_counter = 3
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					is_locked = yes 
+				}
+				every_owned_state = {
+					limit = { is_core_of = TAN }
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = TAN count = 2
+					}
+				}
+				random_owned_state = {
+					limit = { 
+						is_core_of = TAN 
+						is_capital = yes
+					}
+					create_unit = { 
+						division = "name = \"Resistance Fighters\" division_template = \"Resistance Fighters\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = TAN count = 2
+					}
+				}
+
+
+			}
+			TAN = {
+				set_politics = { 
+					ruling_party = neutrality 
+					elections_allowed = yes 
+				}
+				add_popularity = {
+					ideology = neutrality 
+					popularity = 1
+				}
+			}
+		}
+	}
+}
+
+# Dissolution of the Comintern
+country_event = {
+	id = sovcrumble.15
+	title = sovcrumble.15.t
+	desc = sovcrumble.15.d
+	picture =  GFX_report_event_SOV_purge_navy
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_died
+	}
+
+	mean_time_to_happen = {
+		days = 15
+	}
+
+	option = {
+		name = sovcrumble.15.a
+		hidden_effect = {
+			if = {
+				limit = {
+					TAN = {
+						is_in_faction_with = SOV
+					}
+				}
+				SOV = { remove_from_faction = TAN }
+			}
+			if = {
+				limit = {
+					MON = {
+						is_in_faction_with = SOV
+					}
+				}
+				SOV = { remove_from_faction = MON }
+			}
+			if = {
+				limit = {
+					SIK = {
+						is_in_faction_with = SOV
+					}
+				}
+				SOV = { remove_from_faction = SIK }
+			}
+			if = {
+				limit = {
+					SOV = {
+						is_faction_leader = yes
+						has_government = communism
+					}
+				}
+				dismantle_faction = yes
+			}
+			every_country = {
+				limit = {
+					NOT = {
+						original_tag = SOV
+					}
+				}
+				news_event = { id = fix_news.4 hours = 6 }
+			}
+		}
+	}
+}

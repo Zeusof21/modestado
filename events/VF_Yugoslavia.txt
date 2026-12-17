@@ -1,0 +1,2625 @@
+﻿add_namespace = slovenia
+add_namespace = yugofocus
+
+# Slovenian independence if it is fully cut off from Yugoslavia (Croatia was taken or became independent)
+country_event = {
+	id = slovenia.1
+	title = slovenia.1.t
+	desc = slovenia.1.d
+	picture = GFX_report_event_yugoslavia_partisans
+
+	fire_only_once = yes
+
+	trigger = {
+		TAG = YUG
+		has_war = no
+		AND = {
+			109 = {
+				AND = {
+					NOT = { is_owned_by = YUG }
+					NOT = { owner = { is_subject_of = YUG } }
+				}
+			}
+			103 = {
+				AND = {
+					NOT = { is_owned_by = YUG }
+					NOT = { owner = { is_subject_of = YUG } }
+				}
+			}
+			736 = {
+				AND = {
+					NOT = { is_owned_by = YUG }
+					NOT = { owner = { is_subject_of = YUG } }
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 7
+	}
+	
+	option = {
+		name = slovenia.1.a
+		if = {
+			limit = {
+				any_state = {
+					is_owned_by = ROOT
+					is_core_of = SLV
+				}
+			}
+			release = SLV
+			736 = { remove_core_of = YUG }
+		}
+	}
+}
+
+# Austria or Germany can invade Slovenia before it could ally or defend itself
+country_event = {
+	id = slovenia.2
+	title = slovenia.2.t
+	desc = slovenia.2.d
+	picture = GFX_report_event_german_troops
+
+	fire_only_once = yes
+
+# Means Slovenia fully cut off from Yugoslavia
+	trigger = {
+		OR = {
+			AND = {
+				TAG = GER
+				OR = {
+					has_government = fascism
+					has_government = neutrality
+				}
+				976 = { is_owned_by = GER }
+			}
+
+			AND = {
+				TAG = AUS
+				OR = {
+					has_government = fascism
+					has_government = neutrality
+				}
+				976 = { is_owned_by = AUS }
+			}
+		}
+		SLV = {
+			owns_state = 853
+			owns_state = 102
+			has_war = no
+			is_puppet = no
+			is_in_faction = no
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	option = {
+		name = slovenia.2.a
+		ai_chance = {
+			base = 10
+		}
+		if = {
+			limit = {
+				TAG = AUS
+			}
+			AUS = { add_state_core = 853 }
+			AUS = { add_state_core = 102 }
+		}
+		if = {
+			limit = {
+				SLV = {
+					owns_state = 1099
+				}
+			}
+			HUN = {
+				transfer_state = 1099
+				add_state_claim = 1099
+			}
+		}
+		annex_country = { target = SLV }
+		add_threat = 2
+	}
+	option = {
+		trigger = {
+			TAG = GER
+			ITA = {
+				has_completed_focus = ITA_pact_of_steel
+				exists = yes
+			}
+		}
+		name = slovenia.2.b
+		ai_chance = {
+			base = 100
+		}
+		annex_country = { target = SLV }
+		add_threat = 2
+		if = {
+			limit = {
+				SLV = {
+					owns_state = 1099
+				}
+			}
+			HUN = {
+				transfer_state = 1099
+				add_state_claim = 1099
+			}
+		}
+		ITA = {
+			transfer_state = 853
+			country_event = {
+				id = slovenia.3
+				hours = 1
+			}
+		}
+	}
+	option = {
+		name = slovenia.2.c
+		ai_chance = {
+			base = 0
+		}
+	}
+}
+
+# Germany gives Ljubljana
+country_event = {
+	id = slovenia.3
+	title = slovenia.3.t
+	desc = slovenia.3.d
+	picture = GFX_report_event_german_troops
+
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	option = {
+		name = slovenia.1.a
+		add_state_claim = 853
+	}
+}
+
+# Triggered by YUG_slovenia_for_support
+country_event = {
+	id = slovenia.4
+	title = slovenia.2.t
+	desc = slovenia.4.desc
+	picture = GFX_report_event_german_troops
+
+	is_triggered_only = yes
+
+	option = {
+		name = slovenia.4.a
+		trigger = {
+			GER = { exists = yes }
+			976 = { is_owned_by = AUS }
+		}
+		AUS = { transfer_state = 102 }
+		if = { #if Italy has made a puppet of Slovenia, it should go to them instead
+			limit = {
+				any_other_country = {
+					is_subject_of = ITA
+					853 = {
+						is_core_of = PREV
+					}
+				}
+			}
+			random_other_country = {
+				limit = {
+					is_subject_of = ITA
+					853 = {
+						is_core_of = PREV
+					}
+				}
+				transfer_state = 853
+			}
+		}
+		else = {
+			ITA = {
+				transfer_state = 853
+			}
+		}
+		AUS = { add_state_core = 102 }
+		AUS = {
+			add_opinion_modifier = { 
+				target = ROOT
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		ITA = {
+			add_opinion_modifier = { 
+				target = ROOT
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		hidden_effect = {
+			add_opinion_modifier = { 
+				target = AUS
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		hidden_effect = {
+			add_opinion_modifier = { 
+				target = ITA
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		if = {
+			limit = {
+				SLV = {
+					owns_state = 1099
+				}
+			}
+			HUN = {
+				transfer_state = 1099
+				add_state_claim = 1099
+			}
+			HUN = {
+				add_opinion_modifier = { 
+					target = ROOT
+					modifier = YUG_gave_away_slovenia
+				}
+			}
+			hidden_effect = {
+				add_opinion_modifier = { 
+					target = HUN
+					modifier = YUG_gave_away_slovenia
+				}
+			}
+		}
+		ai_chance = {
+			base = 20
+		}
+	}
+	option = {
+		name = slovenia.4.b
+		trigger = {
+			GER = { exists = yes }
+			976 = { is_owned_by = GER }
+		}
+		GER = { transfer_state = 102 }
+		if = { #if Italy has made a puppet of Slovenia, it should go to them instead
+			limit = {
+				any_other_country = {
+					is_subject_of = ITA
+					853 = {
+						is_core_of = PREV
+					}
+				}
+			}
+			random_other_country = {
+				limit = {
+					is_subject_of = ITA
+					853 = {
+						is_core_of = PREV
+					}
+				}
+				transfer_state = 853
+			}
+		}
+		else = {
+			ITA = {
+				transfer_state = 853
+			}
+		}
+		GER = {
+			add_opinion_modifier = { 
+				target = ROOT
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		ITA = {
+			add_opinion_modifier = { 
+				target = ROOT
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		hidden_effect = {
+			add_opinion_modifier = { 
+				target = GER
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		hidden_effect = {
+			add_opinion_modifier = { 
+				target = ITA
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		if = {
+			limit = {
+				SLV = {
+					owns_state = 1099
+				}
+			}
+			HUN = {
+				transfer_state = 1099
+				add_state_claim = 1099
+			}
+			HUN = {
+				add_opinion_modifier = { 
+					target = ROOT
+					modifier = YUG_gave_away_slovenia
+				}
+			}
+			hidden_effect = {
+				add_opinion_modifier = { 
+					target = HUN
+					modifier = YUG_gave_away_slovenia
+				}
+			}
+		}
+		ai_chance = {
+			base = 80
+		}
+	}
+	option = {
+		name = slovenia.4.c
+		trigger = {
+			GER = { exists = yes }
+			976 = { is_owned_by = AUS }
+		}
+		AUS = {
+			transfer_state = 853
+			transfer_state = 102
+		}
+		AUS = { add_state_core = 853 }
+		AUS = { add_state_core = 102 }
+		AUS = {
+			add_opinion_modifier = { 
+				target = ROOT
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		hidden_effect = {
+			add_opinion_modifier = { 
+				target = AUS
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		if = {
+			limit = {
+				SLV = {
+					owns_state = 1099
+				}
+			}
+			HUN = {
+				transfer_state = 1099
+				add_state_claim = 1099
+			}
+			HUN = {
+				add_opinion_modifier = { 
+					target = ROOT
+					modifier = YUG_gave_away_slovenia
+				}
+			}
+			hidden_effect = {
+				add_opinion_modifier = { 
+					target = HUN
+					modifier = YUG_gave_away_slovenia
+				}
+			}
+		}
+		ai_chance = {
+			base = 80
+		}
+	}
+	option = {
+		name = slovenia.4.d
+		trigger = {
+			GER = { exists = yes }
+			976 = { is_owned_by = GER }
+		}
+		GER = {
+			transfer_state = 853
+			transfer_state = 102
+		}
+		GER = {
+			add_opinion_modifier = { 
+				target = ROOT
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		hidden_effect = {
+			add_opinion_modifier = { 
+				target = GER
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		if = {
+			limit = {
+				SLV = {
+					owns_state = 1099
+				}
+			}
+			HUN = {
+				transfer_state = 1099
+				add_state_claim = 1099
+			}
+			HUN = {
+				add_opinion_modifier = { 
+					target = ROOT
+					modifier = YUG_gave_away_slovenia
+				}
+			}
+			hidden_effect = {
+				add_opinion_modifier = { 
+					target = HUN
+					modifier = YUG_gave_away_slovenia
+				}
+			}
+		}
+		ai_chance = {
+			base = 20
+		}
+	}
+	option = {
+		name = slovenia.4.e
+		trigger = {
+			ITA = { exists = yes }
+		}
+		if = { #if Italy has made a puppet of Slovenia, it should go to them instead
+			limit = {
+				any_other_country = {
+					is_subject_of = ITA
+					102 = {
+						is_core_of = PREV
+					}
+				}
+			}
+			random_other_country = {
+				limit = {
+					is_subject_of = ITA
+					102 = {
+						is_core_of = PREV
+					}
+				}
+				transfer_state = 102
+			}
+		}
+		else = {
+			ITA = {
+				transfer_state = 102
+			}
+		}
+
+		if = { #Same stuff but for the new state of Ljubljana (BBA)
+			limit = {
+				any_other_country = {
+					is_subject_of = ITA
+					853 = {
+						is_core_of = PREV
+					}
+				}
+			}
+			random_other_country = {
+				limit = {
+					is_subject_of = ITA
+					853 = {
+						is_core_of = PREV
+					}
+				}
+				transfer_state = 853
+			}
+		}
+		else = {
+			ITA = {
+				transfer_state = 853
+			}
+		}
+		ITA = {
+			add_opinion_modifier = { 
+				target = ROOT
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		hidden_effect = {
+			add_opinion_modifier = { 
+				target = ITA
+				modifier = YUG_gave_away_slovenia
+			}
+		}
+		if = {
+			limit = {
+				SLV = {
+					owns_state = 1099
+				}
+			}
+			HUN = {
+				transfer_state = 1099
+				add_state_claim = 1099
+			}
+			HUN = {
+				add_opinion_modifier = { 
+					target = ROOT
+					modifier = YUG_gave_away_slovenia
+				}
+			}
+			hidden_effect = {
+				add_opinion_modifier = { 
+					target = HUN
+					modifier = YUG_gave_away_slovenia
+				}
+			}
+		}
+		ai_chance = {
+			base = 0
+		}
+	}
+}
+
+# Yugoslavia can offer Prekmurje to Hungary with the Limited Self-Government focus or keep it Slovenian
+country_event = {
+	id = yugofocus.1
+	title = yugofocus.1.t
+	desc = yugofocus.1.d
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.1.a # Offer to Hungary
+		if = {
+			limit = {
+				AND = {
+					1099 = { is_owned_by = SLV }
+					SLV = { is_puppet_of = ROOT }
+				}
+			}
+			HUN = {
+				transfer_state = 1099
+				add_state_claim = 1099
+				add_opinion_modifier = { 
+						target = ROOT
+						modifier = small_increase
+				}
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+	}
+	option = {
+		name = yugofocus.1.b # Keep it Slovenian
+		ai_chance = {
+			base = 50
+		}
+	}
+}
+
+# Yugoslavia can decide Srem to remain Croatian or attach to Serbia/Vojvodina
+country_event = {
+	id = yugofocus.2
+	title = yugofocus.2.t
+	desc = yugofocus.2.d
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.2.a # It should remain Croatian
+		1113 = {
+			remove_core_of = SER
+			remove_core_of = VOJ
+		}
+		ai_chance = {
+			base = 25
+		}
+	}
+	option = {
+		name = yugofocus.2.b # Srem is Serbian
+		if = {
+			limit = {
+				AND = {
+					1113 = { is_owned_by = CRO }
+					SLV = { is_puppet_of = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = 1113
+			}
+			hidden_effect = {
+				1113 = {
+					remove_core_of = SER
+					add_core_of = YUG
+					add_core_of = SER
+				}
+			}
+			1113 = { remove_core_of = CRO }
+			hidden_effect = {
+				1113 = {
+					remove_core_of = SLA
+					remove_core_of = VOJ
+					add_claim_by = CRO
+					add_core_of = SLA
+					add_core_of = VOJ # to keep the original order
+				}
+			}
+		}
+		ai_chance = {
+			base = 75
+		}
+	}
+}
+
+# Yugoslavia can decide Neum to remain Bosnian or attach to Croatia / Dalmatia if Croatia devolved
+country_event = {
+	id = yugofocus.3
+	title = yugofocus.3.t
+	desc = yugofocus.3.desc
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.3.a # It should remain Bosnian
+		trigger = {
+			DLM = { exists = no }
+		}
+	}
+	option = {
+		name = yugofocus.3.b # It should be attached to Croatia
+		trigger = {
+			DLM = { exists = no }
+		}
+		if = {
+			limit = {
+				1110 = { is_owned_by = ROOT }
+			}
+			CRO = {
+				transfer_state = 1110
+			}
+			1110 = {
+				remove_core_of = BOS
+				remove_core_of = HRZ
+			}
+			hidden_effect = {
+				1110 = {
+					remove_core_of = YUG
+					remove_core_of = DLM
+					add_core_of = CRO
+					add_core_of = DLM # to keep the original order
+				}
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+	}
+	option = {
+		name = yugofocus.3.c # It should remain Dalmatian (if Croatia devolved)
+		trigger = {
+			DLM = {
+				exists = yes
+				is_puppet_of = ROOT
+			}
+		}
+		1110 = {
+			remove_core_of = BOS
+			remove_core_of = HRZ
+		}
+		hidden_effect = {
+			1110 = { 
+				remove_core_of = DLM
+				add_claim_by = CRO
+				add_core_of = DLM # to keep the original order
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+	}
+	option = {
+		name = yugofocus.3.d # It should be attached to Bosnia (if Croatia devolved)
+		trigger = {
+			DLM = {
+				exists = yes
+				is_puppet_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				AND = {
+					1110 = { is_owned_by = DLM }
+					DLM = { is_puppet_of = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = 1110
+			}
+			hidden_effect = {
+				1110 = {
+					remove_core_of = BOS
+					remove_core_of = HRZ
+					remove_core_of = DLM
+					add_core_of = ROOT
+					add_core_of = BOS
+					add_core_of = HRZ
+					add_claim_by = CRO
+					add_core_of = DLM # to keep the original order
+				}
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+	}
+}
+
+# Yugoslavia can decide Kotor to remain Montenegrin or attach to Croatia / Dalmatia if Croatia devolved
+country_event = {
+	id = yugofocus.4
+	title = yugofocus.4.t
+	desc = yugofocus.4.desc
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.4.a # It should remain Montenegrin
+		trigger = {
+			DLM = { exists = no }
+		}
+		1108 = { remove_core_of = DLM }
+		ai_chance = {
+			base = 75
+		}
+	}
+	option = {
+		name = yugofocus.4.b # It should be attached to Croatia
+		trigger = {
+			DLM = { exists = no }
+		}
+		if = {
+			limit = {
+				1108 = { is_owned_by = ROOT }
+			}
+			CRO = {
+				transfer_state = 1108
+			}
+			1108 = {
+				remove_core_of = MNT
+			}
+			hidden_effect = {
+				1108 = {
+					remove_core_of = YUG
+					remove_core_of = DLM
+					add_core_of = CRO
+					add_core_of = DLM # to keep the original order
+				}
+			}
+		}
+		ai_chance = {
+			base = 25
+		}
+	}
+	option = {
+		name = yugofocus.4.c # It should remain Dalmatian (if Croatia devolved)
+		trigger = {
+			DLM = {
+				exists = yes
+				is_puppet_of = ROOT
+			}
+		}
+		1108 = { remove_core_of = MNT }
+		hidden_effect = {
+			1108 = { 
+				remove_core_of = DLM
+				add_claim_by = CRO
+				add_core_of = DLM # to keep the original order
+			}
+		}
+		ai_chance = {
+			base = 25
+		}
+	}
+	option = {
+		name = yugofocus.4.d # It should be attached to Montenegro (if Croatia devolved)
+		trigger = {
+			DLM = {
+				exists = yes
+				is_puppet_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				AND = {
+					1108 = { is_owned_by = DLM }
+					DLM = { is_puppet_of = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = 1108
+			}
+			hidden_effect = {
+				1108 = {
+					remove_core_of = MNT
+					remove_core_of = DLM
+					add_core_of = ROOT
+					add_core_of = MNT # to keep the original order, and permanently remove the Dalmatian core
+				}
+			}
+		}
+		ai_chance = {
+			base = 75
+		}
+	}
+}
+
+# If Bosnia is dissolved, Yugoslavia can decide how to split between itself and Croatia
+country_event = {
+	id = yugofocus.5
+	title = yugofocus.5.t
+	desc = yugofocus.5.d
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.5.a # Banovina of Croatia borders
+		CRO = {
+			transfer_state = 804
+			transfer_state = 1115
+		}
+		804 = {
+			remove_core_of = ROOT
+			add_core_of = CRO
+		}
+		1115 = {
+			remove_core_of = ROOT
+			add_core_of = CRO
+		}
+		104 = { add_core_of = SER }
+		1114 = { add_core_of = SER }
+		1116 = { add_core_of = SER }
+		1117 = { add_core_of = SER }
+		hidden_effect = {
+			if = {
+				limit = {
+					1110 = { is_owned_by = ROOT }
+				}
+				CRO = {
+					transfer_state = 1110
+				}
+				1110 = {
+					remove_core_of = BOS
+					remove_core_of = HRZ
+				}
+				1110 = {
+					remove_core_of = YUG
+					remove_core_of = DLM
+					add_core_of = CRO
+					add_core_of = DLM # to keep the original order
+				}
+			}
+		}
+		ai_chance = {
+			base = 90
+		}
+	}
+	option = {
+		name = yugofocus.5.b # Extensive Croatian demands
+		CRO = {
+			transfer_state = 104
+			transfer_state = 804
+			transfer_state = 1114
+			transfer_state = 1115
+		}
+		104 = {
+			remove_core_of = ROOT
+			add_core_of = CRO
+		}
+		804 = {
+			remove_core_of = ROOT
+			add_core_of = CRO
+		}
+		1114 = {
+			remove_core_of = ROOT
+			add_core_of = CRO
+		}
+		1115 = {
+			remove_core_of = ROOT
+			add_core_of = CRO
+		}
+		1116 = { add_core_of = SER }
+		1117 = { add_core_of = SER }
+		hidden_effect = {
+			if = {
+				limit = {
+					1110 = { is_owned_by = ROOT }
+				}
+				CRO = {
+					transfer_state = 1110
+				}
+				1110 = {
+					remove_core_of = BOS
+					remove_core_of = HRZ
+				}
+				1110 = {
+					remove_core_of = YUG
+					remove_core_of = DLM
+					add_core_of = CRO
+					add_core_of = DLM # to keep the original order
+				}
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+# Deciding about how to dissolve Serbia and who gets what in the YUG_dissolve_serbia focus
+country_event = {
+	id = yugofocus.6
+	title = yugofocus.6.t
+	desc = yugofocus.6.d
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.6.a # Give something to the claimants? (Albania, Bulgaria)
+		trigger = {
+			OR = {
+				ALB = { exists = yes }
+				BUL = { exists = yes }
+			}
+		}
+		country_event = yugofocus.7
+		ai_chance = {
+			base = 60
+		}
+	}
+	option = {
+		name = yugofocus.6.b # Nope
+		country_event = yugofocus.10
+		ai_chance = {
+			base = 40
+		}
+	}
+}
+
+# What to give to the claimants?
+country_event = {
+	id = yugofocus.7
+	title = yugofocus.7.t
+	desc = yugofocus.7.d
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.7.a # Historical Albanian and Bulgarian borders of 1941
+		trigger = {
+			ALB = { exists = yes }
+			BUL = { exists = yes }
+		}
+		if = {
+			limit = {
+				1118 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1118
+			}
+			1118 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1120 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1120
+			}
+			1120 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1121 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1121
+			}
+			1121 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1122 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1122
+			}
+			1122 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				1124 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1124
+			}
+			1124 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				802 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 802
+			}
+			802 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				1128 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1128
+			}
+			1128 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				970 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 970
+			}
+			970 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				106 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 106
+			}
+			106 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				803 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 803
+			}
+			803 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1127 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 1127
+			}
+			1127 = {
+				remove_core_of = ROOT
+			}
+		}
+		country_event = yugofocus.10
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = yugofocus.7.b # Historical  Bulgarian borders of 1941, Keep Novi Pazar areas from Albanian claims
+		trigger = {
+			ALB = { exists = yes }
+			BUL = { exists = yes }
+		}
+		if = {
+			limit = {
+				1118 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1118
+			}
+			1118 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1120 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1120
+			}
+			1120 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1121 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1121
+			}
+			1121 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				802 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 802
+			}
+			802 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				1128 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1128
+			}
+			1128 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				970 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 970
+			}
+			970 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				106 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 106
+			}
+			106 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				803 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 803
+			}
+			803 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1127 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 1127
+			}
+			1127 = {
+				remove_core_of = ROOT
+			}
+		}
+		ALB = {
+			add_opinion_modifier = { 
+					target = ROOT
+					modifier = huge_increase
+			}
+		}
+		BUL = {
+			add_opinion_modifier = { 
+					target = ROOT
+					modifier = huge_increase
+			}
+		}
+		country_event = yugofocus.10
+		ai_chance = {
+			base = 0
+		}
+	}
+	option = {
+		name = yugofocus.7.c # Decide separately
+		if = {
+			limit = {
+				ALB = { exists = yes }
+			}
+			country_event = yugofocus.8
+		}
+		else = {
+			country_event = yugofocus.9
+		}
+		ai_chance = {
+			base = 0
+		}
+	}
+}
+
+# Decide separately what to give to Albania/Bulgaria - Albania
+country_event = {
+	id = yugofocus.8
+	title = yugofocus.8.t
+	desc = yugofocus.8.desc
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.7.a # Historical Albanian borders of 1941
+		if = {
+			limit = {
+				1118 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1118
+			}
+			1118 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1120 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1120
+			}
+			1120 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1121 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1121
+			}
+			1121 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1122 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1122
+			}
+			1122 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1124 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1124
+			}
+			1124 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				802 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 802
+			}
+			802 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				1128 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1128
+			}
+			1128 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				970 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 970
+			}
+			970 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		ALB = {
+			add_opinion_modifier = { 
+					target = ROOT
+					modifier = huge_increase
+			}
+		}
+		if = {
+			limit = {
+				BUL = { exists = yes }
+			}
+			country_event = yugofocus.9
+		}
+		else = {
+			country_event = yugofocus.10
+		}
+	}
+	option = {
+		name = yugofocus.7.b # Give Albania almost all, but Keep Novi Pazar areas from Albanian claims
+		trigger = {
+			ALB = { exists = yes }
+			BUL = { exists = yes }
+		}
+		if = {
+			limit = {
+				1118 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1118
+			}
+			1118 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1120 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1120
+			}
+			1120 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1121 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1121
+			}
+			1121 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				802 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 802
+			}
+			802 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				1128 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1128
+			}
+			1128 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		if = {
+			limit = {
+				970 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 970
+			}
+			970 = {
+				remove_core_of = ROOT
+				add_core_of = ALB
+			}
+		}
+		ALB = {
+			add_opinion_modifier = { 
+					target = ROOT
+					modifier = large_increase
+			}
+		}
+		if = {
+			limit = {
+				BUL = { exists = yes }
+			}
+			country_event = yugofocus.9
+		}
+		else = {
+			country_event = yugofocus.10
+		}
+	}
+	option = {
+		name = yugofocus.8.c # Minimal Albanian claims only
+		trigger = {
+			ALB = { exists = yes }
+		}
+		if = {
+			limit = {
+				1118 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1118
+			}
+			1118 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1120 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1120
+			}
+			1120 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1121 = { is_owned_by = ROOT }
+			}
+			ALB = {
+				transfer_state = 1121
+			}
+			1121 = {
+				remove_core_of = ROOT
+			}
+		}
+		ALB = {
+			add_opinion_modifier = { 
+					target = ROOT
+					modifier = small_increase
+			}
+		}
+		if = {
+			limit = {
+				BUL = { exists = yes }
+			}
+			country_event = yugofocus.9
+		}
+		else = {
+			country_event = yugofocus.10
+		}
+	}
+	option = {
+		name = yugofocus.8.d # Give nothing
+		trigger = {
+			ALB = { exists = yes }
+			BUL = { exists = yes }
+		}
+		if = {
+			limit = {
+				BUL = { exists = yes }
+			}
+			country_event = yugofocus.9
+		}
+		else = {
+			country_event = yugofocus.10
+		}
+	}
+}
+
+# Decide separately what to give to Albania/Bulgaria - Bulgaria
+country_event = {
+	id = yugofocus.9
+	title = yugofocus.9.t
+	desc = yugofocus.9.desc
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.7.a # Historical Bulgarian borders of 1941
+		trigger = {
+			NOT = {
+				970 = { is_owned_by = ROOT }
+			}
+		}
+		if = {
+			limit = {
+				106 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 106
+			}
+			106 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				803 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 803
+			}
+			803 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				1127 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 1127
+			}
+			1127 = {
+				remove_core_of = ROOT
+			}
+		}
+		BUL = {
+			add_opinion_modifier = { 
+					target = ROOT
+					modifier = huge_increase
+			}
+		}
+		country_event = yugofocus.10
+	}
+	option = {
+		name = yugofocus.9.b # Historical  Bulgarian borders + Debar
+		trigger = {
+			970 = { is_owned_by = ROOT }
+		}
+		if = {
+			limit = {
+				106 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 106
+			}
+			106 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				803 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 803
+			}
+			803 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				970 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 970
+			}
+			970 = {
+				remove_core_of = ROOT
+				add_claim_by = BUL
+			}
+		}
+		if = {
+			limit = {
+				1127 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 1127
+			}
+			1127 = {
+				remove_core_of = ROOT
+			}
+		}
+		BUL = {
+			add_opinion_modifier = { 
+					target = ROOT
+					modifier = huge_increase
+			}
+		}
+		country_event = yugofocus.10
+	}
+	option = {
+		name = yugofocus.9.c # Only East Macedonia
+		trigger = {
+			NOT = {
+				970 = { is_owned_by = ROOT }
+			}
+		}
+		if = {
+			limit = {
+				106 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 106
+			}
+			106 = {
+				remove_core_of = ROOT
+			}
+		}
+		BUL = {
+			add_opinion_modifier = { 
+					target = ROOT
+					modifier = medium_increase
+			}
+		}
+		country_event = yugofocus.10
+	}
+	option = {
+		name = yugofocus.9.d # Only Macedonia
+		trigger = {
+			970 = { is_owned_by = ROOT }
+		}
+		if = {
+			limit = {
+				106 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 106
+			}
+			106 = {
+				remove_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				970 = { is_owned_by = ROOT }
+			}
+			BUL = {
+				transfer_state = 970
+			}
+			970 = {
+				remove_core_of = ROOT
+				add_claim_by = BUL
+			}
+		}
+		BUL = {
+			add_opinion_modifier = { 
+					target = ROOT
+					modifier = large_increase
+			}
+		}
+		country_event = yugofocus.10
+	}
+	option = {
+		name = yugofocus.9.e # Give nothing
+		trigger = {
+			ALB = { exists = yes }
+		}
+		country_event = yugofocus.10
+	}
+}
+
+# Should we release the Sandzak of Novi Pazar?
+country_event = {
+	id = yugofocus.10
+	title = yugofocus.10.t
+	desc = yugofocus.10.d
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.10.a # Never!
+		hidden_effect = {
+			if = {
+				limit = {
+					OR = {
+						1119 = { is_owned_by = ROOT }
+						1120 = { is_owned_by = ROOT }
+						1121 = { is_owned_by = ROOT }
+						1122 = { is_owned_by = ROOT }
+						1123 = { is_owned_by = ROOT }
+						1124 = { is_owned_by = ROOT }
+					}
+				}
+				country_event = yugofocus.11
+			}
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = yugofocus.10.b # Of course!
+		release_puppet = NOV
+		NOV = { custom_effect_tooltip = create_one_units_tt }
+		hidden_effect = {
+			NOV = { save_event_target_as = released_nation_target }
+			event_target:released_nation_target = {
+				division_template = {
+					name = "Yugoslavian Division"
+					priority = 1
+					division_names_group = YUG_INF_01
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+				
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+				
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { PREV = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"Sandzak Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+						owner = PREV
+					}
+				}
+			}
+		}
+		set_autonomy = { target = NOV autonomy_state = autonomy_integrated_puppet }
+		hidden_effect = {
+			if = {
+				limit = {
+					OR = {
+						1119 = { is_owned_by = ROOT }
+						1120 = { is_owned_by = ROOT }
+						1121 = { is_owned_by = ROOT }
+						1122 = { is_owned_by = ROOT }
+						1123 = { is_owned_by = ROOT }
+						1124 = { is_owned_by = ROOT }
+					}
+				}
+				country_event = yugofocus.11
+			}
+			else = {
+				release_puppet = MNT
+				MNT = {
+					custom_effect_tooltip = create_one_units_tt
+				}
+				hidden_effect = {
+					MNT = { save_event_target_as = released_nation_target }
+					event_target:released_nation_target = {
+						division_template = {
+							name = "Yugoslavian Division"
+							priority = 1
+							division_names_group = YUG_INF_01
+							regiments = {
+								infantry = { x = 0 y = 0 }
+								infantry = { x = 0 y = 1 }
+								infantry = { x = 0 y = 2 }
+				
+								infantry = { x = 1 y = 0 }
+								infantry = { x = 1 y = 1 }
+								infantry = { x = 1 y = 2 }
+				
+								infantry = { x = 2 y = 0 }
+								infantry = { x = 2 y = 1 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+							}
+						}
+						random_owned_controlled_state = {
+							limit = { PREV = { has_full_control_of_state = PREV } }
+							create_unit = {
+								division = "name = \"Montenegrin Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+								owner = PREV
+							}
+						}
+					}
+				}
+				set_autonomy = { target = MNT autonomy_state = autonomy_integrated_puppet }
+				if = {
+					limit = {
+						802 = { is_owned_by = ROOT }
+					}
+					release_puppet = KOS 
+					KOS = {
+						custom_effect_tooltip = create_one_units_tt
+					}
+					hidden_effect = {
+						KOS = { save_event_target_as = released_nation_target }
+						event_target:released_nation_target = {
+							division_template = {
+								name = "Yugoslavian Division"
+								priority = 1
+								division_names_group = YUG_INF_01
+								regiments = {
+									infantry = { x = 0 y = 0 }
+									infantry = { x = 0 y = 1 }
+									infantry = { x = 0 y = 2 }
+				
+									infantry = { x = 1 y = 0 }
+									infantry = { x = 1 y = 1 }
+									infantry = { x = 1 y = 2 }
+				
+									infantry = { x = 2 y = 0 }
+									infantry = { x = 2 y = 1 }
+								}
+								support = {
+									engineer = { x = 0 y = 0 }
+								}
+							}
+							random_owned_controlled_state = {
+								limit = { PREV = { has_full_control_of_state = PREV } }
+								create_unit = {
+									division = "name = \"Kosovan Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+									owner = PREV
+								}
+							}
+						}
+					}
+					set_autonomy = { target = KOS autonomy_state = autonomy_integrated_puppet }
+				}
+				if = {
+					limit = {
+						OR = {
+							106 = { is_owned_by = ROOT }
+							970 = { is_owned_by = ROOT }
+						}
+					}
+					release_puppet = MAC
+					MAC = {
+						custom_effect_tooltip = create_two_units_tt
+					}
+					hidden_effect = {
+						MAC = { save_event_target_as = released_nation_target }
+						event_target:released_nation_target = {
+							division_template = {
+								name = "Yugoslavian Division"
+								priority = 1
+								division_names_group = YUG_INF_01
+								regiments = {
+									infantry = { x = 0 y = 0 }
+									infantry = { x = 0 y = 1 }
+									infantry = { x = 0 y = 2 }
+				
+									infantry = { x = 1 y = 0 }
+									infantry = { x = 1 y = 1 }
+									infantry = { x = 1 y = 2 }
+				
+									infantry = { x = 2 y = 0 }
+									infantry = { x = 2 y = 1 }
+								}
+								support = {
+									engineer = { x = 0 y = 0 }
+								}
+							}
+							random_owned_controlled_state = {
+								limit = { PREV = { has_full_control_of_state = PREV } }
+								create_unit = {
+									division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+									owner = PREV
+								}
+							}
+							random_owned_controlled_state = {
+								limit = { PREV = { has_full_control_of_state = PREV } }
+								create_unit = {
+									division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+									owner = PREV
+								}
+							}
+						}
+					}
+					set_autonomy = { target = MAC autonomy_state = autonomy_integrated_puppet }
+				}
+			}
+		}
+		ai_chance = {
+			base = 0
+		}
+	}
+	option = {
+		name = yugofocus.10.c # It should be attached to Bosnia
+		trigger = {
+			BOS = { exists = yes }
+		}
+		effect_tooltip ={
+			BOS = {
+				annex_country = {
+				target = NOV
+				transfer_troops = yes } 
+			}
+		}
+		hidden_effect = {
+			release_puppet = NOV
+			set_autonomy = { target = NOV autonomy_state = autonomy_integrated_puppet }
+			NOV = { save_event_target_as = released_nation_target }
+			event_target:released_nation_target = {
+				division_template = {
+					name = "Yugoslavian Division"
+					priority = 1
+					division_names_group = YUG_INF_01
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+				
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+				
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { PREV = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"Sandzak Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+						owner = PREV
+					}
+				}
+			}
+			BOS = {
+				annex_country = {
+				target = NOV
+				transfer_troops = yes } 
+			}
+			if = {
+				limit = {
+					OR = {
+						1119 = { is_owned_by = ROOT }
+						1120 = { is_owned_by = ROOT }
+						1121 = { is_owned_by = ROOT }
+						1122 = { is_owned_by = ROOT }
+						1123 = { is_owned_by = ROOT }
+						1124 = { is_owned_by = ROOT }
+					}
+				}
+				country_event = yugofocus.11
+			}
+			else = {
+				release_puppet = MNT
+				MNT = {
+					custom_effect_tooltip = create_one_units_tt
+				}
+				hidden_effect = {
+					MNT = { save_event_target_as = released_nation_target }
+					event_target:released_nation_target = {
+						division_template = {
+							name = "Yugoslavian Division"
+							priority = 1
+							division_names_group = YUG_INF_01
+							regiments = {
+								infantry = { x = 0 y = 0 }
+								infantry = { x = 0 y = 1 }
+								infantry = { x = 0 y = 2 }
+				
+								infantry = { x = 1 y = 0 }
+								infantry = { x = 1 y = 1 }
+								infantry = { x = 1 y = 2 }
+				
+								infantry = { x = 2 y = 0 }
+								infantry = { x = 2 y = 1 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+							}
+						}
+						random_owned_controlled_state = {
+							limit = { PREV = { has_full_control_of_state = PREV } }
+							create_unit = {
+								division = "name = \"Montenegrin Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+								owner = PREV
+							}
+						}
+					}
+				}
+				set_autonomy = { target = MNT autonomy_state = autonomy_integrated_puppet }
+				if = {
+					limit = {
+						802 = { is_owned_by = ROOT }
+					}
+					release_puppet = KOS 
+					KOS = {
+						custom_effect_tooltip = create_one_units_tt
+					}
+					hidden_effect = {
+						KOS = { save_event_target_as = released_nation_target }
+						event_target:released_nation_target = {
+							division_template = {
+								name = "Yugoslavian Division"
+								priority = 1
+								division_names_group = YUG_INF_01
+								regiments = {
+									infantry = { x = 0 y = 0 }
+									infantry = { x = 0 y = 1 }
+									infantry = { x = 0 y = 2 }
+				
+									infantry = { x = 1 y = 0 }
+									infantry = { x = 1 y = 1 }
+									infantry = { x = 1 y = 2 }
+				
+									infantry = { x = 2 y = 0 }
+									infantry = { x = 2 y = 1 }
+								}
+								support = {
+									engineer = { x = 0 y = 0 }
+								}
+							}
+							random_owned_controlled_state = {
+								limit = { PREV = { has_full_control_of_state = PREV } }
+								create_unit = {
+									division = "name = \"Kosovan Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+									owner = PREV
+								}
+							}
+						}
+					}
+					set_autonomy = { target = KOS autonomy_state = autonomy_integrated_puppet }
+				}
+				if = {
+					limit = {
+						OR = {
+							106 = { is_owned_by = ROOT }
+							970 = { is_owned_by = ROOT }
+						}
+					}
+					release_puppet = MAC
+					MAC = {
+						custom_effect_tooltip = create_two_units_tt
+					}
+					hidden_effect = {
+						MAC = { save_event_target_as = released_nation_target }
+						event_target:released_nation_target = {
+							division_template = {
+								name = "Yugoslavian Division"
+								priority = 1
+								division_names_group = YUG_INF_01
+								regiments = {
+									infantry = { x = 0 y = 0 }
+									infantry = { x = 0 y = 1 }
+									infantry = { x = 0 y = 2 }
+				
+									infantry = { x = 1 y = 0 }
+									infantry = { x = 1 y = 1 }
+									infantry = { x = 1 y = 2 }
+				
+									infantry = { x = 2 y = 0 }
+									infantry = { x = 2 y = 1 }
+								}
+								support = {
+									engineer = { x = 0 y = 0 }
+								}
+							}
+							random_owned_controlled_state = {
+								limit = { PREV = { has_full_control_of_state = PREV } }
+								create_unit = {
+									division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+									owner = PREV
+								}
+							}
+							random_owned_controlled_state = {
+								limit = { PREV = { has_full_control_of_state = PREV } }
+								create_unit = {
+									division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+									owner = PREV
+								}
+							}
+						}
+					}
+					set_autonomy = { target = MAC autonomy_state = autonomy_integrated_puppet }
+				}
+			}
+		}
+		ai_chance = {
+			base = 0
+		}
+	}
+}
+
+# Solve the conflicting demands of Serbia, Montenegro and Kosovo (unless we already gave away the conflicting claims (to Albania and Novi Pazar))
+country_event = {
+	id = yugofocus.11
+	title = yugofocus.11.t
+	desc = yugofocus.11.d
+	picture = GFX_report_event_yugoslavian_split
+
+	is_triggered_only = yes
+
+	option = {
+		name = yugofocus.11.a # Preserve the 1913 borders
+
+		release_puppet = MNT
+		MNT = {
+			custom_effect_tooltip = create_one_units_tt
+		}
+		hidden_effect = {
+			MNT = { save_event_target_as = released_nation_target }
+			event_target:released_nation_target = {
+				division_template = {
+					name = "Yugoslavian Division"
+					priority = 1
+					division_names_group = YUG_INF_01
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+				
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+				
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { PREV = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"Montenegrin Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+						owner = PREV
+					}
+				}
+			}
+		}
+		set_autonomy = { target = MNT autonomy_state = autonomy_integrated_puppet }
+		if = {
+			limit = {
+				802 = { is_owned_by = ROOT }
+			}
+			release_puppet = KOS 
+			KOS = {
+				custom_effect_tooltip = create_one_units_tt
+			}
+			hidden_effect = {
+				KOS = { save_event_target_as = released_nation_target }
+				event_target:released_nation_target = {
+					division_template = {
+						name = "Yugoslavian Division"
+						priority = 1
+						division_names_group = YUG_INF_01
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+				
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+				
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Kosovan Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+				}
+			}
+			set_autonomy = { target = KOS autonomy_state = autonomy_integrated_puppet }
+		}
+		if = {
+			limit = {
+				OR = {
+					106 = { is_owned_by = ROOT }
+					970 = { is_owned_by = ROOT }
+				}
+			}
+			release_puppet = MAC
+			MAC = {
+				custom_effect_tooltip = create_two_units_tt
+			}
+			hidden_effect = {
+				MAC = { save_event_target_as = released_nation_target }
+				event_target:released_nation_target = {
+					division_template = {
+						name = "Yugoslavian Division"
+						priority = 1
+						division_names_group = YUG_INF_01
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+				
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+				
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+				}
+			}
+			set_autonomy = { target = MAC autonomy_state = autonomy_integrated_puppet }
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = yugofocus.11.b # Detach the Albanian territories from Montenegro and give them the Northern Sandzak (1941 borders, almost)
+		trigger = {
+			802 = { is_owned_by = ROOT }
+			OR = {
+				1120 = { is_owned_by = ROOT }
+				1121 = { is_owned_by = ROOT }
+				1122 = { is_owned_by = ROOT }
+				1124 = { is_owned_by = ROOT }
+			}
+		}
+		1120 = { add_core_of = KOS }
+		1121 = {
+			add_core_of = KOS
+			remove_core_of = MNT
+		}
+		1122 = { add_core_of = KOS }
+		1124 = {
+			add_core_of = KOS
+			remove_claim_by = MNT
+		}
+		release_puppet = KOS 
+		KOS = {
+			custom_effect_tooltip = create_one_units_tt
+		}
+		hidden_effect = {
+			KOS = { save_event_target_as = released_nation_target }
+			event_target:released_nation_target = {
+				division_template = {
+					name = "Yugoslavian Division"
+					priority = 1
+					division_names_group = YUG_INF_01
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+				
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+				
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { PREV = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"Kosovan Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+						owner = PREV
+					}
+				}
+			}
+		}
+		set_autonomy = { target = KOS autonomy_state = autonomy_integrated_puppet }
+		release_puppet = MNT
+		MNT = {
+			custom_effect_tooltip = create_one_units_tt
+		}
+		hidden_effect = {
+			MNT = { save_event_target_as = released_nation_target }
+			event_target:released_nation_target = {
+				division_template = {
+					name = "Yugoslavian Division"
+					priority = 1
+					division_names_group = YUG_INF_01
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+				
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+				
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { PREV = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"Montenegrin Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+						owner = PREV
+					}
+				}
+			}
+		}
+		set_autonomy = { target = MNT autonomy_state = autonomy_integrated_puppet }
+		if = {
+			limit = {
+				1123 = { is_owned_by = ROOT }
+			}
+			MNT = {
+				transfer_state = 1123
+			}
+			1123 = { add_claim_by = MNT }
+		}
+		if = {
+			limit = {
+				OR = {
+					106 = { is_owned_by = ROOT }
+					970 = { is_owned_by = ROOT }
+				}
+			}
+			release_puppet = MAC
+			MAC = {
+				custom_effect_tooltip = create_two_units_tt
+			}
+			hidden_effect = {
+				MAC = { save_event_target_as = released_nation_target }
+				event_target:released_nation_target = {
+					division_template = {
+						name = "Yugoslavian Division"
+						priority = 1
+						division_names_group = YUG_INF_01
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+				
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+				
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+				}
+			}
+			set_autonomy = { target = MAC autonomy_state = autonomy_integrated_puppet }
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = yugofocus.11.c # Give to Montenegro all their claims
+
+		release_puppet = MNT
+		MNT = {
+			custom_effect_tooltip = create_one_units_tt
+		}
+		hidden_effect = {
+			MNT = { save_event_target_as = released_nation_target }
+			event_target:released_nation_target = {
+				division_template = {
+					name = "Yugoslavian Division"
+					priority = 1
+					division_names_group = YUG_INF_01
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+				
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+				
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { PREV = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"Montenegrin Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+						owner = PREV
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				1123 = { is_owned_by = ROOT }
+			}
+			MNT = {
+				transfer_state = 1123
+			}
+			1123 = { add_claim_by = MNT }
+		}
+		if = {
+			limit = {
+				1124 = { is_owned_by = ROOT }
+			}
+			MNT = {
+				transfer_state = 1124
+			}
+			1124 = { add_claim_by = MNT }
+		}
+		set_autonomy = { target = MNT autonomy_state = autonomy_integrated_puppet }
+		if = {
+			limit = {
+				802 = { is_owned_by = ROOT }
+			}
+			release_puppet = KOS 
+			KOS = {
+				custom_effect_tooltip = create_one_units_tt
+			}
+			hidden_effect = {
+				KOS = { save_event_target_as = released_nation_target }
+				event_target:released_nation_target = {
+					division_template = {
+						name = "Yugoslavian Division"
+						priority = 1
+						division_names_group = YUG_INF_01
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+				
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+				
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Kosovan Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+				}
+			}
+			set_autonomy = { target = KOS autonomy_state = autonomy_integrated_puppet }
+		}
+		if = {
+			limit = {
+				OR = {
+					106 = { is_owned_by = ROOT }
+					970 = { is_owned_by = ROOT }
+				}
+			}
+			release_puppet = MAC
+			MAC = {
+				custom_effect_tooltip = create_two_units_tt
+			}
+			hidden_effect = {
+				MAC = { save_event_target_as = released_nation_target }
+				event_target:released_nation_target = {
+					division_template = {
+						name = "Yugoslavian Division"
+						priority = 1
+						division_names_group = YUG_INF_01
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+				
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+				
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+				}
+			}
+			set_autonomy = { target = MAC autonomy_state = autonomy_integrated_puppet }
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+}

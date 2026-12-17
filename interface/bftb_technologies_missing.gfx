@@ -1,0 +1,187 @@
+spriteTypes = {
+	# Battle for the Bosporus DLC
+	# missing GFX references for the Tech Tree (BBA Air tech tree added after this DLC released)
+
+	## BULGARIA ##
+	SpriteType = {
+		name = "GFX_BUL_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_early_fighter.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_BUL_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_fighter1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_BUL_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_fighter2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_BUL_advanced_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_fighter3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_BUL_iw_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_early_bomber.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_BUL_basic_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_tactical_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_BUL_improved_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_tactical_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_BUL_advanced_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_tactical_bomber3.dds"
+	}
+
+#	SpriteType = {	#no file
+#		name = "GFX_BUL_iw_large_airframe_medium"
+#		texturefile = ""
+#	}
+
+	SpriteType = {
+		name = "GFX_BUL_basic_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_strategic_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_BUL_improved_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_strategic_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_BUL_advanced_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/bul_strategic_bomber3.dds"
+	}
+
+	## GREECE ##
+	SpriteType = {
+		name = "GFX_GRE_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_early_fighter.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_GRE_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_fighter1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_GRE_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_fighter2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_GRE_advanced_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_fighter3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_GRE_iw_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_early_bomber.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_GRE_basic_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_tactical_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_GRE_improved_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_tactical_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_GRE_advanced_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_tactical_bomber3.dds"
+	}
+
+#	SpriteType = {	#no file
+#		name = "GFX_GRE_iw_large_airframe_medium"
+#		texturefile = ""
+#	}
+
+	SpriteType = {
+		name = "GFX_GRE_basic_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_strategic_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_GRE_improved_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_strategic_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_GRE_advanced_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/gre_strategic_bomber3.dds"
+	}
+
+	## TURKEY ##
+	SpriteType = {
+		name = "GFX_TUR_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_early_fighter.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_TUR_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_fighter1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_TUR_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_fighter2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_TUR_advanced_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_fighter3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_TUR_iw_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_early_bomber.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_TUR_basic_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_tactical_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_TUR_improved_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_tactical_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_TUR_advanced_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_tactical_bomber3.dds"
+	}
+
+#	SpriteType = {	#no file
+#		name = "GFX_TUR_iw_large_airframe_medium"
+#		texturefile = ""
+#	}
+
+	SpriteType = {
+		name = "GFX_TUR_basic_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_strategic_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_TUR_improved_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_strategic_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_TUR_advanced_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/tur_strategic_bomber3.dds"
+	}
+}

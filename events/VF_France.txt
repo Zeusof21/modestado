@@ -1,0 +1,425 @@
+﻿add_namespace = fix_appeal_to_overseas_territories
+add_namespace = fix_france_vichy_notification_events
+#part of central africa switches sides (historical)
+country_event = {
+	id = fix_appeal_to_overseas_territories.1
+	title = fix_appeal_to_overseas_territories.1.t
+	desc = fix_appeal_to_overseas_territories.1.d
+	picture = GFX_report_event_felix_eboue
+	is_triggered_only = yes
+	option = {
+		name = lar_appeal_to_overseas_territories.3.a #agree
+		ai_chance = {
+			factor = 100
+		}
+		VIC = { country_event = fix_france_vichy_notification_events.1 }
+		FRA_transfer_central_africa_without_gabon_effect = yes
+	}
+}
+#St Pierre and Miquelon remains with Vichy France
+country_event = {
+	id = fix_appeal_to_overseas_territories.2
+	title = fix_appeal_to_overseas_territories.2.t
+	desc = fix_appeal_to_overseas_territories.2.d
+	picture = GFX_report_event_france_parade
+	is_triggered_only = yes
+	option = {
+		name = lar_appeal_to_overseas_territories.6.a #agree
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#St Pierre and Miquelon switches sides
+country_event = {
+	id = fix_appeal_to_overseas_territories.3
+	title = fix_appeal_to_overseas_territories.3.t
+	desc = fix_appeal_to_overseas_territories.3.d
+	picture = GFX_report_event_felix_eboue
+	is_triggered_only = yes
+	option = {
+		name = lar_appeal_to_overseas_territories.3.a #agree
+		ai_chance = {
+			factor = 80
+		}
+		VIC = { country_event = fix_france_vichy_notification_events.2 }
+		if = {
+			limit = {
+				730 = { CONTROLLER = { original_tag = FRA } }
+			}
+			transfer_state = 730
+		}
+	}
+}
+#Guiana remains with Vichy France
+country_event = {
+	id = fix_appeal_to_overseas_territories.4
+	title = fix_appeal_to_overseas_territories.4.t
+	desc = fix_appeal_to_overseas_territories.4.d
+	picture = GFX_report_event_france_parade
+	is_triggered_only = yes
+	option = {
+		name = lar_appeal_to_overseas_territories.6.a #agree
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Guiana switches sides
+country_event = {
+	id = fix_appeal_to_overseas_territories.5
+	title = fix_appeal_to_overseas_territories.5.t
+	desc = fix_appeal_to_overseas_territories.5.d
+	picture = GFX_report_event_felix_eboue
+	is_triggered_only = yes
+	option = {
+		name = lar_appeal_to_overseas_territories.3.a #agree
+		ai_chance = {
+			factor = 80
+		}
+		VIC = { country_event = fix_france_vichy_notification_events.3 }
+		FRA_transfer_guiana_effect = yes
+	}
+}
+#Martinique with the French Caribbean remains with Vichy France
+country_event = {
+	id = fix_appeal_to_overseas_territories.6
+	title = fix_appeal_to_overseas_territories.6.t
+	desc = fix_appeal_to_overseas_territories.6.d
+	picture = GFX_report_event_france_parade
+	is_triggered_only = yes
+	option = {
+		name = lar_appeal_to_overseas_territories.6.a #agree
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Martinique with the French Caribbean switches sides
+country_event = {
+	id = fix_appeal_to_overseas_territories.7
+	title = fix_appeal_to_overseas_territories.7.t
+	desc = fix_appeal_to_overseas_territories.7.d
+	picture = GFX_report_event_felix_eboue
+	is_triggered_only = yes
+	option = {
+		name = lar_appeal_to_overseas_territories.3.a #agree
+		ai_chance = {
+			factor = 80
+		}
+		VIC = { country_event = fix_france_vichy_notification_events.4 }
+		FRA_transfer_french_caribbean_effect = yes
+	}
+}
+
+# event for Vichy - part of central africa has decided to side with de gaulle
+country_event = {
+	id = fix_france_vichy_notification_events.1
+	title =  fix_france_vichy_notification_events.1.t
+	desc =  LaR_france_vichy_notification_events.1.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { #accept
+		name =  LaR_france_vichy_notification_events.1.a
+		ai_chance = {
+			factor = 100
+		}
+		effect_tooltip = { FRA = { FRA_transfer_central_africa_without_gabon_effect = yes } }
+	}
+}
+
+# event for Vichy - St Pierre and Miquelon has decided to side with de gaulle
+country_event = {
+	id = fix_france_vichy_notification_events.2
+	title =  fix_france_vichy_notification_events.2.t
+	desc =  LaR_france_vichy_notification_events.1.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { #accept
+		name =  LaR_france_vichy_notification_events.1.a
+		ai_chance = {
+			factor = 100
+		}
+		effect_tooltip = { FRA = { transfer_state = 730 } }
+	}
+}
+
+# event for Vichy - Guiana has decided to side with de gaulle
+country_event = {
+	id = fix_france_vichy_notification_events.3
+	title =  fix_france_vichy_notification_events.3.t
+	desc =  LaR_france_vichy_notification_events.1.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { #accept
+		name =  LaR_france_vichy_notification_events.1.a
+		ai_chance = {
+			factor = 100
+		}
+		effect_tooltip = { FRA = { FRA_transfer_guiana_effect = yes } }
+	}
+}
+
+# event for Vichy - Martinique with the French Caribbean has decided to side with de gaulle
+country_event = {
+	id = fix_france_vichy_notification_events.4
+	title =  fix_france_vichy_notification_events.4.t
+	desc =  LaR_france_vichy_notification_events.1.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { #accept
+		name =  LaR_france_vichy_notification_events.1.a
+		ai_chance = {
+			factor = 100
+		}
+		effect_tooltip = { FRA = { FRA_transfer_french_caribbean_effect = yes } }
+	}
+}
+
+# event for Vichy - coup in Gabon
+country_event = {
+	id = fix_france_vichy_notification_events.5
+	title =  fix_france_vichy_notification_events.5.t
+	desc =  LaR_france_vichy_notification_events.7.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { #accept
+		name =  LaR_france_vichy_notification_events.7.a
+		ai_chance = {
+			factor = 100
+		}
+		effect_tooltip = { FRA = { FRA_transfer_gabon_effect = yes } }
+	}
+}
+
+# event for Vichy - coup in St Pierre and Miquelon
+country_event = {
+	id = fix_france_vichy_notification_events.6
+	title =  fix_france_vichy_notification_events.6.t
+	desc =  LaR_france_vichy_notification_events.7.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { #accept
+		name =  LaR_france_vichy_notification_events.7.a
+		ai_chance = {
+			factor = 100
+		}
+		effect_tooltip = { FRA = { transfer_state = 730 } }
+	}
+}
+
+# event for Vichy - coup in Guiana
+country_event = {
+	id = fix_france_vichy_notification_events.7
+	title =  fix_france_vichy_notification_events.7.t
+	desc =  LaR_france_vichy_notification_events.7.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { #accept
+		name =  LaR_france_vichy_notification_events.7.a
+		ai_chance = {
+			factor = 100
+		}
+		effect_tooltip = { FRA = { FRA_transfer_guiana_effect = yes } }
+	}
+}
+
+# event for Vichy - coup in Martinique
+country_event = {
+	id = fix_france_vichy_notification_events.8
+	title =  fix_france_vichy_notification_events.8.t
+	desc =  LaR_france_vichy_notification_events.7.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { #accept
+		name =  LaR_france_vichy_notification_events.7.a
+		ai_chance = {
+			factor = 100
+		}
+		effect_tooltip = { FRA = { FRA_transfer_french_caribbean_effect = yes } }
+	}
+}
+
+# event for Vichy - Gabon defects to Free France
+country_event = {
+	id = fix_france_vichy_notification_events.9
+	title =  fix_france_vichy_notification_events.9.t
+	desc =  LaR_france_vichy_notification_events.1.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { #accept
+		name =  LaR_france_vichy_notification_events.1.a
+		ai_chance = {
+			factor = 100
+		}
+		effect_tooltip = { FRA = { FRA_transfer_gabon_effect = yes } }
+	}
+}
+
+add_namespace = FRA_gabon_intervention
+
+#attackers win gabon intervention
+country_event = {
+	id = FRA_gabon_intervention.1
+	title = FRA_gabon_intervention.1.t
+	desc = FRA_gabon_intervention.1.desc
+	picture = GFX_report_event_france_victory_syria
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { has_template = "Central Africa Intervention Force" }
+				delete_unit_template_and_units = { division_template = "Central Africa Intervention Force" }
+			}
+			if = {
+				limit = { has_template = "Gabon Defense Force" }
+				delete_unit_template_and_units = { division_template = "Central Africa Defense Force" }
+			}
+			if = {
+				limit = {
+					NOT = { tag = FRA }
+				}
+				FRA = { country_event = FRA_gabon_intervention.11 } #due to border wars being weird, we might end up in a situation where another country is fighting the border war on French behalf. This ensures that the French are kept in the loop
+			}
+		}
+	}
+	option = {
+		name = FRA_gabon_intervention.1.a
+		every_state = {
+			limit = {
+				is_core_of = GAB
+			}
+			event_target:free_france = {
+				transfer_state = PREV
+			}
+		}
+	}
+}
+
+country_event = {
+	id = FRA_gabon_intervention.11
+	title = FRA_gabon_intervention.1.t
+	desc = FRA_gabon_intervention.1.desc
+	picture = GFX_report_event_france_victory_syria
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = FRA_gabon_intervention.1.a
+		effect_tooltip = {
+			every_state = {
+				limit = {
+					is_core_of = GAB
+				}
+				event_target:free_france = {
+					transfer_state = PREV
+				}
+			}
+		}
+	}
+}
+
+#defenders win gabon intervention
+country_event = {
+	id = FRA_gabon_intervention.2
+	title = FRA_gabon_intervention.2.t
+	desc = FRA_gabon_intervention.2.desc
+	picture = GFX_report_event_romanian_soldiers
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { has_template = "Central Africa Intervention Force" }
+				delete_unit_template_and_units = { division_template = "Central Africa Intervention Force" }
+			}
+			if = {
+				limit = { has_template = "Gabon Defense Force" }
+				delete_unit_template_and_units = { division_template = "Central Africa Defense Force" }
+			}
+			if = {
+				limit = {
+					NOT = { tag = FRA }
+				}
+				FRA = { country_event = FRA_gabon_intervention.21 } #due to border wars being weird, we might end up in a situation where another country is fighting the border war on French behalf. This ensures that the French are kept in the loop
+			}
+		}
+	}
+	option = {
+		name = FRA_gabon_intervention.2.a
+		army_experience = 5
+	}
+}
+
+#defenders win gabon intervention
+country_event = {
+	id = FRA_gabon_intervention.21
+	title = FRA_gabon_intervention.2.t
+	desc = FRA_gabon_intervention.2.desc
+	picture = GFX_report_event_romanian_soldiers
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = FRA_gabon_intervention.2.a
+		army_experience = 5
+	}
+}
+
+#gabon intervention stalls out
+country_event = {
+	id = FRA_gabon_intervention.3
+	title = FRA_gabon_intervention.3.t
+	desc = FRA_gabon_intervention.3.desc
+	picture = GFX_report_event_soldiers_in_france
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { has_template = "Central Africa Intervention Force" }
+				delete_unit_template_and_units = { division_template = "Central Africa Intervention Force" }
+			}
+			if = {
+				limit = { has_template = "Gabon Defense Force" }
+				delete_unit_template_and_units = { division_template = "Central Africa Defense Force" }
+			}
+			if = {
+				limit = {
+					NOT = { tag = FRA }
+				}
+				FRA = { country_event = FRA_gabon_intervention.31 } #due to border wars being weird, we might end up in a situation where another country is fighting the border war on French behalf. This ensures that the French are kept in the loop
+			}
+		}
+	}
+	option = {
+		name = FRA_gabon_intervention.3.a
+	}
+}
+
+#gabon intervention stalls out
+country_event = {
+	id = FRA_gabon_intervention.31
+	title = FRA_gabon_intervention.3.t
+	desc = FRA_gabon_intervention.3.desc
+	picture = GFX_report_event_soldiers_in_france
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = FRA_gabon_intervention.3.a
+	}
+}

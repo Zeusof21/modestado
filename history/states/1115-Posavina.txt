@@ -1,0 +1,19 @@
+
+state={
+	id=1115
+	name="STATE_1115"
+	manpower=212181
+
+	state_category = pastoral
+
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = BOS
+		buildings = { infrastructure = 2 }
+	}
+
+	provinces={ 9591 11574 }
+
+	buildings_max_level_factor=1.000
+}

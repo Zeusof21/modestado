@@ -1,0 +1,59 @@
+﻿l_english:
+ 
+ SST_ACTIVITY_ON: "Ship Spawning Tool: £trigger_no"
+ SST_ACTIVITY_OFF: "Ship Spawning Tool: £trigger_yes"
+ SST_STATE_COUNTRY_NAME: "§0[This.GetName]§! in §Y[From.Owner.GetNameDef]§!"
+ SST_HELP: "Help"
+ SST_DELETE: "§H§RDelete all§! ships of every selected kind §!(even the ones that are not spawned by the Toolpack)"
+ SST_ENABLE_CONVOYS: "§HOpen or close the convoy window§!"
+
+ SST_designer_text: "To modify modules, adjust the design BEFORE using the spawn buttons."
+ SST_add_design: "Add design"
+ 
+ SST_ADD_EXPERIENCE: "§HAdd §050§! Navy Experience.§!"
+ SST_REMOVE_EXPERIENCE: "§HSet Navy Experience to §00§!.§!"
+ 
+ DST_EN_de: "§HEnable the spawning of §0destroyers§!§!"
+ DST_DE_de: "§HDisable the spawning of §0destroyers§!§!"
+ DST_EN_lc: "§HEnable the spawning of §0light cruisers§!§!"
+ DST_DE_lc: "§HDisable the spawning of §0light cruisers§!§!"
+ DST_EN_hc: "§HEnable the spawning of §0heavy cruisers§!§!"
+ DST_DE_hc: "§HDisable the spawning of §0heavy cruisers§!§!"
+ DST_EN_bc: "§HEnable the spawning of §0battlecruisers§!§!"
+ DST_DE_bc: "§HDisable the spawning of §0battlecruisers§!§!"
+ DST_EN_bs: "§HEnable the spawning of §0battleships§!§!"
+ DST_DE_bs: "§HDisable the spawning of §0battleships§!§!"
+ DST_EN_ca: "§HEnable the spawning of §0carriers§!§!"
+ DST_DE_ca: "§HDisable the spawning of §0carriers§!§!"
+ DST_EN_sub: "§HEnable the spawning of §0submarines§!§!"
+ DST_DE_sub: "§HDisable the spawning of §0submarines§!§!"
+ 
+ SST_DESIGN_Y_TEXT: "Ship Design Tier"
+
+ sst_y1_text: "Tier 1 (1922)"
+ sst_y2_text: "Tier 2 (1936)"
+ sst_y3_text: "Tier 3 (1939)" #was 1940 until vanilla rebalanced
+ sst_y4_text: "Tier 4 (1943)" #was 1944 until vanilla rebalanced
+ SST_MODDED_ONLY: "Modded Only"
+ sst_y5_text: "Tier 5 (1948)" #somewhat arbitrary since locked behind SPs
+ 
+  SST_SPAWN_1: "§HSpawns §01§! ship of every selected kind in the specified sea§!"
+ SST_SPAWN_5: "§HSpawns §05§! ships of every selected kind  in the specified sea§!"
+ SST_SPAWN_20: "§HSpawns §020§! ships of every selected kind  in the specified sea§!"
+ SST_SPAWN_50: "§HSpawns §050§! ships of every selected kind  in the specified sea§!"
+ SST_SPAWN_CONVOYS_10: "§HAdd §010 Convoys§! to the stockpile of the selected country§!"
+ SST_SPAWN_CONVOYS_50: "§HAdd §050 Convoys§! to the stockpile of the selected country§!"
+ SST_SPAWN_CONVOYS_200: "§HAdd §0200 Convoys§! to the stockpile of the selected country§!"
+ SST_SPAWN_CONVOYS__10: "§HAdd §R-10 Convoys§! to the stockpile of the selected country§!"
+ SST_SPAWN_CONVOYS__50: "§HAdd §R-50 Convoys§! to the stockpile of the selected country§!"
+ SST_SPAWN_CONVOYS__200: "§HAdd §R-200 Convoys§! to the stockpile of the selected country§!"
+ 
+ SST_DESTROYER_TEXT: "Destroyer"
+ SST_LC_TEXT: "Light Cruiser"
+ SST_HC_TEXT: "Heavy Cruiser"
+ SST_BC_TEXT: "Battlecruiser"
+ SST_BS_TEXT: "Battleship"
+ SST_CARRIER_TEXT: "Carrier"
+ SST_SUBMARINE_TEXT: "Submarine"
+ 
+ SST_CONVOYS_TEXT: "Convoys:"

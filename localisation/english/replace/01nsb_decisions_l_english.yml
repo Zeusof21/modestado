@@ -1,0 +1,5 @@
+﻿l_english:
+ SOV_the_head_of_the_nkvd_yezhov_desc:2 "$SOV_nikolay_yezhov$, the current head of the NKVD, is on friendly terms with many of the right opposition. It shouldn't be impossible to convince him that the path we have chosen is the right one for this country. "
+ SOV_concessions_japan_vladivostok_SCW:0 "Offer Transamur to Japan"
+ SOV_concessions_japan_vladivostok_SCW_desc:0 "The Japanese Military have always coveted Transamur. Thus, they should be inclined to help us with an expeditionary force if we use future ownership of the area as a bargaining chip."
+ SOV_concessions_japan_vladivostok_SCW_accept:0 "If accepted, [JAP.GetNameDef] will supply units that fight with the [GetSovietOppositionName] during the war. [JAP.GetNameDefCap] will get control of Transamur at the end of the war."

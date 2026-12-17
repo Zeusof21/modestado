@@ -1,0 +1,120 @@
+﻿#If the soviets are war with Germany and occupying a bordering state with Yugoslavia (state 81 or 82) / Romania changes sides to the soviets, Belgrade will revolt and Yugoslavia turns communist.
+add_namespace = yugorevolt
+
+country_event = {
+	id = yugorevolt.1
+	title = yugorevolt.1.t
+	desc = yugorevolt.1.d
+	picture = GFX_report_event_generic_bombers
+
+	fire_only_once = yes
+
+	trigger = {
+		date > 1941.9.1
+		owns_state = 107
+		has_war_with = SOV
+		YUG = { NOT = { has_completed_focus = YUG_recognize_the_soviet_union }}
+		OR = {
+			AND = {
+				81 = { is_controlled_by = SOV }
+				GER = { has_war_with = SOV }
+				SOV = { has_government = communism }
+			}
+			AND = {
+				82 = { is_controlled_by = SOV }
+				GER = { has_war_with = SOV }
+				SOV = { has_government = communism }
+			}
+			AND = {
+				GER = { has_war_with = SOV }
+				GER = { has_war_with = ROM }
+				ROM = { is_in_faction_with = SOV }
+				ROM = { has_country_flag = romania_has_flipped_sides }
+				SOV = { has_government = communism }
+				date > 1944.1.1
+				OR = {
+					81 = { is_controlled_by = SOV }
+					82 = { is_controlled_by = SOV }
+					81 = { is_controlled_by = ROM }
+					82 = { is_controlled_by = ROM }
+				}
+			}
+			AND = {
+				GER = { has_war_with = SOV }
+				GER = { has_war_with = ROM }
+				ROM = { is_in_faction_with = SOV }
+				SOV = { has_government = communism }
+				ROM = { has_government = communism }
+				OR = {
+					81 = { is_controlled_by = SOV }
+					82 = { is_controlled_by = SOV }
+					81 = { is_controlled_by = ROM }
+					82 = { is_controlled_by = ROM }
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = { 
+		days = 14
+	}
+
+	option = {
+		name = yugorevolt.1.a
+
+		YUG = {
+			transfer_state = 107
+			set_politics = {
+				ruling_party = communism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.7
+			}
+			remove_ideas = king_peter_1
+			remove_ideas = fascist_influence
+			remove_ideas = YUG_idea_axis_capital
+			remove_ideas = YUG_idea_croats_suppressed
+			remove_ideas = YUG_idea_slovene_nationalism_2
+			remove_ideas = YUG_idea_macedonian_opposition_1
+			annex_country = { target = SER }
+			annex_country = { target = MNT }
+			if = {
+				limit = {
+					has_completed_focus = YUG_western_focus
+				}
+				uncomplete_national_focus = {
+					focus = YUG_western_focus
+					uncomplete_children = yes
+				}
+			}
+			complete_national_focus = YUG_recognize_the_soviet_union
+			complete_national_focus = YUG_form_peasant_councils
+			complete_national_focus = YUG_mutual_economic_aid
+			complete_national_focus = YUG_abolish_the_monarchy
+			complete_national_focus = YUG_join_comintern
+			YUG = {
+				declare_war_on = {
+					target = GER
+					type = take_core_state
+					generator = { 108 102 853 163 852 736 }
+				}
+			}
+			YUG = {
+				declare_war_on = {
+					target = CRO
+					type = take_core_state
+					generator = { 109 103 104 804 }
+				}
+			}
+			SOV = {
+				add_to_faction = YUG
+			}
+			hidden_effect = {
+				load_oob = "YUG_revolt"
+			}
+			set_global_flag = YUG_revolt_fired
+		}
+	}
+}

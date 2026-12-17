@@ -1,0 +1,19 @@
+﻿l_braz_por:
+ 
+ 
+ CAT_OPEN: "§HAtivar 'Ferramenta de Anexação de País§!"
+ CAT_CLOSE: "§HDesativar 'Ferramenta de Anexação de País'§!"
+ CAT_ACTIVITY_ON: "Ferramenta de Anexação de País: £trigger_no"
+ CAT_ACTIVITY_OFF: "Ferramenta de Anexação de País: £trigger_yes"
+ CAT_ARMY: "§HPermitir a transferência de líderes do exército e da unidade. Pode ser feito apenas através da anexação.§W"
+ CAT_DE_ARMY: "§HDesativar a anexação e transferência de líderes do exército e da unidade§W"
+ CAT_NAVY: "§HAtivar transferência de líderes da marinha e da marinha§W"
+ CAT_DE_NAVY: "§HDesativar transferência de líderes da Marinha e da MarinhaDesativar transferência de líderes da Marinha e da Marinha§W"
+ CAT_CORING: "§HAtivar Centralização de Estado§!"
+ CAT_DE_CORING: "§HDesativar Centralização de Estados§W"
+ CAT_ANNEXING: "§HHabilitar anexação§!"
+ CAT_DE_ANNEXING: "§HDesabilitar anexação§W"
+ CAT_MARKER: "§HMarcar País§W"
+ CAT_UNMARKER: "§HDesmarcar país§W"
+ CAT_ANNEX: "§HRealizar a transferência de todos os itens selecionados de todos os países selecionados para este país§W"
+ CAT_UNMARK_ALL: "§HDesmarcar todos os países selecionados§W"

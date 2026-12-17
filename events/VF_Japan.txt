@@ -1,0 +1,1083 @@
+﻿# Germans hand over the Far East
+add_namespace = JAP_fix
+
+country_event = { 
+	id = JAP_fix.1
+	title = JAP_fix.1.t
+	desc = JAP_fix.1.d 
+	picture = GFX_report_event_japan_europe_pact
+
+	is_triggered_only = yes
+
+	option = {
+		name = JAP_fix.1.a
+
+		add_stability = 0.15
+		add_war_support = 0.15
+
+		add_political_power = 50
+		JAP = { add_opinion_modifier = { target = GER modifier = partitioned_soviets_together } }
+		GER = { add_opinion_modifier = { target = JAP modifier = partitioned_soviets_together } }
+	}
+}
+# Decide about Transamur (or just Vladivostok)
+
+country_event = { 
+	id = JAP_fix.2
+	title = JAP_fix.2.t
+	desc = JAP_fix.2.desc 
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+
+	option = { # It should be annexed into Japan
+		name = JAP_fix.2.a
+		ai_chance = {
+			base = 20
+		}
+
+		408 = {
+			transfer_state_to = ROOT
+			add_core_of = ROOT
+			remove_core_of = SOV
+			remove_core_of = FER
+		}
+		if = {
+			limit = { owns_state = 409 }
+			409 = {
+				transfer_state_to = ROOT
+				add_core_of = ROOT
+				remove_core_of = SOV
+				remove_core_of = FER
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_vladivostok_annex
+		}
+	}
+
+	option = { # It should be annexed into Manchukuo
+		name = JAP_fix.2.b
+		trigger = {
+			MAN = {
+				exists = yes
+				is_in_faction_with = ROOT
+			}
+		}
+		ai_chance = {
+			base = 80
+		}
+
+		408 = {
+			transfer_state_to = MAN
+			add_core_of = MAN
+			remove_core_of = SOV
+			remove_core_of = FER
+		}
+		if = {
+			limit = { owns_state = 409 }
+			409 = {
+				transfer_state_to = MAN
+				add_core_of = MAN
+				remove_core_of = SOV
+				remove_core_of = FER
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_vladivostok_manchu
+		}
+	}
+
+	option = { # We should make the Vladivostok Imperial Protectorate
+		name = JAP_fix.2.c
+		trigger = {
+			VLA = {
+				exists = no
+			}
+		}
+		ai_chance = {
+			base = 20
+		}
+		408 = {
+			transfer_state_to = VLA
+			remove_core_of = SOV
+			remove_core_of = FER
+		}
+		if = {
+			limit = { owns_state = 409 }
+			409 = {
+				transfer_state_to = VLA
+				remove_core_of = SOV
+				remove_core_of = FER
+			}
+		}
+		ROOT = {
+			puppet = VLA
+			set_autonomy = { 
+				target = VLA
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_vladivostok_state
+		}
+	}
+
+	option = { # Make it a part something bigger, make the Far Eastern Imperial Protectorate
+		name = JAP_fix.2.d
+		trigger = {
+			FER = {
+				exists = no
+			}
+		}
+		ai_chance = {
+			base = 20
+		}
+		408 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		if = {
+			limit = { owns_state = 409 }
+			409 = {
+				transfer_state_to = FER
+				remove_core_of = SOV
+			}
+		}
+		ROOT = {
+			puppet = FER
+			set_autonomy = { 
+				target = FER
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_vladivostok_fer
+		}
+	}
+}
+# Decide about Amur
+
+country_event = { 
+	id = JAP_fix.3
+	title = JAP_fix.3.t
+	desc = JAP_fix.3.d 
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+
+	option = { # Japanese occupation
+		name = JAP_fix.3.a
+		ai_chance = {
+			base = 10
+		}
+
+		560 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		561 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		657 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		hidden_effect = {
+			set_country_flag = JAP_amur_annex
+		}
+	}
+
+	option = { # It should be annexed into Manchukuo (only if we transferred Transamur to them)
+		name = JAP_fix.3.b
+		trigger = {
+			has_country_flag = JAP_vladivostok_manchu
+			MAN = {
+				exists = yes
+				is_in_faction_with = ROOT
+			}
+		}
+		ai_chance = {
+			base = 80
+		}
+
+		560 = {
+			transfer_state_to = MAN
+			add_core_of = MAN
+			remove_core_of = SOV
+		}
+		561 = {
+			transfer_state_to = MAN
+			add_core_of = MAN
+			remove_core_of = SOV
+		}
+		657 = {
+			transfer_state_to = MAN
+			add_core_of = MAN
+			remove_core_of = SOV
+		}
+		hidden_effect = {
+			set_country_flag = JAP_amur_manchu
+		}
+	}
+
+	option = { # Attach to the Far Eastern Imperial Protectorate - we can still set it up if we didn't created at Transamur
+		name = JAP_fix.3.c
+		ai_chance = {
+			base = 20
+			modifier = {
+				has_country_flag = JAP_vladivostok_fer
+				factor = 3
+			}
+		}
+
+		560 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		561 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		657 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		ROOT = {
+			puppet = FER
+			set_autonomy = { 
+				target = FER
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_amur_fer
+		}
+	}
+}
+# Decide about Kamchatka
+
+country_event = { 
+	id = JAP_fix.4
+	title = JAP_fix.4.t
+	desc = JAP_fix.4.desc
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+
+	option = { # Japanese occupation
+		name = JAP_fix.4.a
+		ai_chance = {
+			base = 20
+		}
+
+		562 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		874 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		637 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		822 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		875 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		hidden_effect = {
+			set_country_flag = JAP_kamchatka_annex
+		}
+	}
+
+	option = { # Attach to the Far Eastern Imperial Protectorate
+		name = JAP_fix.4.b
+		ai_chance = {
+			base = 80
+			modifier = {
+				has_country_flag = JAP_vladivostok_fer
+				factor = 1.5
+			}
+			modifier = {
+				has_country_flag = JAP_amur_fer
+				factor = 1.5
+			}
+		}
+		562 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		874 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		637 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		822 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		875 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		ROOT = {
+			puppet = FER
+			set_autonomy = { 
+				target = FER
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_kamchatka_fer
+		}
+	}
+
+	option = { # Attach to the Far Eastern Imperial Protectorate - we can still set it up if we didn't created at Transamur
+		name = JAP_fix.4.c
+		trigger = {
+			CKK = { exists = no }
+		}
+		ai_chance = {
+			base = 0
+		}
+		562 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		874 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		637 = {
+			transfer_state_to = ROOT
+			add_claim_by = ROOT
+			remove_core_of = SOV
+		}
+		822 = {
+			transfer_state_to = CKK
+			remove_core_of = SOV
+			remove_core_of = FER
+		}
+		875 = {
+			transfer_state_to = CKK
+			remove_core_of = SOV
+			remove_core_of = FER
+		}
+		ROOT = {
+			puppet = CKK
+			set_autonomy = { 
+				target = CKK
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_kamchatka_annex_ckk
+		}
+	}
+
+	option = { # Attach to the Far Eastern Imperial Protectorate - we can still set it up if we didn't created at Transamur
+		name = JAP_fix.4.d
+		trigger = {
+			CKK = { exists = no }
+		}
+		ai_chance = {
+			base = 0
+		}
+		562 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		874 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		637 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		822 = {
+			transfer_state_to = CKK
+			remove_core_of = SOV
+			remove_core_of = FER
+		}
+		875 = {
+			transfer_state_to = CKK
+			remove_core_of = SOV
+			remove_core_of = FER
+		}
+		ROOT = {
+			puppet = FER
+			set_autonomy = { 
+				target = FER
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		ROOT = {
+			puppet = CKK
+			set_autonomy = { 
+				target = CKK
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_kamchatka_fer_ckk
+		}
+	}
+}
+# Decide about Yakutia
+
+country_event = { 
+	id = JAP_fix.5
+	title = JAP_fix.5.t
+	desc = JAP_fix.5.d 
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+
+	option = { # Japanese occupation
+		name = JAP_fix.5.a
+		ai_chance = {
+			base = 20
+		}
+		574 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+		}
+		644 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+		}
+		877 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+		}
+		876 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+		}
+		hidden_effect = {
+			set_country_flag = JAP_yakutia_annex
+		}
+	}
+
+	option = { # Release a Sakha protectorate
+		name = JAP_fix.5.b
+		ai_chance = {
+			base = 80
+		}
+		574 = {
+			transfer_state_to = YAK
+			remove_core_of = SOV
+		}
+		644 = {
+			transfer_state_to = YAK
+			remove_core_of = SOV
+		}
+		877 = {
+			transfer_state_to = YAK
+			remove_core_of = SOV
+		}
+		876 = {
+			transfer_state_to = YAK
+			remove_core_of = SOV
+		}
+		ROOT = {
+			puppet = YAK
+			set_autonomy = { 
+				target = YAK
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_yakutia
+		}
+	}
+
+	option = { # Attach to the Far Eastern Imperial Protectorate
+		name = JAP_fix.5.c
+		ai_chance = {
+			base = 10
+			modifier = {
+				has_country_flag = JAP_kamchatka_fer
+				factor = 2.5
+			}
+		}
+		574 = {
+			transfer_state_to = FER
+			add_claim_by = FER
+			remove_core_of = SOV
+		}
+		644 = {
+			transfer_state_to = FER
+			add_claim_by = FER
+			remove_core_of = SOV
+		}
+		877 = {
+			transfer_state_to = FER
+			add_claim_by = FER
+			remove_core_of = SOV
+		}
+		876 = {
+			transfer_state_to = FER
+			add_claim_by = FER
+			remove_core_of = SOV
+		}
+		hidden_effect = {
+			set_country_flag = JAP_yakutia_fer
+		}
+	}
+}
+# Decide about Transbaikal
+
+country_event = { 
+	id = JAP_fix.6
+	title = JAP_fix.6.t
+	desc = JAP_fix.6.desc
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+
+	option = { # Japanese occupation
+		name = JAP_fix.6.a
+		ai_chance = {
+			base = 30
+		}
+		563 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+			remove_core_of = FER
+			add_core_of = BYA
+			add_core_of = FER
+			add_claim_by = ROOT
+		}
+		564 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+			add_claim_by = ROOT
+		}
+		565 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+			add_claim_by = ROOT
+		}
+		hidden_effect = {
+			set_country_flag = JAP_transbaikal_annex
+		}
+	}
+
+	option = { # Release a Buryat-mongol protectorate
+		name = JAP_fix.6.b
+		ai_chance = {
+			base = 70
+		}
+		563 = {
+			transfer_state_to = BYA
+			remove_core_of = SOV
+			remove_core_of = FER
+			add_core_of = BYA
+		}
+		564 = {
+			transfer_state_to = BYA
+			remove_core_of = SOV
+			remove_core_of = FER
+		}
+		565 = {
+			transfer_state_to = BYA
+			remove_core_of = SOV
+			remove_core_of = FER
+			add_core_of = BYA
+		}
+		ROOT = {
+			puppet = BYA
+			set_autonomy = { 
+				target = BYA
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_buryatia
+		}
+	}
+
+	option = { # Attach to the Far Eastern Imperial Protectorate
+		name = JAP_fix.6.c
+		ai_chance = {
+			base = 30
+			modifier = {
+				has_country_flag = JAP_amur_fer
+				factor = 3
+			}
+		}
+		563 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+			add_core_of = BYA
+		}
+		564 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+			remove_core_of = BYA
+			add_core_of = BYA
+		}
+		565 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+		}
+		hidden_effect = {
+			set_country_flag = JAP_transbaikal_fer
+		}
+	}
+
+	option = { # Attach to Mengkukuo
+		name = JAP_fix.6.d
+		trigger = {
+			MEN = {
+				exists = yes
+				is_in_faction_with = ROOT
+				owns_state = 330
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+		563 = {
+			transfer_state_to = MEN
+			remove_core_of = SOV
+			remove_core_of = FER
+			add_core_of = BYA
+			add_core_of = MEN
+		}
+		564 = {
+			transfer_state_to = MEN
+			remove_core_of = SOV
+			remove_core_of = FER
+			add_core_of = MEN
+		}
+		565 = {
+			transfer_state_to = MEN
+			remove_core_of = SOV
+			remove_core_of = FER
+			add_core_of = BYA
+			add_core_of = MEN
+		}
+		hidden_effect = {
+			set_country_flag = JAP_transbaikal_men
+		}
+	}
+}
+# Decide about Irkutsk
+
+country_event = { 
+	id = JAP_fix.7
+	title = JAP_fix.7.t
+	desc = JAP_fix.7.desc
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+
+	option = { # Japanese occupation
+		name = JAP_fix.7.a
+		ai_chance = {
+			base = 10
+		}
+		566 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+			add_core_of = BYA
+			add_claim_by = ROOT
+		}
+		567 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+			add_core_of = FER
+			add_claim_by = ROOT
+		}
+		568 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+			add_core_of = FER
+			add_claim_by = ROOT
+		}
+		hidden_effect = {
+			set_country_flag = JAP_irkutsk_annex
+		}
+	}
+
+	option = { # Attach to the Far Eastern Imperial Protectorate
+		name = JAP_fix.7.b
+		trigger = {
+			has_country_flag = JAP_transbaikal_fer
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 20
+			}
+		}
+		566 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+			add_core_of = FER
+		}
+		567 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+			add_core_of = FER
+		}
+		568 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+			add_core_of = FER
+		}
+		hidden_effect = {
+			set_country_flag = JAP_irkutsk_fer
+		}
+	}
+
+	option = { # Japanese occupation, Cisbaikal to the Buryat-mongol protectorate
+		name = JAP_fix.7.c
+		trigger = {
+			BYA = {
+				exists = yes
+				is_in_faction_with = ROOT
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+		566 = {
+			transfer_state_to = BYA
+			remove_core_of = SOV
+			add_core_of = BYA
+		}
+		567 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+			add_core_of = FER
+			add_claim_by = ROOT
+		}
+		568 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+			add_core_of = FER
+			add_claim_by = ROOT
+		}
+		hidden_effect = {
+			set_country_flag = JAP_irkutsk_annex_bya
+		}
+	}
+
+	option = { # Attach to the Far Eastern Imperial Protectorate, Cisbaikal to the Buryat-mongol protectorate
+		name = JAP_fix.7.d
+		trigger = {
+			BYA = {
+				exists = yes
+				is_in_faction_with = ROOT
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+		566 = {
+			transfer_state_to = BYA
+			remove_core_of = SOV
+			add_core_of = BYA
+		}
+		567 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+			add_core_of = FER
+		}
+		568 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+			add_core_of = FER
+		}
+		hidden_effect = {
+			set_country_flag = JAP_irkutsk_fer_bya
+		}
+	}
+
+	option = { # Japanese occupation, Cisbaikal to Mengkukuo
+		name = JAP_fix.7.e
+		trigger = {
+			has_country_flag = JAP_transbaikal_men
+			MEN = {
+				exists = yes
+				is_in_faction_with = ROOT
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+		566 = {
+			transfer_state_to = MEN
+			remove_core_of = SOV
+			add_core_of = BYA
+			add_core_of = MEN
+		}
+		567 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+			add_core_of = FER
+			add_claim_by = ROOT
+		}
+		568 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+			add_core_of = FER
+			add_claim_by = ROOT
+		}
+		hidden_effect = {
+			set_country_flag = JAP_irkutsk_annex_men
+		}
+	}
+
+	option = { # Attach to the Far Eastern Imperial Protectorate, Cisbaikal to Mengkukuo
+		name = JAP_fix.7.f
+		trigger = {
+			has_country_flag = JAP_transbaikal_men
+			MEN = {
+				exists = yes
+				is_in_faction_with = ROOT
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+		566 = {
+			transfer_state_to = MEN
+			remove_core_of = SOV
+			add_core_of = BYA
+			add_core_of = MEN
+		}
+		567 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+			add_core_of = FER
+		}
+		568 = {
+			transfer_state_to = FER
+			remove_core_of = SOV
+			add_core_of = FER
+		}
+		hidden_effect = {
+			set_country_flag = JAP_irkutsk_fer_men
+		}
+	}
+}
+# Decide about Inner Siberia
+
+country_event = { 
+	id = JAP_fix.8
+	title = JAP_fix.8.t
+	desc = JAP_fix.8.d 
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+
+	option = { # Japanese occupation
+		name = JAP_fix.8.a
+		trigger = {
+			OR = {
+				has_country_flag = JAP_yakutia_annex
+				has_country_flag = JAP_irkutsk_annex
+				has_country_flag = JAP_irkutsk_annex_bya
+				has_country_flag = JAP_irkutsk_annex_men
+			}
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				has_country_flag = JAP_yakutia_annex
+				factor = 2.5
+			}
+			modifier = {
+				OR = {
+					has_country_flag = JAP_irkutsk_annex
+					has_country_flag = JAP_irkutsk_annex_bya
+					has_country_flag = JAP_irkutsk_annex_men
+				}
+				factor = 2.5
+			}
+		}
+
+		575 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+		}
+		576 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+		}
+		516 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+		}
+		878 = {
+			transfer_state_to = ROOT
+			remove_core_of = SOV
+		}
+		hidden_effect = {
+			set_country_flag = JAP_yakutia_annex
+		}
+	}
+
+	option = { # Release indigenious protectorates
+		name = JAP_fix.8.b
+		ai_chance = {
+			base = 50
+		}
+		575 = {
+			transfer_state_to = EVE
+			remove_core_of = SOV
+		}
+		576 = {
+			transfer_state_to = EVE
+			remove_core_of = SOV
+		}
+		516 = {
+			transfer_state_to = TAY
+			remove_core_of = SOV
+		}
+		878 = {
+			transfer_state_to = TAY
+			remove_core_of = SOV
+		}
+		ROOT = {
+			puppet = EVE
+			set_autonomy = { 
+				target = EVE
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		ROOT = {
+			puppet = TAY
+			set_autonomy = { 
+				target = TAY
+				autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+		}
+		hidden_effect = {
+			set_country_flag = JAP_yakutia
+		}
+	}
+
+	option = { # Attach to the Far Eastern Imperial Protectorate
+		name = JAP_fix.8.c
+		trigger = {
+			OR = {
+				has_country_flag = JAP_yakutia_fer
+				has_country_flag = JAP_irkutsk_fer
+				has_country_flag = JAP_irkutsk_fer_bya
+				has_country_flag = JAP_irkutsk_fer_men
+			}
+			FER = {
+				exists = yes
+				is_in_faction_with = ROOT
+			}
+		}
+		ai_chance = {
+			base = 20
+			modifier = {
+				has_country_flag = JAP_yakutia_fer
+				factor = 1.5
+			}
+			modifier = {
+				OR = {
+					has_country_flag = JAP_irkutsk_fer
+					has_country_flag = JAP_irkutsk_fer_bya
+					has_country_flag = JAP_irkutsk_fer_men
+				}
+				factor = 1.5
+			}
+		}
+		575 = {
+			transfer_state_to = FER
+			add_claim_by = FER
+			remove_core_of = SOV
+		}
+		576 = {
+			transfer_state_to = FER
+			add_claim_by = FER
+			remove_core_of = SOV
+		}
+		516 = {
+			transfer_state_to = FER
+			add_claim_by = FER
+			remove_core_of = SOV
+		}
+		878 = {
+			transfer_state_to = FER
+			add_claim_by = FER
+			remove_core_of = SOV
+		}
+		hidden_effect = {
+			set_country_flag = JAP_inner_siberia_fer
+		}
+	}
+}
+
+# Soviets are losing, should we attack them too?
+country_event = { 
+	id = JAP_fix.9
+	title = JAP_fix.9.t
+	desc = JAP_fix.9.d 
+	picture = GFX_report_event_japanese_officers
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = JAP
+		is_subject = no
+		country_exists = SOV
+		SOV = {
+			has_war = yes
+			has_capitulated = no
+			surrender_progress > 0.65
+		}
+		JAP = { NOT = { surrender_progress > 0.35 }}
+		NOT = { has_war_with = SOV }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = { # Yes
+		name = JAP_fix.9.a
+		ai_chance = {
+			base = 1
+		}
+		hidden_effect = {
+			set_country_flag = JAP_strike_north_unlocked
+		}
+	}
+
+	option = { # No
+		name = JAP_fix.9.b
+		ai_chance = {
+			base = 0
+		}
+	}
+}

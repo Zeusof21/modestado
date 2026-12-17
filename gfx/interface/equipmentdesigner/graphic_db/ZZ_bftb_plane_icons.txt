@@ -1,0 +1,836 @@
+### BftB
+TUR = {
+	small_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_TUR_naval_bomber3_medium
+				GFX_TUR_CAS3_medium
+				GFX_TUR_fighter3_medium
+				GFX_TUR_fighter2_medium
+				GFX_TUR_CAS2_medium
+				GFX_TUR_naval_bomber2_medium
+				GFX_TUR_naval_bomber1_medium
+				GFX_TUR_CAS1_medium
+				GFX_TUR_fighter1_medium
+				GFX_TUR_early_fighter_medium
+			}
+			models = {
+				TUR_neutrality_light_plane_entity
+				TUR_democratic_light_plane_entity
+				TUR_communism_light_plane_entity
+				TUR_fascism_light_plane_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_TUR_naval_bomber3_medium
+				GFX_TUR_CAS3_medium
+				GFX_TUR_fighter3_medium
+				GFX_TUR_fighter2_medium
+				GFX_TUR_CAS2_medium
+				GFX_TUR_naval_bomber2_medium
+				GFX_TUR_naval_bomber1_medium
+				GFX_TUR_CAS1_medium
+				GFX_TUR_fighter1_medium
+				GFX_TUR_early_fighter_medium
+			}
+			models = {
+				TUR_neutrality_light_plane_entity
+				TUR_democratic_light_plane_entity
+				TUR_communism_light_plane_entity
+				TUR_fascism_light_plane_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_TUR_heavy_fighter3_medium
+				GFX_TUR_tactical_bomber3_medium
+				GFX_TUR_heavy_fighter2_medium
+				GFX_TUR_tactical_bomber2_medium
+				GFX_TUR_heavy_fighter1_medium
+				GFX_TUR_tactical_bomber1_medium
+				GFX_TUR_early_bomber_medium
+			}
+			models = {
+				TUR_neutrality_medium_plane_entity
+				TUR_democratic_medium_plane_entity
+				TUR_communism_medium_plane_entity
+				TUR_fascism_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_TUR_strategic_bomber3_medium
+				GFX_TUR_strategic_bomber2_medium
+				GFX_TUR_strategic_bomber1_medium
+			}
+			models = {
+				TUR_neutrality_heavy_plane_entity
+				TUR_communism_heavy_plane_entity
+				TUR_fascism_heavy_plane_entity
+			}
+		}
+	}
+	
+	small_plane_airframe_0 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_early_fighter_medium
+			}
+			models = {
+				TUR_neutrality_light_plane_entity
+			}
+		}
+	}
+
+	small_plane_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_fighter1_medium
+			}
+			models = {
+				TUR_fascism_light_plane_entity
+			}
+		}
+	}
+	small_plane_cas_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_CAS1_medium
+			}
+		}
+	}
+	small_plane_naval_bomber_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_naval_bomber1_medium
+			}
+		}
+	}
+	
+	small_plane_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_fighter2_medium
+			}
+			models = {
+				TUR_democratic_light_plane_entity
+			}
+		}
+	}
+	small_plane_cas_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_CAS2_medium
+			}
+		}
+	}
+	small_plane_naval_bomber_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_naval_bomber2_medium
+			}
+		}
+	}
+	
+	small_plane_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_fighter3_medium
+			}
+			models = {
+				TUR_communism_light_plane_entity
+			}
+		}
+	}
+	small_plane_cas_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_CAS3_medium
+			}
+		}
+	}
+	small_plane_naval_bomber_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_naval_bomber3_medium
+			}
+		}
+	}
+	
+	medium_plane_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_tactical_bomber1_medium
+			}
+		}
+	}
+	medium_plane_fighter_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_heavy_fighter1_medium
+			}
+			models = {
+				TUR_communism_medium_plane_entity
+			}
+		}
+	}
+
+	medium_plane_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_tactical_bomber2_medium
+			}
+		}
+	}	
+	medium_plane_fighter_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_heavy_fighter2_medium
+			}
+			models = {
+				TUR_communism_medium_plane_entity
+			}
+		}
+	}
+
+	medium_plane_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_tactical_bomber3_medium
+			}
+		}
+	}
+	medium_plane_fighter_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_heavy_fighter3_medium
+			}
+			models = {
+				TUR_communism_medium_plane_entity
+			}
+		}
+	}
+	
+	large_plane_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_strategic_bomber1_medium
+			}
+		}
+	}
+	large_plane_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_strategic_bomber2_medium
+			}
+		}
+	}
+	large_plane_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_TUR_strategic_bomber3_medium
+			}
+		}
+	}
+}
+
+GRE = {
+	small_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_GRE_naval_bomber3_medium
+				GFX_GRE_CAS3_medium
+				GFX_GRE_fighter3_medium
+				GFX_GRE_fighter2_medium
+				GFX_GRE_CAS2_medium
+				GFX_GRE_naval_bomber2_medium
+				GFX_GRE_naval_bomber1_medium
+				GFX_GRE_CAS1_medium
+				GFX_GRE_fighter1_medium
+				GFX_GRE_early_fighter_medium
+			}
+			models = {
+				GRE_neutrality_light_plane_entity
+				GRE_communism_light_plane_entity
+				GRE_fascism_light_plane_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_GRE_naval_bomber3_medium
+				GFX_GRE_CAS3_medium
+				GFX_GRE_fighter3_medium
+				GFX_GRE_fighter2_medium
+				GFX_GRE_CAS2_medium
+				GFX_GRE_naval_bomber2_medium
+				GFX_GRE_naval_bomber1_medium
+				GFX_GRE_CAS1_medium
+				GFX_GRE_fighter1_medium
+				GFX_GRE_early_fighter_medium
+			}
+			models = {
+				GRE_neutrality_light_plane_entity
+				GRE_communism_light_plane_entity
+				GRE_fascism_light_plane_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_GRE_heavy_fighter3_medium
+				GFX_GRE_tactical_bomber3_medium
+				GFX_GRE_heavy_fighter2_medium
+				GFX_GRE_tactical_bomber2_medium
+				GFX_GRE_heavy_fighter1_medium
+				GFX_GRE_tactical_bomber1_medium
+				GFX_GRE_early_bomber_medium
+			}
+			models = {
+				GRE_neutrality_medium_plane_entity
+				GRE_democratic_medium_plane_entity
+				GRE_communism_medium_plane_entity
+				GRE_fascism_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_GRE_strategic_bomber3_medium
+				GFX_GRE_strategic_bomber2_medium
+				GFX_GRE_strategic_bomber1_medium
+			}
+			models = {
+				GRE_neutrality_heavy_plane_entity
+				GRE_communism_heavy_plane_entity
+				GRE_fascism_heavy_plane_entity
+			}
+		}
+	}
+
+	small_plane_airframe_0 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_early_fighter_medium
+			}
+			models = {
+				GRE_neutrality_light_plane_entity
+			}
+		}
+	}
+
+	small_plane_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_fighter1_medium
+			}
+			models = {
+				GRE_neutrality_light_plane_entity
+			}
+		}
+	}
+	small_plane_cas_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_CAS1_medium
+			}
+			models = {
+				BUL_democratic_light_plane_entity	#C
+			}
+		}
+	}
+	small_plane_naval_bomber_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_naval_bomber1_medium
+			}
+		}
+	}
+	
+	small_plane_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_fighter2_medium
+			}
+			models = {
+				GRE_fascism_light_plane_entity
+			}
+		}
+	}
+	small_plane_cas_airframe_2 = {
+		pool = {
+			weight = 1.3
+			icons = {
+				GFX_GRE_CAS2_medium
+			}
+			models = {
+				BUL_democratic_light_plane_entity	#C
+			}
+		}
+	}
+	small_plane_naval_bomber_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_naval_bomber2_medium
+			}
+		}
+	}
+	
+	small_plane_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_fighter3_medium
+			}
+			models = {
+				GRE_communism_light_plane_entity
+			}
+		}
+	}
+	small_plane_cas_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_CAS3_medium
+			}
+			models = {
+				BUL_democratic_light_plane_entity	#C
+			}
+		}
+	}
+	small_plane_naval_bomber_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_naval_bomber3_medium
+			}
+		}
+	}
+	
+	medium_plane_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_tactical_bomber1_medium
+			}
+		}
+	}
+	medium_plane_fighter_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_heavy_fighter1_medium
+			}
+			models = {
+				GRE_communism_medium_plane_entity
+			}
+		}
+	}
+
+	medium_plane_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_tactical_bomber2_medium
+			}
+		}
+	}	
+	medium_plane_fighter_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_heavy_fighter2_medium
+			}
+			models = {
+				GRE_communism_medium_plane_entity
+			}
+		}
+	}
+
+	medium_plane_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_tactical_bomber3_medium
+			}
+		}
+	}
+	medium_plane_fighter_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_heavy_fighter3_medium
+			}
+			models = {
+				GRE_communism_medium_plane_entity
+			}
+		}
+	}
+	
+	large_plane_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_strategic_bomber1_medium
+			}
+		}
+	}
+	large_plane_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_strategic_bomber2_medium
+			}
+		}
+	}
+	large_plane_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_GRE_strategic_bomber3_medium
+			}
+		}
+	}
+}
+
+BUL = {
+	small_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_BUL_naval_bomber3_medium
+				GFX_BUL_CAS3_medium
+				GFX_BUL_fighter3_medium
+				GFX_BUL_fighter2_medium
+				GFX_BUL_CAS2_medium
+				GFX_BUL_naval_bomber2_medium
+				GFX_BUL_naval_bomber1_medium
+				GFX_BUL_CAS1_medium
+				GFX_BUL_fighter1_medium
+				GFX_BUL_early_fighter_medium
+			}
+			models = {
+				BUL_neutrality_light_plane_entity	#Fight1
+				BUL_democratic_light_plane_entity	#CAS
+				BUL_communism_light_plane_entity	#Fight2
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_BUL_naval_bomber3_medium
+				GFX_BUL_CAS3_medium
+				GFX_BUL_fighter3_medium
+				GFX_BUL_fighter2_medium
+				GFX_BUL_CAS2_medium
+				GFX_BUL_naval_bomber2_medium
+				GFX_BUL_naval_bomber1_medium
+				GFX_BUL_CAS1_medium
+				GFX_BUL_fighter1_medium
+				GFX_BUL_early_fighter_medium
+			}
+			models = {
+				BUL_neutrality_light_plane_entity	#Fight1
+				BUL_democratic_light_plane_entity	#CAS
+				BUL_communism_light_plane_entity	#Fight2
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_BUL_heavy_fighter3_medium
+				GFX_BUL_tactical_bomber3_medium
+				GFX_BUL_heavy_fighter2_medium
+				GFX_BUL_tactical_bomber2_medium
+				GFX_BUL_heavy_fighter1_medium
+				GFX_BUL_tactical_bomber1_medium
+				GFX_BUL_early_bomber_medium
+			}
+			models = {
+				BUL_democratic_medium_plane_entity		#all variants are the exact same plan
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			icons = {
+				GFX_BUL_strategic_bomber3_medium
+				GFX_BUL_strategic_bomber2_medium
+				GFX_BUL_strategic_bomber1_medium
+			}
+			models = {		#all variants are 3 differet planes
+				BUL_democratic_heavy_plane_entity
+				BUL_communism_heavy_plane_entity
+				BUL_fascism_heavy_plane_entity
+			}
+		}
+	}
+
+	small_plane_airframe_0 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_early_fighter_medium
+			}
+		}
+	}
+
+	small_plane_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_fighter1_medium
+			}
+			models = {
+				BUL_neutrality_light_plane_entity	#F1
+			}
+		}
+	}
+	small_plane_cas_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_CAS1_medium
+			}
+			models = {
+				BUL_democratic_light_plane_entity	#C
+			}
+		}
+	}
+	small_plane_naval_bomber_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_naval_bomber1_medium
+			}
+		}
+	}
+	
+	small_plane_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_fighter2_medium
+			}
+			models = {
+				BUL_neutrality_light_plane_entity	#F1
+			}
+		}
+	}
+	small_plane_cas_airframe_2 = {
+		pool = {
+			weight = 1.3
+			icons = {
+				GFX_BUL_CAS2_medium
+			}
+			models = {
+				BUL_democratic_light_plane_entity	#C
+			}
+		}
+	}
+	small_plane_naval_bomber_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_naval_bomber2_medium
+			}
+		}
+	}
+	
+	small_plane_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_fighter3_medium
+			}
+			models = {
+				BUL_neutrality_light_plane_entity	#F1
+			}
+		}
+	}
+	small_plane_cas_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_CAS3_medium
+			}
+			models = {
+				BUL_democratic_light_plane_entity	#C
+			}
+		}
+	}
+	small_plane_naval_bomber_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_naval_bomber3_medium
+			}
+		}
+	}
+	
+	#small_plane_airframe_4 = {
+		#pool = {
+			#weight = 1.1
+			#icons = {
+			#	GFX_ENG_jet_plane_1_medium
+			#}
+			#models = {		#for reference
+			#	ENG_jet_plane_entity
+			#}
+		#}
+	#}
+
+	medium_plane_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_tactical_bomber1_medium
+			}
+		}
+	}
+	medium_plane_fighter_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_heavy_fighter1_medium
+			}
+		}
+	}
+	medium_plane_scout_plane_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_scout_plane1_medium
+			}
+		}
+	}
+	medium_plane_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_tactical_bomber2_medium
+			}
+		}
+	}	
+	medium_plane_fighter_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_heavy_fighter2_medium
+			}
+		}
+	}	
+	medium_plane_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_tactical_bomber3_medium
+			}
+		}
+	}
+	medium_plane_fighter_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_heavy_fighter3_medium
+			}
+		}
+	}
+	
+	large_plane_airframe_1 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_strategic_bomber1_medium
+			}
+		}
+	}
+	large_plane_airframe_2 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_strategic_bomber2_medium
+			}
+		}
+	}
+	large_plane_airframe_3 = {
+		pool = {
+			weight = 1.1
+			icons = {
+				GFX_BUL_strategic_bomber3_medium
+			}
+		}
+	}
+}

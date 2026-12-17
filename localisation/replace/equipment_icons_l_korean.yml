@@ -1,0 +1,115 @@
+﻿l_korean:
+ infantry_equipment: "£crunch_infantry_equipment_texticon 보병 장비"
+ infantry_equipment_short: "£crunch_infantry_equipment_texticon 보병 장비"
+
+ support_equipment_short: "£crunch_support_equipment_texticon 지원 장비"
+ support_equipment: "£crunch_support_equipment_texticon 지원 장비"
+
+ artillery_equipment: "£crunch_artillery_texticon 포병"
+ artillery_equipment_short: "£crunch_artillery_texticon 포병"
+
+ rocket_artillery_equipment: "£crunch_rocketartillery_texticon 로켓포"
+ rocket_artillery_equipment_short: "£crunch_rocketartillery_texticon 로켓포"
+ 
+ super_heavy_artillery_equipment: "£crunch_superheavyartillery_texticon 초중량 곡사포"
+ super_heavy_artillery_equipment_short: "£crunch_superheavyartillery_texticon 초중량 곡사포"
+
+ self_propelled_super_heavy_artillery_equipment: "£crunch_selfpropelledsuperheavyartillery_texticon 자주식 초중량 곡사포"
+ self_propelled_super_heavy_artillery_equipment_short: "£crunch_selfpropelledsuperheavyartillery_texticon 자주 초중량 곡사포"
+
+ anti_air_equipment: "£crunch_antiair_texticon 대공포"
+ anti_air_equipment_short: "£crunch_antiair_texticon 대공포"
+ 
+ anti_tank_equipment: "£crunch_antitank_texticon 대전차포"
+ anti_tank_equipment_short: "£crunch_antitank_texticon 대전차포"
+ 
+ light_tank_flame_chassis: "£crunch_flametank_texticon 경화염방사전차"
+ medium_tank_flame_chassis: "£crunch_flametank_texticon 중형 화염방사전차"
+ heavy_tank_flame_chassis: "£crunch_flametank_texticon 중전차 화염방사전차"
+ 
+ medium_tank_chassis: "£crunch_mediumtank_texticon 중형전차"
+ light_tank_chassis: "£crunch_lighttank_texticon 경전차"
+ heavy_tank_chassis: "£crunch_heavytank_texticon 중전차"
+ modern_tank_chassis: "£crunch_moderntank_texticon 현대식 전차"
+
+ medium_tank_destroyer_chassis: "£crunch_mediumtank_texticon 중형 구축전차"
+ light_tank_destroyer_chassis: "£crunch_lighttank_texticon 경구축전차"
+ heavy_tank_destroyer_chassis: "£crunch_heavytank_texticon 중구축전차"
+ 
+ medium_tank_aa_chassis: "£crunch_mediumtank_texticon 중형 대공전차"
+ light_tank_aa_chassis: "£crunch_lighttank_texticon 경대공전차"
+ heavy_tank_aa_chassis: "£crunch_heavytank_texticon 중대공전차"
+ 
+ medium_tank_artillery_chassis: "£crunch_mediumtank_texticon 중형 자주포"
+ light_tank_artillery_chassis: "£crunch_lighttank_texticon 경자주포"
+ heavy_tank_artillery_chassis: "£crunch_heavytank_texticon 중자주포"
+ 
+ 
+
+ armor: "£crunch_armortechnology_texticon 장갑 기술"
+ 
+ super_heavy_tank_chassis: "£crunch_superheavytank_texticon 초중전차"
+ super_heavy_tank_destroyer_chassis: "£crunch_superheavytank_texticon 초중구축전차"
+ 
+ land_cruiser_chassis: "£crunch_superheavytank_texticon 육상 순양함"
+ 
+ mio_cat_eq_all_heavy_tank: "모든 £crunch_heavyarmortechnology_texticon 중전차 장비"
+ mio_cat_eq_all_medium_tank: "모든 £crunch_mediumarmortechnology_texticon 중형전차 장비"
+ mio_cat_eq_all_light_tank: "모든 £crunch_lightarmortechnology_texticon 경전차 장비"
+ 
+
+ motorized_equipment: "£crunch_motorized_texticon 트럭"
+
+ mechanized_equipment_short: "£crunch_mechanized_texticon 기계화"
+ 
+ armored_car_equipment: "£crunch_armoredcar_texticon 장갑차"
+ 
+ amphibious_mechanized_equipment: "£crunch_amphibiousmech_texticon 수륙양용 차량"
+ amphibious_mechanized_equipment_short: "£crunch_amphibiousmech_texticon 수륙양용 차량"
+ 
+ amphibious_tank_chassis: "£crunch_amphibioustank_texticon 수륙양용 전차"
+ amphibious_tank_equipment_short: "£crunch_amphibioustank_texticon 수륙양용 전차"
+ 
+ light_tank_amphibious_chassis: "£crunch_amphibioustank_texticon 경수륙양용전차"
+ light_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon 경수륙양용전차"
+ medium_tank_amphibious_chassis: "£crunch_amphibioustank_texticon 중형 수륙양용전차"
+ medium_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon 중형 수륙양용전차"
+ heavy_tank_amphibious_chassis: "£crunch_amphibioustank_texticon 중수륙양용전차"
+ heavy_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon 중수륙양용전차"
+ 
+ land_cruiser_equipment: "육상 순양함"
+ land_cruiser_equipment_desc: "$land_cruiser_chassis_desc$"
+ land_cruiser_equipment_1: "육상 순양함"
+ land_cruiser_equipment_1_short: "육상 순양함"
+ 
+#################################################### BUILDINGS
+ 
+ arms_factory: "£crunch_mil_factory_texticon 군수 공장"
+ arms_factory_plural: "£crunch_mil_factory_texticon 군수 공장"
+ 
+ industrial_complex: "£crunch_civ_factory_texticon 민간 공장"
+ industrial_complex_plural: "£crunch_civ_factory_texticon 민간 공장"
+ 
+ dockyard: "£crunch_dockyard_texticon 해군 조선소"
+ dockyard_plural: "£crunch_dockyard_texticon 해군 조선소"
+ 
+ infrastructure: "£crunch_infrastructure_texticon 기반시설"
+ infrastructure_plural: "£crunch_infrastructure_texticon 기반시설"
+ 
+ air_base: "£crunch_airbase_texticon 공군 기지"
+ air_base_plural: "£crunch_airbase_texticon 공군 기지"
+ 
+ naval_base: "£crunch_naval_base_texticon 해군 기지"
+ naval_base_plural: "£crunch_naval_base_texticon 해군 기지"
+ 
+ synthetic_refinery: "£crunch_refinery_texticon 정제소"
+ synthetic_refinery_plural: "£crunch_refinery_texticon 정제소"
+ 
+ fuel_silo: "£crunch_silo_texticon 연료 저장고"
+ fuel_silo_plural: "£crunch_silo_texticon 연료 저장고"
+
+ rail_way: "£crunch_railways_texticon 철도"
+ 
+ EFFECT_ADD_EXTRA_STATE_SHARED_BUILDING_SLOTS: "$COUNT|G$ £crunch_buildingslot_texticon 건설 슬롯 추가"
+ EFFECT_REMOVE_EXTRA_STATE_SHARED_BUILDING_SLOTS: "$COUNT|R$ £crunch_buildingslot_texticon 건설 슬롯 제거"
+```

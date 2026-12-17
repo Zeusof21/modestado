@@ -1,0 +1,17 @@
+characters={
+	ORO_haile_selassie_gugsa = {
+		name = ETH_haile_selassie_gugsa
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_haile_selassie_gugsa
+			}
+		}
+		### Country leader role to be added via event
+		# country_leader = {
+		# 	ideology = fascism_ideology 
+		# 	expire = "1965.1.1.1"
+		# 	traits = { crowned_adder }
+		# 	id = -1
+		# }
+	}
+}

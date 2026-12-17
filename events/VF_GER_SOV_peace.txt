@@ -1,0 +1,720 @@
+﻿#Event for the disappearance of Stalin if he is in power and the Germans capture Moscow (one time)
+#Event for the reappearance of Stalin if the soviets recapture Moscow without peacing out with the Germans (one time)
+#Event chain for a peace between the Sovietunion and the German Reich (If the Germans captured Leningrad, Moscow and Stalingrad and not losing the war against the western allies (or anybody else) yet, while vaning over 50% warscore against the Soviets.
+add_namespace = gersovpeace
+
+
+
+
+# Stalin disappeared when Moscow got captured, who will replace him?
+country_event = {
+	id = gersovpeace.1
+	title = gersovpeace.1.t
+	desc = gersovpeace.1.d
+	picture = GFX_report_event_stalin_01
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_completed_focus = SOV_behead_the_snake
+		SOU = { exists = no }
+		NOT = { has_country_flag = stalin_disappeared }
+		OR = {
+			GER = {
+				controls_state = 219
+				any_other_country = {
+					is_in_faction_with = GER
+					GER = {
+						is_faction_leader = yes
+					}
+					controls_state = 219
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = stalin_disappeared
+		}
+	}
+
+	option = { # Malenkov
+		name = gersovpeace.1.a
+
+		ai_chance = {
+			base = 80
+		}
+
+		# Malenkov becomes the new leader of the Sovietunion
+
+		add_stability = 0.1
+
+		SOV_georgy_malenkov = {
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = stalinism
+					expire = "1965.1.1.1"
+					traits = {}
+				}
+			}
+		}
+
+		remove_trait = {
+			character = SOV_lavrenty_beriya
+			slot = political_advisor
+			trait = head_of_the_nkvd_beriya
+		}
+
+		remove_trait = {
+			character = SOV_lavrenty_beriya
+			slot = political_advisor
+			trait = head_of_the_nkvd_beriya_no_paranoia
+		}
+	}
+
+	option = { # Molotov
+		name = gersovpeace.1.b
+
+		ai_chance = {
+			base = 20
+		}
+
+		# Molotov becomes the new leader of the Sovietunion
+
+		add_stability = 0.1
+
+		SOV_vyacheslav_molotov = {
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = stalinism
+					expire = "1965.1.1.1"
+					traits = { }
+				}
+			}
+		}
+
+		remove_trait = {
+			character = SOV_lavrenty_beriya
+			slot = political_advisor
+			trait = head_of_the_nkvd_beriya
+		}
+
+		remove_trait = {
+			character = SOV_lavrenty_beriya
+			slot = political_advisor
+			trait = head_of_the_nkvd_beriya_no_paranoia
+		}
+	}
+}
+
+# Moscow recaptured, Stalin comes out from hiding
+country_event = {
+	id = gersovpeace.2
+	title = gersovpeace.2.t
+	desc = gersovpeace.2.d
+	picture = GFX_report_event_stalin_01
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_country_flag = stalin_disappeared
+		NOT = { has_country_flag = stalin_reappeared }
+		OR = {
+			SOV = {
+				controls_state = 219
+				any_other_country = {
+					is_in_faction_with = SOV
+					SOV = {
+						is_faction_leader = yes
+					}
+					controls_state = 219
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = stalin_reappeared
+		}
+	}
+
+	option = {
+		name = gersovpeace.2.a
+
+		retire_country_leader = yes
+
+		add_trait = {
+			character = SOV_lavrenty_beriya
+			slot = political_advisor
+			trait = head_of_the_nkvd_beriya_no_paranoia
+		}
+
+		add_stability = 0.05
+
+		hidden_effect = {
+			news_event = { hours = 6 id = news.28 }
+		}
+	}
+}
+
+# We (Soviets) are losing, try to ask for a peace from the Germans?
+country_event = {
+	id = gersovpeace.3
+	title = gersovpeace.3.t
+	desc = gersovpeace.3.d
+	picture = GFX_report_event_german_troops
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		has_war_with = GER
+		surrender_progress > 0.4
+		NOT = { has_global_flag = sovgerpeace1 }
+		GER = { has_government = fascism }
+		GER = { NOT = { surrender_progress > 0.4 }}
+		OR = {
+			AND = {
+				SOV = {
+					has_country_flag = stalin_disappeared
+					NOT = { has_country_flag = stalin_reappeared }
+				}
+			}
+			SOV = { NOT = { has_completed_focus = SOV_behead_the_snake }}
+		}
+		AND = {
+			OR = {
+				GER = {
+					controls_state = 219
+					any_other_country = {
+						is_in_faction_with = GER
+						GER = {
+							is_faction_leader = yes
+						}
+						controls_state = 219
+					}
+				}
+			}
+			OR = {
+				GER = {
+					controls_state = 217
+					any_other_country = {
+						is_in_faction_with = GER
+						GER = {
+							is_faction_leader = yes
+						}
+						controls_state = 217
+					}
+				}
+			}
+			OR = {
+				GER = {
+					controls_state = 195
+					any_other_country = {
+						is_in_faction_with = GER
+						GER = {
+							is_faction_leader = yes
+						}
+						controls_state = 195
+					}
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = sovgerpeace1
+		}
+	}
+
+	option = { #ask for peace
+		name = gersovpeace.3.a
+
+		GER = { country_event = { id = gersovpeace.4 hours = 24 random_hours = 12 }}
+	}
+
+	option = { #nope
+		name = gersovpeace.3.b
+	}
+}
+
+# Soviets asked peace from us, accept it?
+country_event = {
+	id = gersovpeace.4
+	title = gersovpeace.4.t
+	desc = gersovpeace.4.d
+	picture = GFX_report_event_soviet_german_soldier_handshake
+
+	is_triggered_only = yes
+
+	option = { #accept, establish the A-A line as border
+		name = gersovpeace.4.a
+		ai_chance = { factor = 99 }
+
+		IF = {
+			limit = {
+				RKO = { exists = yes }
+			}
+			every_state = {	
+				limit = {
+					GER_is_RKO_state = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = RKO
+			}
+		}
+		IF = {
+			limit = {
+				RKU = { exists = yes }
+			}
+			every_state = {	
+				limit = {
+					GER_is_RKU_state = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = RKU
+			}
+		}
+		IF = {
+			limit = {
+				AND = {
+					RKU = { exists = yes }
+					GER = { has_country_flag = GER_handed_over_greater_romania_to_rku }
+				}
+			}
+			every_state = {	
+				limit = {
+					GER_is_soviet_greater_romania_state = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = RKU
+			}
+		}
+		IF = {
+			limit = {
+				AND = {
+					RKU = { exists = yes }
+					GER = { has_country_flag = GER_handed_over_normal_romania_to_rku }
+				}
+			}
+			every_state = {	
+				limit = {
+					GER_is_additional_soviet_greater_romania_state = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = RKU
+			}
+		}
+		IF = {
+			limit = {
+				RKK = { exists = yes }
+			}
+			every_state = {	
+				limit = {
+					GER_is_RKK_state = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = RKK
+			}
+		}
+		IF = {
+			limit = {
+				RKM = { exists = yes }
+			}
+			every_state = {	
+				limit = {
+					GER_is_RKM_state = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = RKM
+			}
+		}
+		IF = {
+			limit = {
+				AND = {
+					RKU = { exists = yes }
+					GER = { has_country_flag = GER_handed_over_greater_finland_to_rkm }
+				}
+			}
+			every_state = {	
+				limit = {
+					OR = {
+						GER_is_soviet_greater_finland_state = yes
+						GER_is_additional_soviet_greater_finland_state = yes
+					}
+					OR = {
+						is_controlled_by = ROOT
+						any_country = {
+							is_subject_of = ROOT
+							controls_state = PREV
+						}
+					}
+					is_owned_by = SOV
+				}
+				transfer_state_to = RKM
+			}
+		}
+		IF = {
+			limit = {
+				AND = {
+					RKU = { exists = yes }
+					GER = { has_country_flag = GER_handed_over_volga_germany_to_rku }
+					829 = { is_owned_by = SOV }
+				}
+			}
+			829 = { transfer_state_to = RKU }
+		}
+		IF = {
+			limit = {
+				AND = {
+					RKO = { exists = yes }
+					GER = { has_country_flag = GER_expanded_eastwards_rko }
+				}
+			}
+			every_state = {	
+				limit = {
+					GER_is_RKO_state_exp = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = RKO
+			}
+		}
+		IF = {
+			limit = {
+				AND = {
+					RKU = { exists = yes }
+					GER = { has_country_flag = GER_expanded_eastwards_rku }
+				}
+			}
+			every_state = {	
+				limit = {
+					GER_is_RKU_state_exp = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = RKU
+			}
+		}
+		IF = {
+			limit = {
+				AND = {
+					RKU = { exists = yes }
+					GER = { has_country_flag = GER_handed_over_crimea_to_rku }
+					137 = { is_owned_by = SOV }
+				}
+			}
+			137 = { transfer_state_to = RKU }
+		}
+		IF = {
+			limit = {
+				AND = {
+					RKK = { exists = yes }
+					GER = { has_country_flag = GER_expanded_southwards_rkk }
+				}
+			}
+			every_state = {	
+				limit = {
+					GER_is_RKK_state_exp = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = RKK
+			}
+		}
+
+
+
+		IF = {
+			limit = {
+				RKO = { exists = no }
+			}
+			every_state = {	
+				limit = {
+					OR = {
+						GER_is_RKO_state = yes
+						GER_is_RKO_state_exp = yes
+					}
+					is_owned_by = SOV
+				}
+				transfer_state_to = ROOT
+			}
+		}
+		IF = {
+			limit = {
+				RKU = { exists = no }
+			}
+			every_state = {	
+				limit = {
+					OR = {
+						GER_is_RKU_state = yes
+						GER_is_RKU_state_exp = yes
+					}
+					is_owned_by = SOV
+				}
+				transfer_state_to = ROOT
+			}
+		}
+		IF = {
+			limit = {
+				RKM = { exists = no }
+			}
+			every_state = {	
+				limit = {
+					GER_is_RKM_state = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = ROOT
+			}
+		}
+		IF = {
+			limit = {
+				RKK = { exists = no }
+			}
+			every_state = {	
+				limit = {
+					OR = {
+						GER_is_RKK_state = yes
+						GER_is_RKK_state_exp = yes
+					}
+					is_owned_by = SOV
+				}
+				transfer_state_to = ROOT
+			}
+		}
+		IF = {
+			limit = {
+				OR = {
+					is_in_faction_with = ROM
+                			ROM = { has_war_with = SOV }
+				}
+			}
+			every_state = {	
+				limit = {
+					GER_is_soviet_greater_romania_state = yes
+					GER_is_additional_soviet_greater_romania_state = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = ROM
+			}
+		}
+		IF = {
+			limit = {
+				NOT = {
+					is_in_faction_with = ROM
+                			ROM = { has_war_with = SOV }
+                			ROM = { has_government = communism }
+				}
+			}
+			every_state = {	
+				limit = {
+					GER_is_soviet_greater_romania_state = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = ROOT
+			}
+			every_state = {	
+				limit = {
+					GER_is_additional_soviet_greater_romania_state = yes
+					is_owned_by = SOV
+				}
+				transfer_state_to = ROM
+			}
+		}
+		IF = {
+			limit = {
+				OR = {
+					ROM = { exists = no }
+					NOT = {
+						is_in_faction_with = ROM
+                				ROM = { has_war_with = SOV }
+					}
+                			ROM = { has_government = communism }
+				}
+			}
+			every_state = {	
+				limit = {
+					OR = {
+						GER_is_soviet_greater_romania_state = yes
+						GER_is_additional_soviet_greater_romania_state = yes
+					}
+					is_owned_by = SOV
+				}
+				transfer_state_to = GER
+			}
+		}
+		IF = {
+			limit = {
+				FIN = {
+					exists = yes
+					OR = {
+						is_subject_of = ROOT
+						is_in_faction_with = ROOT
+						AND = {
+							has_idea = FIN_the_lone_wolf
+							NOT = {
+								has_country_flag = FIN_already_attempted_an_armistice
+							}
+						}
+					}
+					OR = {
+						owns_state = 722
+						owns_state = 147
+						owns_state = 146
+						owns_state = 929
+					}
+				}
+			}
+			every_state = {	
+				limit = {
+					OR = {
+						GER_is_soviet_greater_finland_state = yes
+						GER_is_additional_soviet_greater_finland_state = yes
+					}
+					is_owned_by = SOV
+				}
+				transfer_state_to = FIN
+			}
+		}
+		IF = {
+			limit = {
+				OR = {
+					FIN = {
+						exists = no
+						NOT = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+						AND = {
+							has_idea = FIN_the_lone_wolf
+							has_country_flag = FIN_already_attempted_an_armistice
+						}
+					}
+					NOT = {
+						OR = {
+							owns_state = 722
+							owns_state = 147
+							owns_state = 146
+							owns_state = 929
+						}
+					}
+				}
+			}
+			every_state = {	
+				limit = {
+					OR = {
+						GER_is_soviet_greater_finland_state = yes
+						GER_is_additional_soviet_greater_finland_state = yes
+					}
+					is_owned_by = SOV
+				}
+				transfer_state_to = GER
+			}
+		}
+		IF = {
+			limit = {
+				OR = {
+					RKU = { exists = no }
+					GER = { NOT = { has_country_flag = GER_handed_over_volga_germany_to_rku }}
+				}
+				829 = { is_owned_by = SOV }
+			}
+			829 = { transfer_state_to = ROOT }
+		}
+		IF = {
+			limit = {
+				OR = {
+					RKU = { exists = yes }
+					GER = { NOT = { has_country_flag = GER_handed_over_crimea_to_rku }}
+				}
+				137 = { is_owned_by = SOV }
+			}
+			137 = { transfer_state_to = ROOT }
+		}
+		hidden_effect = {
+			SOV = { set_capital = { state = 251 }}
+			set_global_flag = sovgerpeace2
+		}
+	}
+
+	option = { #nope
+		name = gersovpeace.5.b
+		ai_chance = { factor = 1 }
+	}
+}
+
+# Sovietunion falls, Stalin is killed in the Metro
+country_event = {
+	id = gersovpeace.5
+	title = gersovpeace.5.t
+	desc = gersovpeace.5.d
+	picture = GFX_report_event_generic_ruins
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = GER
+		SOV = { has_country_flag = stalin_disappeared }
+		SOV = { NOT = { has_country_flag = stalin_reappeared } }
+		SOV = { NOT = { has_country_flag = stalin_died } }
+		has_global_flag = sovgerpeace2
+		OR = {
+			GER = { owns_state = 219 }
+			any_other_country = {
+				is_in_faction_with = GER
+				GER = {
+					is_faction_leader = yes
+				}
+				owns_state = 219
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 3
+	}
+
+	immediate = {
+		hidden_effect = {
+			SOV = { set_country_flag = stalin_died }
+		}
+	}
+
+	option = {
+		name = gersovpeace.5.a
+
+		SOV = { retire_character = SOV_iosif_stalin
+			retire_character = SOV_lavrenty_beriya }
+
+		add_stability = 0.05
+
+		hidden_effect = {
+			every_country = {
+				limit = {
+					NOT = {
+						original_tag = GER
+					}
+				}
+				news_event = { id = fix_news.3 hours = 30 }
+			}
+		}
+	}
+}

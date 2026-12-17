@@ -1,0 +1,147 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					has_start_date > 1939.1.1
+				}
+				set_global_flag = mod_1939start_active	#flag checked in my Enhanced Historical AI mod (to deactivate certain things)
+				524 = {	#taiwan
+					set_compliance = 60
+				}
+				#525 = {	#korea
+				#	set_compliance = 50
+				#}
+				#527 = {	#korea
+				#	set_compliance = 50
+				#}
+				743 = { #Qingdao
+					set_compliance = 20
+					set_resistance = 20
+				}
+				745 = { #dalian
+					set_compliance = 60
+				}
+				609 = {	#east hibei
+					set_compliance = 50
+					set_resistance = 10
+				}
+				608 = { #beijing
+					set_compliance = 40
+					set_resistance = 10
+				}
+				591 = {
+					set_compliance = 20
+					set_resistance = 20
+				}
+				597 = {
+					set_compliance = 20
+					set_resistance = 20
+				}
+				1038 = {
+					set_compliance = 20
+					set_resistance = 20
+				}
+				598 = {
+					set_compliance = 20
+					set_resistance = 20
+				}
+				606 = {
+					set_compliance = 10
+					set_resistance = 20
+				}
+				613 = {
+					set_compliance = 20
+					set_resistance = 20
+				}
+				1034 = {
+					set_compliance = 20
+					set_resistance = 20
+				}
+				1035 = {
+					set_compliance = 5
+					set_resistance = 20
+				}
+				614 = {
+					set_compliance = 20
+					set_resistance = 20
+				}
+				615 = {
+					set_compliance = 0 
+				}
+				749 = {
+					set_compliance = 0 
+				}
+				#Japanese pacific islands
+				647 = {		#Palau, large japanese settlement
+					set_compliance = 80 
+				}
+				684 = {		#Caroline Islands
+					set_compliance = 60 
+				}
+				633 = {		#Marshall islands
+					set_compliance = 60 
+				}
+			}
+		}
+		effect = {		#Setup the Dutch Trade influence
+			if = {
+				limit = {
+					has_start_date > 1939.1.1
+				}
+				ENG = {
+					add_to_variable = { var = eng_gateway_to_europe_influence value = 40 }
+				}
+				GER = {
+					add_to_variable = { var = ger_gateway_to_europe_influence value = 30 }
+				}
+				HOL = {		#total sum
+					set_variable = { var = ger_temp_trade_influence value = GER.ger_gateway_to_europe_influence }
+					subtract_from_variable = { var = ger_temp_trade_influence value = ENG.eng_gateway_to_europe_influence }
+					set_variable = { var = eng_temp_trade_influence value = ENG.eng_gateway_to_europe_influence }
+					subtract_from_variable = { var = eng_temp_trade_influence value = GER.ger_gateway_to_europe_influence }
+					add_to_variable = { var = gateway_to_europe_influence_pp_total value = 140 }	#each influence x2
+					set_country_flag = HOL_gateway_to_europe_britain_lead_flag
+				}
+			}
+		}
+		effect = {		#Block the Demand Dalmatia and Montenegro decision if ITA is AI on historical
+			if = {
+				limit = {
+					has_start_date > 1939.1.1
+					is_historical_focus_on = yes
+					ITA = { is_ai = yes }
+				}
+				YUG = {
+					set_country_flag = ITA_sent_dalmatian_demands
+				}
+				ITA = {
+					set_country_flag = ITA_demanded_montenegro
+				}
+				set_global_flag = dalmatia_mont_fix_active		#set once on startup
+			}
+		}
+	}
+	
+	on_capitulation = {		#clear the flags from above, so ITA AI can demand Montenegro if it goes to Germany for example
+		effect = {
+			if = {
+				limit = {
+					has_start_date > 1939.1.1
+					has_global_flag = dalmatia_mont_fix_active
+					ROOT = {
+						tag = YUG
+					}
+					#ITA = { is_ai = yes }
+				}
+				YUG = {
+					clr_country_flag = ITA_sent_dalmatian_demands
+				}
+				ITA = {
+					clr_country_flag = ITA_demanded_montenegro
+				}
+				clr_global_flag = dalmatia_mont_fix_active
+			}
+		}
+	}
+}

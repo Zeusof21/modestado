@@ -1,0 +1,17 @@
+
+state={
+	id=1105
+	name="STATE_1105"
+	manpower=20388
+
+	state_category = small_island
+
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+		buildings = { infrastructure = 1 }
+	}
+
+	provinces={ 13426 }
+}

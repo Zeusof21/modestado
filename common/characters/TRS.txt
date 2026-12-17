@@ -1,0 +1,16 @@
+characters = {
+	TRS_un = {
+	name = "United Nations Mandate"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TRS/un.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1965.1.1.1"
+    traits = {
+
+    }
+}
+	

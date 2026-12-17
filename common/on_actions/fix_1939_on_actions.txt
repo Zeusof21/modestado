@@ -1,0 +1,151 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					has_start_date > 1939.1.1
+				}
+		284 = {	#NZL focuses
+			add_resource = {
+				type = steel
+				amount = 10
+			}
+			add_resource = {
+				type = oil
+				amount = 5
+			}
+		}
+		every_state = {	#MEX Focus
+			limit = {
+				OR = {
+					state = 480
+					state = 479
+					state = 477
+					state = 476
+				}
+			}
+			add_resource = {
+				type = oil
+				amount = 4
+			}
+		}
+		695 = {	#HOL Focus tree
+			add_resource = {
+				type = oil
+				amount = 24
+			}
+		}
+		if = {
+			limit = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			722 = {	#FIN Focus tree 
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+			}
+			926 = { #TURKU (Pori)	#FIN focus tree
+				add_resource = {
+					type = steel
+					amount = 10
+				}
+				add_resource = {
+					type = chromium
+					amount = 4
+				}
+			}
+		}
+		105 = {	#YUG Focus tree
+			add_resource = {
+				type = tungsten
+				amount = 8
+			}
+		}
+		109 = {	#YUG Focus tree
+			add_resource = {
+				type = chromium
+				amount = 8
+			}
+		}
+		84 = {	#ROM Focus tree
+			add_resource = {
+				type = steel
+				amount = 12
+			}
+		}
+		if = {
+			limit = {
+				has_dlc = "Gotterdammerung"
+			}
+			43 = {	#HUN Focus tree wuw_HUN_expand_the_ganz_muvek (Gott only)
+				add_resource = {
+					type = steel
+					amount = 6
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_dlc = "By Blood Alone"
+			}
+			2 = {	#ITA Focus tree
+				add_resource = {
+					type = steel
+					amount = 8
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_dlc = "No Step Back"
+			}
+			13 = {	#EST shared focus tree
+				add_resource = {
+					type = oil
+					amount = 8
+				}
+			}
+		}
+		56 = {	#GER, from new focus GER_develop_heraeus_facilities
+			add_resource = {
+				type = tungsten
+				amount = 2
+			}
+			add_resource = {
+				type = chromium
+				amount = 2
+			}
+		}
+		59 = {	#GER, from new focus GER_establish_the_reichswerke
+			add_resource = {
+				type = steel
+				amount = 6
+			}
+		}
+		if = {
+			limit = {
+				has_dlc = "Graveyard of Empires"
+			}
+			1011 = {	#Iraq Focus IRQ_found_southern_steel_plants
+				add_resource = {
+					type = steel
+					amount = 8
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_dlc = "No Compromise, No Surrender"
+			}
+			618 = {	#Sinkiang Focus SIK_establish_the_xinjiangneft
+				add_resource = {
+					type = oil
+					amount = 8
+				}
+			}
+		}
+			}
+		}
+	}
+}

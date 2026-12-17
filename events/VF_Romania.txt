@@ -1,0 +1,82 @@
+﻿add_namespace = romaniafix
+country_event = {
+	id = romaniafix.1
+	title = romaniafix.1.t
+	desc = romaniafix.1.d
+	picture = GFX_report_event_generic_bombers
+	
+	trigger = {
+		TAG = ROM
+		GER = { has_war_with = SOV }
+		NOT = { ROM = { has_government = communism } }
+		NOT = { ROM = { is_in_faction_with = SOV } }
+		SOV = {
+			OR = {
+				owns_state = 78
+				owns_state = 80
+				owns_state = 766
+			}
+		}
+	}
+
+	mean_time_to_happen = { days = 1 }
+
+	fire_only_once = yes
+
+	option = {
+		name = romaniafix.1.a
+		ai_chance = {
+			factor = 100
+		}
+
+		ROM = {
+			declare_war_on = {
+				target = SOV
+				type = take_core_state
+				generator = { 78 80 766 }
+			}
+			add_war_support = 0.15
+		}
+
+	}
+	option = {
+		name = romaniafix.1.b
+		ai_chance = {
+			factor = 0
+		}
+
+		add_war_support = -0.05
+
+	}
+}
+
+country_event = {
+	id = romaniafix.2
+	title = romaniafix.2.t
+	desc = romaniafix.2.d
+	picture = GFX_report_event_romania_parliament
+	
+	trigger = {
+		TAG = ROM
+		has_country_flag = romania_has_flipped_sides_com
+		NOT = { ROM = { has_government = communism } }
+		ROM = { is_in_faction_with = SOV }
+	}
+
+	mean_time_to_happen = { months = 28 }
+
+	fire_only_once = yes
+
+	option = {
+		name = romaniafix.2.a
+		set_politics = {
+			ruling_party = communism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = 0.7
+		}
+
+	}
+}

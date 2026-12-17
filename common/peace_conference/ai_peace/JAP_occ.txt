@@ -1,0 +1,223 @@
+# Scripted AI desire for peace actions.
+# See documentation.info file for more detailed scripting information.
+
+peace_ai_desires = {
+    # Soviets Leave alone Southern Japan
+    SOV_japan = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+		NOT = {
+			date > 1946.01.01
+		}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = JAP }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    is_core_of = FSM
+                    is_core_of = GUM
+                    state = 282
+                    state = 524
+                    state = 526
+                    state = 528
+                    state = 529
+                    state = 530
+                    state = 531
+                    state = 532
+                    state = 534
+                    state = 535
+                    state = 645
+                    state = 648
+                    state = 1018
+                    state = 1020
+		}
+            }
+        }
+        ai_desire = -250
+    }
+    # British Leave alone Central amd Northern Japan
+    ENG_japan = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+		NOT = {
+			date > 1946.01.01
+		}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = ENG
+                ENG = { has_war_with = JAP }
+                NOT = { SOV = { has_war_with = ENG } }
+                NOT = { USA = { has_war_with = ENG } }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    is_core_of = FSM
+                    is_core_of = GUM
+                    state = 282
+                    state = 524
+                    state = 526
+                    state = 530
+                    state = 531
+                    state = 532
+                    state = 533
+                    state = 534
+                    state = 535
+                    state = 536
+                    state = 537
+                    state = 555
+                    state = 645
+                    state = 648
+                    state = 655
+                    state = 1019
+		}
+            }
+        }
+        ai_desire = -250
+    }
+    ENG_dont_change_gov_japan = {
+        peace_action_type = { force_government }
+        enable = {
+		NOT = {
+			date > 1946.01.01
+		}
+            FROM = {
+                original_tag = JAP
+            }
+            ROOT = {
+                original_tag = ENG
+                has_government = democratic
+                pc_total_score > 800 # Only attempt if we can puppet most of Japan (with cost modifier now)
+            }
+        }
+        ai_desire = -100
+    }
+    # KMT-China should focus on taking Shikoku
+    CHI_japan = {
+        peace_action_type = { puppet }
+        enable = {
+		NOT = {
+			date > 1946.01.01
+		}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = CHI
+                CHI = { has_war_with = JAP }
+                NOT = { ENG = { has_war_with = CHI } }
+                NOT = { USA = { has_war_with = CHI } }
+                NOT = { SOV = { has_war_with = CHI } }
+            }
+            FROM.FROM.FROM = {
+		state = 530
+            }
+        }
+        ai_desire = 50
+    }
+    # Allies shouldn't preserve Manchukuo
+    allies_noman = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            FROM = {
+                original_tag = MAN
+            }
+            ROOT = {
+                OR = {
+                	original_tag = ENG
+                	original_tag = USA
+            	}
+            }
+            FROM.FROM.FROM = {
+                    is_core_of = MAN
+            }
+        }
+        ai_desire = -250
+    }
+    # Ezo Republic shouldn't be liberated
+    noezo = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            FROM = {
+                original_tag = EZO
+            }
+            FROM.FROM.FROM = {
+		state = 536
+            }
+        }
+        ai_desire = -250
+    }
+    # Ainus shouldn't be liberated
+    noanu = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            FROM = {
+                original_tag = ANU
+            }
+            FROM.FROM.FROM = {
+		state = 536
+		state = 537
+		state = 555
+		state = 655
+            }
+        }
+        ai_desire = -250
+    }
+    # Add hokkaido to Soviet Japan
+    noezo = {
+        peace_action_type = { puppet }
+        enable = {
+            FROM = {
+                original_tag = JAP
+            }
+            FROM.FROM.FROM = {
+		state = 536
+            }
+            ROOT = {
+                original_tag = SOV
+            }
+        }
+        ai_desire = 10
+    }
+    # Soviets will try to retain Manchuria
+    SOV_man = {
+        peace_action_type = take_states
+        enable = {
+            FROM = { tag = ROOT }
+            FROM.FROM.FROM = {
+		state = 328
+		state = 714
+		state = 715
+		state = 716
+		state = 717
+		state = 745
+		state = 761
+            }
+            ROOT = {
+                original_tag = SOV
+            }
+        }
+
+        ai_desire = 100
+    }
+    # Soviets will try to retain Mengkukuo and Rehe
+    SOV_men = {
+        peace_action_type = take_states
+        enable = {
+            FROM = { tag = ROOT }
+            FROM.FROM.FROM = {
+		state = 610
+		state = 611
+		state = 612
+		state = 1039
+		state = 1043
+            }
+            ROOT = {
+                original_tag = SOV
+            }
+        }
+
+        ai_desire = 75
+    }
+}

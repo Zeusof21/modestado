@@ -1,0 +1,53 @@
+characters={
+	BNT_otto_roth={
+		name="Otto Roth"
+		portraits={
+			civilian={
+				large="gfx/leaders/BNT/BNT_roth.png"
+			}
+		}
+		country_leader={
+			ideology=socialism
+			traits = { BNT_peacemaker_of_the_balkans }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	BNT_albert_bartha={
+		name="Albert Bartha"
+		portraits={
+			civilian={
+				large="gfx/leaders/BNT/BNT_Albert_Bartha.png"
+			}
+		}
+		country_leader={
+			ideology=despotism
+			traits = { BNT_steel_fisted_leader }
+			expire="1965.1.1.1"
+			id=-1
+		}
+
+		field_marshal = {
+			traits = { politically_connected war_hero brilliant_strategist career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 4
+		}
+	}
+	BNT_sepp_janko={
+		name="Sepp Janko"
+		portraits={
+			civilian={
+				large="gfx/leaders/BNT/BNT_Sepp_Janko.png"
+			}
+		}
+		country_leader={
+			ideology=gen_nazism
+			traits = { eager_collaborator }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

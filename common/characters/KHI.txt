@@ -1,0 +1,42 @@
+characters = {
+	KHI_said_abdullah_khan_ii = {
+		name = KHI_said_abdullah_khan_ii
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KHI/KHI_said_abdullah_khan_ii.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			traits = { } 
+		}
+	}
+	KHI_nedirbay_aytakov = {
+		name = "Nedirbay Aytakov" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Nedirbay_Aytakov
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			expire = "1938.1.1.1"
+			id = -1
+		}
+	}
+	KHI_junaid_khan = {
+		name = "Junaid Khan" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Junaid_Khan_Muhammet-Kurban_Serdar
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1938.1.1.1"
+			id = -1
+		}
+	}
+}
+	

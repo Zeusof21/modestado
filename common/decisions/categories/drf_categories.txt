@@ -1,0 +1,12 @@
+drf_request_filters_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	allowed = {
+		is_ai = no
+	}
+	visible = {
+		is_ai = no
+	}
+	visible_when_empty = yes
+	priority = 100
+}
+

@@ -1,0 +1,368 @@
+
+### EASTERN FRONT STUFF ###
+
+peace_ai_desires = {
+    # Always take Galicia and Belostok
+    GER_galicia_belostok = {
+        peace_action_type = take_states
+        enable = {
+           tag = GER
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 89
+                    state = 91
+                    state = 97
+                }
+            }
+        }
+        ai_desire = 225
+    }
+
+    # give Karelia to Finland, even if they didn't join to the war unless they turned to communist
+    GER_karelia = {
+        peace_action_type = { take_states liberate }
+        enable = {
+            FROM = {
+                original_tag = FIN
+                NOT = { has_government = communism }
+            }
+            FROM.FROM.FROM = { is_core_of = FIN }
+            ROOT = { original_tag = GER }
+        }
+        ai_desire = 200
+    }
+
+    # give Bessarabia to Romania, even if they didn't join to the war unless they turned to communist
+    GER_bessarabia = {
+        peace_action_type = { take_states liberate }
+        enable = {
+            FROM = {
+                original_tag = ROM
+                NOT = { has_government = communism }
+            }
+            FROM.FROM.FROM = { is_core_of = ROM }
+            ROOT = { original_tag = GER }
+        }
+        ai_desire = 200
+    }
+
+    # Don't take Bessarabia and Transnistria if they are in the Axis and in a war with the soviets
+    GER_bessarabia_transnistria = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+            FROM.FROM.FROM = {
+                OR = {
+                    is_core_of = ROM
+                    state = 192
+                    state = 834
+                    state = 198
+                }
+            }
+            ROOT = {
+                original_tag = GER
+		is_in_faction_with = ROM
+                ROM = { has_war_with = SOV }
+            }
+        }
+        ai_desire = -1000
+    }
+
+    # give Sakhalin to Japan, even if they didn't join to the war unless they turned to communist - this one seems broken, maybe for being in different factions
+    GER_bessarabia = {
+        peace_action_type = { take_states liberate }
+        enable = {
+            FROM = {
+                original_tag = JAP
+                NOT = { has_government = communism }
+            }
+            FROM.FROM.FROM = { is_core_of = JAP }
+            ROOT = { original_tag = GER }
+        }
+        ai_desire = 200
+    }
+
+### YUGOSLAVIAN STUFF ###
+
+    # Take Serbia after the Invasion of Yugoslavia to make it a puppet later
+    GER_serbia = {
+        peace_action_type = take_states
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			GER = { has_government = fascism }
+            FROM.FROM = {
+                original_tag = SER
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 107
+                    state = 108
+                    state = 1125
+                    state = 1126
+                }
+            }
+            ROOT = { original_tag = GER }
+        }
+        ai_desire = 100
+    }
+
+    # Always take North Slovenia
+    GER_slovenia = {
+        peace_action_type = take_states
+        enable = {
+           tag = GER
+            FROM.FROM.FROM = {
+                state = 102
+            }
+        }
+        ai_desire = 125
+    }
+
+    # Retain West Banat in historical
+    GER_banat = {
+        peace_action_type = take_states
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			GER = { has_government = fascism }
+            is_historical_focus_on = yes
+            FROM.FROM.FROM = {
+                state = 764
+            }
+            ROOT = {  original_tag = GER  }
+        }
+        ai_desire = 100
+    }
+
+    # give Macedonia to Bulgaria - seems the mechanism is broken, except at puppets
+    GER_macedonia = {
+        peace_action_type = { take_states liberate }
+        enable = {
+            FROM = {
+                original_tag = BUL
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 106
+                    state = 803
+                    state = 1127
+                }
+            }
+            ROOT = { original_tag = GER }
+        }
+        ai_desire = 100
+    }
+
+    # give Bosnia to Croatia - seems the mechanism is broken, except at puppets
+    GER_croatia = {
+        peace_action_type = take_states
+        enable = {
+            FROM = {
+                original_tag = CRO
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 109
+                    state = 1112
+                    state = 1113
+                    state = 1111
+                    state = 103
+                    state = 1115
+                    state = 1110
+                    state = 804
+                    state = 1114
+                    state = 104
+                    state = 1116
+                    state = 1117
+                }
+            }
+        }
+        ai_desire = 100
+    }
+
+    # give Italian claimed states in case they have too low warscore and in the same faction fought against yugo - seems the mechanism is broken, except at puppets
+    GER_ita_yugo_claims = {
+        peace_action_type = { take_states }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			GER = { has_government = fascism }
+		ROOT = {
+			original_tag = GER
+			is_in_faction_with = ITA
+                	YUG = { has_war_with = ITA }
+		}
+            	FROM = {
+                	original_tag = ITA
+            	}
+            	FROM.FROM.FROM = {
+			OR = {
+				state = 44
+				state = 105
+				state = 802
+				state = 853
+				state = 914
+				state = 934
+				state = 970
+				state = 1118
+				state = 1119
+				state = 1120
+				state = 1121
+				state = 1122
+				state = 1123
+				state = 1124
+				state = 1128
+				state = 1129
+			}
+		}
+        }
+        ai_desire = 50
+    }
+
+    # dont take Hungarian claims if allied with them against yugo
+    GER_yugo_claims_hun = {
+        peace_action_type = { take_states puppet liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+           is_historical_focus_on = yes
+           is_in_faction_with = HUN
+           HUN = { has_war_with = YUG }
+           ROOT = { tag = GER }
+           ROOT.FROM.FROM.FROM = {
+                OR = {
+			state = 1099
+			state = 1100
+			state = 45
+                }
+            }
+        }
+        ai_desire = -200
+    }
+
+    # dont take Italian claims if allied with them against yugo
+    GER_yugo_claims_ita = {
+        peace_action_type = { take_states puppet liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+           is_historical_focus_on = yes
+           is_in_faction_with = ITA
+           ITA = { has_war_with = YUG }
+           ROOT = { tag = GER }
+           ROOT.FROM.FROM.FROM = {
+                OR = {
+                    state = 163
+                    state = 852
+                    state = 1098
+                    state = 1101
+                    state = 1104
+                    state = 1105
+                    state = 1106
+                    state = 1107
+                    state = 1108
+                    state = 105
+                    state = 1118
+                    state = 1119
+                    state = 1120
+                    state = 1121
+                    state = 1122
+                    state = 1123
+                    state = 1124
+                    state = 1128
+                    state = 934
+                    state = 1129
+                }
+            }
+        }
+        ai_desire = -200
+    }
+
+    # dont take Croatian claims if allied with them against yugo
+    GER_yugo_claims_cro = {
+        peace_action_type = { take_states puppet liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+           is_historical_focus_on = yes
+           is_in_faction_with = CRO
+           CRO = { has_war_with = YUG }
+           ROOT = { tag = GER }
+           ROOT.FROM.FROM.FROM = {
+                OR = {
+                    state = 109
+                    state = 1112
+                    state = 1113
+                    state = 1111
+                    state = 103
+                    state = 1109
+                    state = 1110
+                    state = 1114
+                    state = 1115
+                    state = 1116
+                    state = 1117
+                    state = 1104
+                    state = 1105
+                    state = 1106
+                    state = 1108
+                    state = 163
+                    state = 852
+                    state = 1098
+                    state = 1101
+                    state = 1107
+                }
+            }
+        }
+        ai_desire = -200
+    }
+
+    # dont take Bulgarian claims if allied with them against yugo
+    GER_yugo_claims_bul = {
+        peace_action_type = { take_states puppet liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+           is_historical_focus_on = yes
+           is_in_faction_with = BUL
+           BUL = { has_war_with = YUG }
+           ROOT = { tag = GER }
+           ROOT.FROM.FROM.FROM = {
+                OR = {
+                    state = 106
+                    state = 970
+                    state = 803
+                    state = 1127
+                }
+            }
+        }
+        ai_desire = -200
+    }
+}

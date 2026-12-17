@@ -1,0 +1,190 @@
+peace_ai_desires = {
+
+    uk_take_somaliland = {
+        peace_action_type = take_states
+        enable = {
+            FROM.FROM.FROM = {
+                    state = 269
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = 125
+    }
+    uk_take_lybia = {
+        peace_action_type = take_states
+        enable = {
+            FROM.FROM.FROM = {
+                is_core_of = LBA
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = 125
+    }
+    uk_dont_liberate_lybia = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            FROM.FROM.FROM = {
+                is_core_of = LBA
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = -1000
+    }
+    us_dont_contest_lybia = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+            FROM.FROM.FROM = {
+                is_core_of = LBA
+            }
+            ROOT = {
+                original_tag = USA
+		is_in_faction_with = ENG
+            }
+        }
+        ai_desire = -1000
+    }
+    uk_fix_syria1 = {
+        peace_action_type = take_states
+        enable = {
+            FROM.FROM = {
+                original_tag = SYR
+            }
+            FROM.FROM.FROM = {
+                is_core_of = SYR
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = 125
+    }
+    uk_fix_syria2 = {
+        peace_action_type = liberate
+        enable = {
+            FROM.FROM = {
+                original_tag = SYR
+            }
+            FROM.FROM.FROM = {
+                is_core_of = SYR
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = 125
+    }
+    us_dont_contest_syria = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+            FROM.FROM.FROM = {
+                is_core_of = SYR
+            }
+            ROOT = {
+                original_tag = USA
+		is_in_faction_with = ENG
+            }
+        }
+        ai_desire = -1000
+    }
+    uk_give_french_claims = {
+        peace_action_type = take_states
+        enable = {
+            FROM.FROM = {
+                tag = FRA
+            }
+            FROM.FROM.FROM = {
+                is_claimed_by = FRA
+            }
+            ROOT = {
+                original_tag = ENG
+		is_in_faction_with = FRA
+            }
+        }
+        ai_desire = 125
+    }
+    uk_dont_mess_french_claims = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            FROM.FROM.FROM = {
+                is_claimed_by = FRA
+            }
+            ROOT = {
+                original_tag = ENG
+		is_in_faction_with = FRA
+            }
+        }
+        ai_desire = -1000
+    }
+    us_leave_british_to_solve_french_claims = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+            FROM.FROM.FROM = {
+                is_claimed_by = FRA
+            }
+            ROOT = {
+                original_tag = USA
+		is_in_faction_with = ENG
+		is_in_faction_with = FRA
+            }
+        }
+        ai_desire = -75
+    }
+    uk_dont_mess_ethiopia = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            FROM.FROM.FROM = {
+                OR = {
+                	is_core_of = ETH
+                    	state = 550
+            	}
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = -100
+    }
+    us_dont_mess_ethiopia = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+            FROM.FROM.FROM = {
+                OR = {
+                	is_core_of = ETH
+			is_core_of = ERI
+			is_core_of = SOM
+            	}
+            }
+            ROOT = {
+                original_tag = USA
+		is_in_faction_with = ENG
+            }
+        }
+        ai_desire = -100
+    }
+    uk_fix_ethiopia = {
+        peace_action_type = { take_states }
+        enable = {
+            FROM = {
+                original_tag = ETH
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 550
+                    state = 908
+            	}
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = 100
+    }
+}
+
+

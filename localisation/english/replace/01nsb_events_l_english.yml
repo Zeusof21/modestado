@@ -1,0 +1,14 @@
+﻿l_english:
+ NSB_soviet_civil_war_common.100.t:0 "Transamur in Return for Support"
+ NSB_soviet_civil_war_common.100.desc:0 "Opposition groups in [FROM.GetNameDef] are planning an uprising against [FROM.GetLeader]. Their chief negotiator has offered to hand over Transamur after they defeat [FROM.GetLeader], in return for support in case of a civil war."
+ NSB_soviet_civil_war_common.100_exiles.desc:0 "Russian opposition groups in Manchuria are planning an uprising against [FROM.GetLeader]. Their chief negotiator, $SOV_konstantin_rodzayevsky$, has offered to hand over Transamur after they defeat [FROM.GetLeader], in return for Japansese support to the white forces during the civil war."
+ vladivostock_concession_tt:1 "A [ROOT.GetAdjective] expeditionary force led by §Y[?SOV.SOV_japanese_general.GetName]§! will be sent to support the opposition forces.\n§Y[408.GetName]§! and §Y[409.GetName]§! will be transferred to §Y[ROOT.GetName]§! at the end of the Civil War in [SOV.GetNameDef]"
+
+ NSB_soviet_civil_war_common.101.desc:0 "The [FROM.GetAdjective] regime has agreed to our request and will support our cause against the Stalinists with a strong expeditionary force if push comes to shove. Transamur will be theirs once the fighting ends."
+ NSB_soviet_civil_war_common.101.desc_exiles:0 "Our [FROM.GetAdjective] friends have agreed to our request and will support our fight against the Bolsheviks with a strong expeditionary force once we rise up. Handing over Transamur is a high price to pay, but sometimes you have to make sacrifices - at least temporarily."
+
+ NSB_soviet_civil_war_common.102.t:0 "The Japanese Refuse Transamur"
+ NSB_soviet_civil_war_common.102.desc:0 "In a rather unexpected turn of events, the [FROM.GetAdjective] government has turned down the offer of getting the port of Vladivostok and the Transamur area in return for active support against Stalin."
+
+ NSB_soviet_foreign_politics_events.264.desc_default: "[ROOT.GetAdjective] occupation of the [FROM.GetAdjective] Northern islands by [GetAppropriateRedArmyNsName]"
+ NSB_soviet_foreign_politics_events.264.desc_hokkaido: "advance of [GetAppropriateRedArmyNsName] in the [FROM.GetAdjective] Northern territories, including [536.GetName]"

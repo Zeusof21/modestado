@@ -1,0 +1,29 @@
+﻿l_english:
+ drf_request_filters_category: "Diplomatic Request Filters"
+ drf_request_filters_category_desc: "Control which routine diplomatic requests the AI may send to your country. These filters affect only future AI-to-human requests. Player diplomacy, AI acceptance, AI-to-AI diplomacy, and relations granted directly by focuses or events remain unchanged."
+
+ drf_block_all_requests: "Block All Routine AI Requests"
+ drf_block_all_requests_desc: "Block future AI requests and offers for Military Access, Docking Rights, Air Base Access, and Non-Aggression Pacts. Existing pending requests are not removed."
+ drf_allow_all_requests: "Allow All Routine AI Requests"
+ drf_allow_all_requests_desc: "Allow the AI to send all four filtered request families to your country again."
+
+ drf_block_military_access: "Block AI Military Access Requests"
+ drf_block_military_access_desc: "Prevent AI countries from asking your country for Military Access or offering Military Access to you."
+ drf_allow_military_access: "Allow AI Military Access Requests"
+ drf_allow_military_access_desc: "Allow AI countries to ask your country for Military Access and offer Military Access to you again."
+
+ drf_block_docking_rights: "Block AI Docking Rights Requests"
+ drf_block_docking_rights_desc: "Prevent AI countries from asking your country for Docking Rights or offering Docking Rights to you."
+ drf_allow_docking_rights: "Allow AI Docking Rights Requests"
+ drf_allow_docking_rights_desc: "Allow AI countries to ask your country for Docking Rights and offer Docking Rights to you again."
+
+ drf_block_air_base_access: "Block AI Air Base Access Requests"
+ drf_block_air_base_access_desc: "Prevent AI countries from asking your country for Air Base Access or offering Air Base Access to you."
+ drf_allow_air_base_access: "Allow AI Air Base Access Requests"
+ drf_allow_air_base_access_desc: "Allow AI countries to ask your country for Air Base Access and offer Air Base Access to you again."
+
+ drf_block_non_aggression_pacts: "Block AI Non-Aggression Pact Requests"
+ drf_block_non_aggression_pacts_desc: "Prevent AI countries from proposing Non-Aggression Pacts to your country."
+ drf_allow_non_aggression_pacts: "Allow AI Non-Aggression Pact Requests"
+ drf_allow_non_aggression_pacts_desc: "Allow AI countries to propose Non-Aggression Pacts to your country again."
+

@@ -1,0 +1,406 @@
+TIB_restore_the_tibetan_empire = {
+	TIB_proclaim_restoration = {
+
+		priority = 100
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 100
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 752
+			}
+		}
+		allowed = {
+			original_tag = TIB
+		}
+		visible = {
+			original_tag = TIB
+			NOT = { has_country_flag = TIB_restored }
+		} 
+		available = {
+			owns_state = 752
+			owns_state = 754
+			owns_state = 755
+		}
+		modifier = {
+		}
+		remove_effect = {
+			set_cosmetic_tag = TIB_EMP
+  			add_ideas = TIB_tibetan_empire
+			hidden_effect = { set_country_flag = TIB_restored }
+		}
+	}
+	TIB_reintegrate_ganzi = {
+
+		priority = 99
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 80
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 752
+			}
+		}
+		allowed = {
+			original_tag = TIB
+		}
+		visible = {
+			original_tag = TIB
+			NOT = { has_country_flag = TIB_reintegrated_ganzi_flag }
+			752 = { NOT = { is_core_of = ROOT } }
+		} 
+		available = {
+			controls_state = 752
+		}
+		days_remove = 35
+		cost = 25
+		modifier = {
+			political_power_factor = -0.2
+		}
+		remove_effect = {
+			IF = {
+				limit = {
+					752 = { is_claimed_by = ROOT }
+				}
+				752 = { remove_claim_by = ROOT }
+			}
+			IF = {
+				limit = {
+					752 = { NOT = { is_core_of = ROOT } }
+				}
+				752 = { add_core_of = ROOT }
+			}
+			hidden_effect = { set_country_flag = TIB_reintegrated_ganzi_flag }
+		}
+	}
+	TIB_reintegrate_golog = {
+
+		priority = 99
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 80
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 754
+			}
+		}
+		allowed = {
+			original_tag = TIB
+		}
+		visible = {
+			original_tag = TIB
+			NOT = { has_country_flag = TIB_reintegrated_golog_flag }
+			754 = { NOT = { is_core_of = ROOT } }
+		} 
+		available = {
+			controls_state = 754
+		}
+		days_remove = 35
+		cost = 25
+		modifier = {
+			political_power_factor = -0.2
+		}
+		remove_effect = {
+			IF = {
+				limit = {
+					754 = { is_claimed_by = ROOT }
+				}
+				754 = { remove_claim_by = ROOT }
+			}
+			IF = {
+				limit = {
+					754 = { NOT = { is_core_of = ROOT } }
+				}
+				754 = { add_core_of = ROOT }
+			}
+			hidden_effect = { set_country_flag = TIB_reintegrated_golog_flag }
+		}
+	}
+	TIB_reintegrate_haixi = {
+
+		priority = 99
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 80
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 755
+			}
+		}
+		allowed = {
+			original_tag = TIB
+		}
+		visible = {
+			original_tag = TIB
+			NOT = { has_country_flag = TIB_reintegrated_haixi_flag }
+			755 = { NOT = { is_core_of = ROOT } }
+		} 
+		available = {
+			controls_state = 755
+		}
+		days_remove = 35
+		cost = 25
+		modifier = {
+			political_power_factor = -0.2
+		}
+		remove_effect = {
+			IF = {
+				limit = {
+					755 = { is_claimed_by = ROOT }
+				}
+				755 = { remove_claim_by = ROOT }
+			}
+			IF = {
+				limit = {
+					755 = { NOT = { is_core_of = ROOT } }
+				}
+				755 = { add_core_of = ROOT }
+			}
+			hidden_effect = { set_country_flag = TIB_reintegrated_haixi_flag }
+		}
+	}
+	TIB_integrate_nepal = {
+
+		priority = 98
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 80
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 323
+			}
+		}
+		allowed = {
+			original_tag = TIB
+		}
+		visible = {
+			original_tag = TIB
+			NOT = { has_country_flag = TIB_integrated_nepal_flag }
+			323 = { NOT = { is_core_of = ROOT } }
+		} 
+		available = {
+			controls_state = 323
+		}
+		days_remove = 70
+		cost = 50
+		modifier = {
+			political_power_factor = -0.2
+		}
+		remove_effect = {
+			IF = {
+				limit = {
+					323 = { is_claimed_by = ROOT }
+				}
+				323 = { remove_claim_by = ROOT }
+			}
+			IF = {
+				limit = {
+					323 = { NOT = { is_core_of = ROOT } }
+				}
+				323 = { add_core_of = ROOT }
+			}
+			hidden_effect = { set_country_flag = TIB_integrated_nepal_flag }
+		}
+	}
+	TIB_integrate_bhutan = {
+
+		priority = 98
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 80
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 324
+			}
+		}
+		allowed = {
+			original_tag = TIB
+		}
+		visible = {
+			original_tag = TIB
+			NOT = { has_country_flag = TIB_integrated_bhutan_flag }
+			324 = { NOT = { is_core_of = ROOT } }
+		} 
+		available = {
+			controls_state = 324
+		}
+		days_remove = 70
+		cost = 50
+		modifier = {
+			political_power_factor = -0.2
+		}
+		remove_effect = {
+			IF = {
+				limit = {
+					324 = { is_claimed_by = ROOT }
+				}
+				324 = { remove_claim_by = ROOT }
+			}
+			IF = {
+				limit = {
+					324 = { NOT = { is_core_of = ROOT } }
+				}
+				324 = { add_core_of = ROOT }
+			}
+			hidden_effect = { set_country_flag = TIB_integrated_bhutan_flag }
+		}
+	}
+	TIB_integrate_sikkim = {
+
+		priority = 97
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 80
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 985
+			}
+		}
+		allowed = {
+			original_tag = TIB
+		}
+		visible = {
+			original_tag = TIB
+			NOT = { has_country_flag = TIB_integrated_sikkim_flag }
+			985 = { NOT = { is_core_of = ROOT } }
+		} 
+		available = {
+			controls_state = 985
+		}
+		days_remove = 70
+		cost = 50
+		modifier = {
+			political_power_factor = -0.2
+		}
+		remove_effect = {
+			IF = {
+				limit = {
+					985 = { is_claimed_by = ROOT }
+				}
+				985 = { remove_claim_by = ROOT }
+			}
+			IF = {
+				limit = {
+					985 = { NOT = { is_core_of = ROOT } }
+				}
+				985 = { add_core_of = ROOT }
+			}
+			hidden_effect = { set_country_flag = TIB_integrated_sikkim_flag }
+		}
+	}
+	TIB_integrate_kashmir = {
+
+		priority = 96
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 80
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 441
+			}
+		}
+		allowed = {
+			original_tag = TIB
+		}
+		visible = {
+			original_tag = TIB
+			NOT = { has_country_flag = TIB_integrated_kashmir_flag }
+			441 = { NOT = { is_core_of = ROOT } }
+		} 
+		available = {
+			controls_state = 441
+		}
+		days_remove = 100
+		cost = 75
+		modifier = {
+			political_power_factor = -0.2
+		}
+		remove_effect = {
+			IF = {
+				limit = {
+					441 = { is_claimed_by = ROOT }
+				}
+				441 = { remove_claim_by = ROOT }
+			}
+			IF = {
+				limit = {
+					441 = { NOT = { is_core_of = ROOT } }
+				}
+				441 = { add_core_of = ROOT }
+			}
+			hidden_effect = { set_country_flag = TIB_integrated_kashmir_flag }
+		}
+	}
+	TIB_integrate_northern_kashmir = {
+
+		priority = 96
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 80
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 787
+			}
+		}
+		allowed = {
+			original_tag = TIB
+		}
+		visible = {
+			original_tag = TIB
+			NOT = { has_country_flag = TIB_integrated_northern_kashmir_flag }
+			787 = { NOT = { is_core_of = ROOT } }
+			controls_state = 441
+		} 
+		available = {
+			controls_state = 441
+			441 = { is_core_of = ROOT }
+		}
+		days_remove = 100
+		cost = 75
+		modifier = {
+			political_power_factor = -0.2
+		}
+		remove_effect = {
+			IF = {
+				limit = {
+					787 = { is_claimed_by = ROOT }
+				}
+				787 = { remove_claim_by = ROOT }
+			}
+			IF = {
+				limit = {
+					787 = { NOT = { is_core_of = ROOT } }
+				}
+				787 = { add_core_of = ROOT }
+			}
+			hidden_effect = { set_country_flag = TIB_integrated_northern_kashmir_flag }
+		}
+	}
+}

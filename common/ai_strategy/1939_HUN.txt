@@ -1,0 +1,24 @@
+HUN_1939_respect_history_please = {
+	allowed = {
+		NOT = { has_dlc = "Gotterdammerung" }
+		has_start_date > 1939.01.01
+		is_historical_focus_on = yes
+	}
+	enable = {
+		tag = HUN
+		has_war = no
+	}
+	abort = {
+		OR = {
+			date > 1940.11.19	#historical entry november 20 1940
+			has_country_flag = GER_second_vienna_award_HUN_all
+			has_country_flag = GER_second_vienna_award_HUN_north
+			is_in_faction_with = GER #got here somehow, might as well stay
+		}
+	}
+	ai_strategy = {
+		type = alliance
+		id = "GER"
+		value = -200
+	}
+}

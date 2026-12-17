@@ -1,0 +1,160 @@
+﻿add_namespace = WW_hungaryfix
+
+# Referendum to join Hungary in Burgenland - event for owner of Burgenland
+country_event = {
+	id = WW_hungaryfix.1
+	title = WW_hungaryfix.1.t
+	desc = WW_hungaryfix.1.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+
+	# If it is what the people wish for
+	option = { 
+		name = WW_hungaryfix.1.a
+
+		ai_chance = {
+			base = 95
+		}
+
+		effect_tooltip = {
+			IF = {
+
+				limit = {
+					ROOT = {	
+						OR = {		
+							owns_state = 975
+							any_subject_country = {
+								is_ai = yes
+								owns_state = 975
+							}
+						}
+					}
+				}
+
+				add_political_power = 50
+				add_stability = 0.05
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				FROM = {
+					transfer_state = 975
+				}
+
+			}
+		}
+
+		HUN = { 
+			country_event = {
+			    id = WW_hungaryfix.2
+			    days = 1
+			    random = 2
+			}
+		}
+	}
+
+	# The referendum was fraudulent
+	option = { 
+		name = WW_hungaryfix.1.b
+		trigger = {
+			NOT = {
+				is_subject_of = FROM
+			}
+		}
+
+		ai_chance = {
+			base = 5
+		}
+
+		HUN = {
+			country_event = {
+			    id = WW_hungaryfix.3
+			    days = 1
+			    random = 2
+			}
+		}
+
+		hidden_effect = {
+			set_country_flag = HUN_from_refused_burgenlander_referendum_results
+		}
+	}
+}
+
+# X country accepts the referendum
+country_event = {
+	id = WW_hungaryfix.2
+	title = WW_hungaryfix.2.t 
+	desc = WW_hungaryfix.2.d
+	picture = GFX_report_event_generic_handshake
+	
+	is_triggered_only = yes
+
+	# A reasonable response
+	option = { 
+		name = WW_hungaryfix.2.a
+
+		IF = {
+			limit = {
+				OR = {
+					FROM = {
+						owns_state = 975
+					}
+					FROM = {
+						any_subject_country = {
+							is_ai = yes
+							owns_state = 975
+						}
+					}
+				}
+			}
+			FROM = {
+				add_political_power = 50
+				add_stability = 0.05
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			975 = {
+				add_core_of = ROOT
+			}
+			ROOT = {
+				transfer_state = 975
+			}
+		}
+	}
+}
+
+# X country declares the referendum illegitimate
+country_event = {
+	id = WW_hungaryfix.3
+	title = WW_hungaryfix.3.t 
+	desc = WW_hungaryfix.3.d
+	picture = GFX_report_event_hungary_parliament
+	
+	is_triggered_only = yes
+
+	# We will have to accept it 
+	option = { 
+		name = WW_hungaryfix.3.a
+
+		add_political_power = 75
+		975 = {
+			add_core_of = ROOT
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+		
+		ROOT = {
+			add_opinion_modifier = {
+				target = FROM
+				modifier = BUL_rejected_our_proposal
+			}
+		}
+		
+		hidden_effect = {
+			FROM = {
+				clr_country_flag = HUN_sent_banatian_demands
+			}
+		}
+	}
+}

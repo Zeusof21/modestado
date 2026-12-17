@@ -1,0 +1,16 @@
+peace_ai_desires = {
+
+    # Norway should try to annex RK Norway first
+    NOR_fix = {
+        peace_action_type = take_states
+        enable = {
+            FROM = {
+                original_tag = NOR
+            }
+            FROM.FROM.FROM = {
+		state = 110
+            }
+        }
+        ai_desire = 1000
+    }
+}

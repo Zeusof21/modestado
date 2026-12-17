@@ -1,0 +1,21 @@
+
+state={
+	id=103
+	name="STATE_103" # Croatia (Lika)
+	manpower = 52330
+
+	state_category = pastoral
+
+
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+		victory_points = { 591 1 }
+		buildings = { infrastructure = 3 }
+	}
+
+	provinces={ 591 6611 13427 }
+
+	local_supplies=0.0 
+}

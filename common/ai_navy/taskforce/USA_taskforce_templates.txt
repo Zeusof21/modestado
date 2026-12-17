@@ -1,0 +1,354 @@
+USA_StrikeForce_1 = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 1
+	}
+	keep_updated = yes
+	mission = { naval_strike }
+	min_composition = {
+		carrier = {
+			amount = 1
+		}
+		battleship = {
+			amount = 1
+		}
+	}
+	
+	optimal_composition = {
+		carrier = {
+			amount = 5
+		}
+		battleship = {
+			amount = 6
+		}
+		heavy_cruiser = {
+			amount = 3
+		}
+		light_cruiser = {
+			amount = 7
+		}
+		destroyer = {
+			amount = 36
+
+		}
+	}
+}
+
+USA_fast_cv_strike_force = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 1
+	}
+	keep_updated = yes
+	mission = { naval_strike }
+	min_composition = {
+		carrier = {
+			amount = 2
+		}
+		destroyer = {
+			amount = 6
+		}
+	}
+	
+	optimal_composition = {
+		carrier = {
+			amount = 3
+		}
+		light_cruiser = {
+			amount = 6
+		}
+		destroyer = {
+			amount = 18
+		}
+	}
+}
+
+USA_PatrolReconForce_1 = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 5
+	}
+	mission = { naval_patrol }
+	min_composition = {
+		destroyer = {
+			amount = 1
+		}
+	}	
+	optimal_composition = {
+		heavy_cruiser = {
+			amount = 1
+		}
+		light_cruiser = {
+			amount = 2
+		}
+		destroyer = {
+			amount = 5
+		}
+	}
+}
+
+USA_PatrolDominanceForce_1 = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 5
+	}	
+	mission = { naval_patrol }
+	min_composition = {
+		destroyer = {
+			amount = 3
+		}
+	}
+
+	optimal_composition = {
+		carrier = {
+			amount = 2
+		}
+		battleship = {
+			amount = 1
+		}
+		heavy_cruiser = {
+			amount = 2
+		}
+		light_cruiser = {
+			amount = 4
+		}
+		destroyer = {
+			amount = 8
+		}
+	}
+}
+
+USA_NavalInvasionSupport_1 = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 5
+	}	
+	mission = { naval_invasion_support }
+	min_composition = {
+		battleship = {
+			amount = 1
+		}
+		destroyer = {
+			amount = 3
+		}
+	}
+
+	optimal_composition = {
+		battleship = {
+			amount = 1
+		}
+		light_cruiser = {
+			amount = 1
+		}
+		destroyer = {
+			amount = 8
+		}
+	}
+}
+
+USA_ConvoyRaiding_1 = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 1
+	}
+	keep_updated = yes
+	mission = { convoy_raiding }
+	min_composition = {
+		submarine = {
+			amount = 4
+		}
+	}
+
+	optimal_composition = {
+		submarine = {
+			amount = 8
+		}
+	}
+}
+
+USA_ConvoySurfaceRaiding_1 = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 1
+	}
+	mission = { convoy_raiding }
+	min_composition = {
+		battle_cruiser = {
+			amount = 1
+		}
+	}
+
+	optimal_composition = {
+		light_cruiser = {
+			amount = 2
+		}
+		battle_cruiser = {
+			amount = 2
+		}
+	}
+}
+
+USA_convoy_raiding_cv_surface = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0
+			date < 1943.1.1
+		}
+		modifier = {		#don't use unless you have extra carriers (it consumes all carriers from strike forces, damn)
+			factor = 0
+			has_navy_size = {
+				unit = carrier
+				size < 25
+			}
+		}
+	}
+	mission = { convoy_raiding }
+	min_composition = {
+		carrier = {
+			amount = 1
+		}
+		light_cruiser = {
+			amount = 2
+		}
+	}
+	
+	optimal_composition = {
+		carrier = {
+			amount = 2
+		}
+		light_cruiser = {
+			amount = 4
+		}
+		destroyer = {
+			amount = 6
+		}
+	}
+}
+
+USA_ConvoyEscort_1 = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 5
+	}	
+	mission = { convoy_escort }
+	min_composition = {
+		destroyer = {
+			amount = 4
+		}
+	}
+	
+	optimal_composition = {
+		#carrier = {
+		#	amount = 1
+		#}
+		destroyer = {
+			amount = 8
+		}
+	}
+}
+
+USA_ConvoyEscort_cv_2 = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 10
+		modifier = {		#don't use unless you have extra carriers (it consumes all carriers from strike forces, damn)
+			factor = 0
+			has_navy_size = {
+				unit = carrier
+				size < 20
+			}
+		}
+	}
+	mission = { convoy_escort }
+	min_composition = {
+		carrier = {
+			amount = 1
+		}
+		destroyer = {
+			amount = 4
+		}
+	}
+	
+	optimal_composition = {
+		carrier = {
+			amount = 1
+		}
+		destroyer = {
+			amount = 8
+		}
+	}
+}
+
+USA_MineLaying_1 = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do= {
+		factor = 1
+	}
+	mission = { mines_planting }
+	min_composition = {
+		destroyer = {
+			amount = 1
+			role = 4
+		}
+	}
+	
+	optimal_composition = {
+		destroyer = {
+			amount = 4
+			role = 4
+		}
+		
+		light_cruiser = {
+			amount = 1
+			role = 4
+		}
+	}
+}
+
+USA_MineLaying_2_sub = {
+	allowed = {
+		original_tag = USA
+	}
+	ai_will_do = {
+		factor = 1
+	}
+	mission = { mines_planting }
+	min_composition = {
+		submarine = {
+			amount = 1
+			role = 4
+		}
+	}
+	
+	optimal_composition = {
+		submarine = {
+			amount = 6
+			role = 4
+		}
+	}
+}
+

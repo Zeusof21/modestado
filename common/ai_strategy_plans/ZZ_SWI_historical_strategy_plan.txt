@@ -1,0 +1,91 @@
+ZZ_SWI_historical_plan_1939 = {
+	name = "Swiss Historical Plan"
+	desc = "Altered by 1939 Start Fixed Mod, this one takes precedence over the original."
+
+	allowed = {
+		SWI_bba = yes
+	}
+	enable = {
+		has_start_date > 1939.01.01
+		OR = {
+			AND = {
+				is_historical_focus_on = yes 
+				has_game_rule = {
+					rule = SWI_AI_BEHAVIOR
+					option = DEFAULT
+				}
+			}
+			has_country_flag = SWI_AI_RANDOM_HISTORICAL
+			has_game_rule = {
+				rule = SWI_ai_behavior
+				option = HISTORICAL
+			}
+		}	
+	}
+	abort = {
+		is_subject = yes 
+		has_war = yes 
+	}
+
+	ai_national_focuses = {
+		#asap
+		SWI_all_adults_training
+		
+		#1939
+		SWI_promote_guisan
+		SWI_seek_trade_agreement_with_germany
+		#1940
+		SWI_national_redoubt
+		SWI_expedite_mobilization #5
+		SWI_axis_gold #5
+		SWI_spab_counter_intelligence_agency
+		SWI_aktion_nationaler_widerstand #5
+		SWI_heer_und_haus
+		
+		SWI_the_petition_of_the_200 #5	- never done basically (blocked)
+		SWI_fortify_the_jura
+		SWI_case_north
+		SWI_attack_from_the_mountains
+		SWI_allied_gold #5
+		
+		SWI_veteran_sharpshooter_divisions
+		SWI_reduce_military_training_age #5	
+		SWI_defend_the_skies
+		SWI_citizen_supply_mandate	
+		SWI_anti_tank_divisions
+		SWI_prepare_infrastructure_and_industry
+		SWI_ortswehren
+		SWI_luftschutz
+		SWI_spirit_of_resistance
+		SWI_train_swiss_women
+		SWI_fortify_ticino
+		SWI_fortify_sargans_gotthard_and_st_maurice
+		SWI_seek_allied_trade #5
+		SWI_expand_special_forces #5
+		SWI_limited_censorship_of_the_press
+		SWI_spirit_of_saint_bernard
+		SWI_purchase_american_planes #5
+	}
+
+	focus_factors = {
+		
+	}
+
+	research = {
+
+	}
+
+	ideas = {
+
+	}
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+}

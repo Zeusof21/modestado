@@ -1,0 +1,248 @@
+spriteTypes = {
+	# Death or Dishonor (integrated) DLC
+	# missing GFX references for the Tech Tree (BBA Air tech tree added after this DLC released)
+
+	## Hungary ##
+	SpriteType = {
+		name = "GFX_HUN_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_early_fighter.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HUN_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_fighter1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HUN_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_fighter2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HUN_advanced_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_fighter3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HUN_iw_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_early_bomber.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HUN_basic_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_tactical_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HUN_improved_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_tactical_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HUN_advanced_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_tactical_bomber3.dds"
+	}
+
+#	SpriteType = {	#no file
+#		name = "GFX_HUN_iw_large_airframe_medium"
+#		texturefile = ""
+#	}	
+
+	SpriteType = {
+		name = "GFX_HUN_basic_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_strategic_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HUN_improved_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_strategic_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HUN_advanced_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/hun_strategic_bomber3.dds"
+	}
+
+	## Romania ##
+	SpriteType = {
+		name = "GFX_ROM_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_early_fighter.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ROM_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_fighter1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ROM_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_fighter2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ROM_advanced_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_fighter3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ROM_iw_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_early_bomber.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ROM_basic_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_tactical_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ROM_improved_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_tactical_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ROM_advanced_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_tactical_bomber3.dds"
+	}
+
+#	SpriteType = {	#no file
+#		name = "GFX_ROM_iw_large_airframe_medium"
+#		texturefile = ""
+#	}
+
+	SpriteType = {
+		name = "GFX_ROM_basic_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_strategic_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ROM_improved_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_strategic_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ROM_advanced_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/rom_strategic_bomber3.dds"
+	}
+
+	## Czechoslovakia ##
+	SpriteType = {
+		name = "GFX_CZE_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_early_fighter.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_CZE_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_fighter1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_CZE_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_fighter2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_CZE_advanced_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_fighter3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_CZE_iw_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_early_bomber.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_CZE_basic_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_tactical_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_CZE_improved_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_tactical_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_CZE_advanced_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_tactical_bomber3.dds"
+	}
+
+#	SpriteType = {	#no file
+#		name = "GFX_CZE_iw_large_airframe_medium"
+#		texturefile = ""
+#	}
+
+	SpriteType = {
+		name = "GFX_CZE_basic_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_strategic_bomber1.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_CZE_improved_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_strategic_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_CZE_advanced_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/cze_strategic_bomber3.dds"
+	}
+
+	## Yugoslavia ##
+	SpriteType = {
+		name = "GFX_YUG_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_fighter_0.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_YUG_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_fighter1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_YUG_improved_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_fighter2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_YUG_advanced_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_fighter3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_YUG_iw_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_early_bomber.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_YUG_basic_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_tactical_bomber1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_YUG_improved_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_tactical_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_YUG_advanced_medium_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_tactical_bomber3.dds"
+	}
+
+#	SpriteType = {	#no file
+#		name = "GFX_YUG_iw_large_airframe_medium"
+#		texturefile = ""
+#	}
+
+	SpriteType = {
+		name = "GFX_YUG_basic_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_strategic_bomber1.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_YUG_improved_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_strategic_bomber2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_YUG_advanced_large_airframe_medium"
+		texturefile = "gfx/interface/technologies/yug_strategic_bomber3.dds"
+	}
+}

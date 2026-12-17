@@ -1,0 +1,138 @@
+IRQ_avoid_yugoslav_war = {
+	allowed = {
+		original_tag = IRQ
+	}
+	enable = {
+		is_historical_focus_on = yes
+	}
+	abort = {
+		OR = {
+			date > 1945.01.01
+		}
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = GER
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ITA
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = TUR
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ROM
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = GRE
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = HUN
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = SLO
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = CZE
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = JAP
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = FRA
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = AUS
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = CRO
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = BUL
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = FIN
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = D04
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = SYR
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = LEB
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = PER
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ALB
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = MNT
+		target_country = YUG
+		value = 99999
+	}
+	ai_strategy = {
+		type = declare_war
+		id = YUG			
+		value = -2000 
+	}
+}

@@ -1,0 +1,114 @@
+﻿l_french:
+ infantry_equipment: "£crunch_infantry_equipment_texticon Équipement d'infanterie"
+ infantry_equipment_short: "£crunch_infantry_equipment_texticon Éq. d'infanterie"
+
+ support_equipment_short: "£crunch_support_equipment_texticon Éq. de soutien"
+ support_equipment: "£crunch_support_equipment_texticon Équipement de soutien"
+
+ artillery_equipment: "£crunch_artillery_texticon Artillerie"
+ artillery_equipment_short: "£crunch_artillery_texticon Artillerie"
+
+ rocket_artillery_equipment: "£crunch_rocketartillery_texticon Artillerie à roquettes"
+ rocket_artillery_equipment_short: "£crunch_rocketartillery_texticon Art. à roquettes"
+ 
+ super_heavy_artillery_equipment: "£crunch_superheavyartillery_texticon Obusier super-lourd"
+ super_heavy_artillery_equipment_short: "£crunch_superheavyartillery_texticon Obusier SL."
+
+ self_propelled_super_heavy_artillery_equipment: "£crunch_selfpropelledsuperheavyartillery_texticon Obusier super-lourd automoteur"
+ self_propelled_super_heavy_artillery_equipment_short: "£crunch_selfpropelledsuperheavyartillery_texticon Obusier SL autom."
+
+ anti_air_equipment: "£crunch_antiair_texticon Anti-aérien"
+ anti_air_equipment_short: "£crunch_antiair_texticon Anti-aérien"
+ 
+ anti_tank_equipment: "£crunch_antitank_texticon Antichar"
+ anti_tank_equipment_short: "£crunch_antitank_texticon Antichar"
+ 
+ light_tank_flame_chassis: "£crunch_flametank_texticon Char lance-flammes léger"
+ medium_tank_flame_chassis: "£crunch_flametank_texticon Char lance-flammes moyen"
+ heavy_tank_flame_chassis: "£crunch_flametank_texticon Char lance-flammes lourd"
+ 
+ medium_tank_chassis: "£crunch_mediumtank_texticon Char moyen"
+ light_tank_chassis: "£crunch_lighttank_texticon Char léger"
+ heavy_tank_chassis: "£crunch_heavytank_texticon Char lourd"
+ modern_tank_chassis: "£crunch_moderntank_texticon Char moderne"
+
+ medium_tank_destroyer_chassis: "£crunch_mediumtank_texticon Chasseur de chars moyen"
+ light_tank_destroyer_chassis: "£crunch_lighttank_texticon Chasseur de chars léger"
+ heavy_tank_destroyer_chassis: "£crunch_heavytank_texticon Chasseur de chars lourd"
+ 
+ medium_tank_aa_chassis: "£crunch_mediumtank_texticon Antiaérien blindé moyen"
+ light_tank_aa_chassis: "£crunch_lighttank_texticon Antiaérien blindé léger"
+ heavy_tank_aa_chassis: "£crunch_heavytank_texticon Antiaérien blindé lourd"
+ 
+ medium_tank_artillery_chassis: "£crunch_mediumtank_texticon Artillerie automotrice moyenne"
+ light_tank_artillery_chassis: "£crunch_lighttank_texticon Artillerie automotrice légère"
+ heavy_tank_artillery_chassis: "£crunch_heavytank_texticon Artillerie automotrice lourde"
+ 
+ 
+
+ armor: "£crunch_armortechnology_texticon Technologie des blindés"
+ 
+ super_heavy_tank_chassis: "£crunch_superheavytank_texticon Char super-lourd"
+ super_heavy_tank_destroyer_chassis: "£crunch_superheavytank_texticon Chasseur de chars super-lourd"
+ 
+ land_cruiser_chassis: "£crunch_superheavytank_texticon Croiseur terrestre"
+ 
+ mio_cat_eq_all_heavy_tank: "Tous les £crunch_heavyarmortechnology_texticon équipements de chars lourds"
+ mio_cat_eq_all_medium_tank: "Tous les £crunch_mediumarmortechnology_texticon équipements de chars moyens"
+ mio_cat_eq_all_light_tank: "Tous les £crunch_lightarmortechnology_texticon équipements de chars légers"
+ 
+
+ motorized_equipment: "£crunch_motorized_texticon Camion"
+
+ mechanized_equipment_short: "£crunch_mechanized_texticon Mécanisé"
+ 
+ armored_car_equipment: "£crunch_armoredcar_texticon Voiture blindée"
+ 
+ amphibious_mechanized_equipment: "£crunch_amphibiousmech_texticon Véhicules amphibies"
+ amphibious_mechanized_equipment_short: "£crunch_amphibiousmech_texticon Véhicules amphibies"
+ 
+ amphibious_tank_chassis: "£crunch_amphibioustank_texticon Char amphibie"
+ amphibious_tank_equipment_short: "£crunch_amphibioustank_texticon Char amphibie"
+ 
+ light_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Chars amphibies légers"
+ light_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon Chars amph. légers"
+ medium_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Chars amphibies moyens"
+ medium_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon Chars amph. moyens"
+ heavy_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Chars amphibies lourds"
+ heavy_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon Chars amph. lourds"
+ 
+ land_cruiser_equipment: "Croiseur terrestre"
+ land_cruiser_equipment_desc: "$land_cruiser_chassis_desc$"
+ land_cruiser_equipment_1: "Croiseur terrestre"
+ land_cruiser_equipment_1_short: "Croiseur terrestre"
+ 
+#################################################### BUILDINGS
+ 
+ arms_factory: "£crunch_mil_factory_texticon Usine militaire"
+ arms_factory_plural: "£crunch_mil_factory_texticon Usines militaires"
+ 
+ industrial_complex: "£crunch_civ_factory_texticon Usine civile"
+ industrial_complex_plural: "£crunch_civ_factory_texticon Usines civiles"
+ 
+ dockyard: "£crunch_dockyard_texticon Chantier naval"
+ dockyard_plural: "£crunch_dockyard_texticon Chantiers navals"
+ 
+ infrastructure: "£crunch_infrastructure_texticon Infrastructure"
+ infrastructure_plural: "£crunch_infrastructure_texticon Infrastructure"
+ 
+ air_base: "£crunch_airbase_texticon Base aérienne"
+ air_base_plural: "£crunch_airbase_texticon Bases aériennes"
+ 
+ naval_base: "£crunch_naval_base_texticon Base navale"
+ naval_base_plural: "£crunch_naval_base_texticon Bases navales"
+ 
+ synthetic_refinery: "£crunch_refinery_texticon Raffinerie"
+ synthetic_refinery_plural: "£crunch_refinery_texticon Raffineries"
+ 
+ fuel_silo: "£crunch_silo_texticon Silo de carburant"
+ fuel_silo_plural: "£crunch_silo_texticon Silos de carburant"
+
+ rail_way: "£crunch_railways_texticon Voies ferrées"
+ 
+ EFFECT_ADD_EXTRA_STATE_SHARED_BUILDING_SLOTS: "Ajouter $COUNT|G$ £crunch_buildingslot_texticon emplacements de bâtiments."
+ EFFECT_REMOVE_EXTRA_STATE_SHARED_BUILDING_SLOTS: "Retirer $COUNT|R$ £crunch_buildingslot_texticon emplacements de bâtiments."

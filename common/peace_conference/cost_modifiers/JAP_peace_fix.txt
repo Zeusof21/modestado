@@ -1,0 +1,18 @@
+# Since Japan takes China and China has cores everywhere, it is too costly for Japan and Japan can't annex China if we don't fix it
+
+peace_action_modifiers = {
+
+    JAP_china_relieve = {
+        category = events_or_focuses
+        peace_action_type = { take_states }
+        enable = {
+            ROOT = {
+                original_tag = JAP
+            }
+            FROM.FROM.FROM = {
+                is_core_of = CHI
+            }
+        }
+        cost_multiplier = 0.75
+    }
+}

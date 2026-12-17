@@ -1,0 +1,247 @@
+GER_1939_finish_the_battleships = {
+	allowed = {
+		original_tag = GER
+		has_start_date > 1939.01.01
+	}
+	enable = {
+		always = yes
+	}
+	abort = {
+		OR = {
+			has_equipment = {
+				ship_hull_heavy_2 > 3	#doesn't seem to work
+			}
+			has_navy_size = {
+				size > 5
+				archetype = ship_hull_heavy
+			}
+			date > 1942.1.1		#if everything works the ships are ready by this time
+			surrender_progress > 0.2
+		}
+	}
+	ai_strategy = {			#note: Applies separately to BB and BC!
+		type = equipment_production_min_factories_archetype
+		id = ship_hull_heavy
+		value = 6
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bb
+		value = 8	#50
+	}
+}
+
+GER_1939_dont_travel_to_africa = {
+	allowed = {
+		original_tag = GER
+		has_start_date > 1939.01.01
+	}
+	enable = {
+		NOT = { has_global_flag = improvedaimod_active }	#my other mod, has similar ai_strategy
+		date < 1941.1.1
+		HOL = {	has_capitulated = no }
+		BEL = {	has_capitulated = no }
+	}
+
+	abort = {
+		OR = {
+			date > 1941.1.1
+			AND = {
+				HOL = {	has_capitulated = yes }
+				BEL = {	has_capitulated = yes }
+			}
+		}
+	}
+
+	ai_strategy = {	#don't send units to East Africa
+		type = dont_defend_ally_borders
+		id = "AOI"
+		value = 100
+	}
+}
+
+## FROM ENHANCED HISTORICAL AI MOD ##
+
+
+GER_IAI_want_to_invade_FRA_alone_1939 = {	#the other Axis members can call Italy to war - note the dates changed a little now
+	allowed = {
+		has_start_date > 1939.01.01
+		is_historical_focus_on = yes
+		original_tag = GER
+	}
+	enable = {
+		NOT = { has_global_flag = improvedaimod_active }
+		date > 1939.8.1
+		HOL = {	has_capitulated = no }
+		BEL = {	has_capitulated = no }
+	}
+
+	abort = {
+		OR = {
+			date > 1940.8.1
+			AND = {
+				HOL = {	has_capitulated = yes }
+				BEL = {	has_capitulated = yes }
+			}
+		}
+	}
+
+	ai_strategy = {	#to be sure
+		type = dont_join_wars_with
+		id = HUN
+		target_country = FRA
+		value = 500
+	}
+	ai_strategy = { #to be sure
+		type = dont_join_wars_with
+		id = ROM
+		target_country = FRA
+		value = 500
+	}
+}
+
+GER_IAI_luftwaffe_on_vacation_1_1939 = {	#Phoney war, don't bomb England without air cover and lose them all before invading France	#CLONE of EHAI
+	allowed = {
+		original_tag = GER
+		has_start_date > 1939.01.01
+	}
+	enable = {
+		NOT = { has_global_flag = improvedaimod_active }
+		has_war_with = ENG
+		has_war_with = FRA
+		ENG = { controls_state = 127 }	#sussex
+		FRA = { has_capitulated = no }	#once it does, abort
+	}
+
+	abort_when_not_enabled = yes
+	#UK
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 1 #Strategic Region ID - Southern England
+		value = -40000
+	}
+	
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 2 #Strategic Region ID - Mid England
+		value = -40000
+	}
+	
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 3 #Strategic Region ID - Scotland
+		value = -40000
+	}
+	
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 18 #Strategic Region ID - English Channel
+		value = -30000 #Too easy to lose planes here
+	}
+}
+
+GER_IAI_luftwaffe_on_vacation_2_FRA_1939 = {	#Phoney war, French part only, disable when blitzkrieg starts	#CLONE of IAI
+	allowed = {
+		original_tag = GER
+		has_start_date > 1939.01.01
+		is_historical_focus_on = yes
+	}
+	enable = {
+		NOT = { has_global_flag = improvedaimod_active }
+		has_war_with = ENG
+		has_war_with = FRA
+		FRA = {		#Italy might be attacking
+			surrender_progress < 0.1
+		}
+	}
+	
+	abort = {
+		OR = {
+			FRA = { surrender_progress > 0.1 }
+			has_war_with = BEL
+			has_war_with = HOL
+			date > 1940.4.10		#aerial missions started historically (roughly)
+		}
+	}
+	
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 19 #Strategic Region ID - Northern France 
+		value = -50000
+	}
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 20 #Strategic Region ID - Southern France 
+		value = -50000
+	}
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 208 #Strategic Region ID - Western France 
+		value = -50000
+	}
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 169 #Strategic Region ID - Corsica is here!
+		value = -50000
+	}
+}
+
+ALLIES_IAI_save_your_airforce_1939 = {	
+	#Phoney war, don't bomb Germany fanatically while phoney war goes on, NOTE: Poland region is not here -> Fights in Polands enabled
+	#CLONE of IAI
+	allowed = {
+		has_start_date > 1939.01.01
+		is_historical_focus_on = yes
+	}
+	
+	enable = {
+		NOT = { has_global_flag = improvedaimod_active }
+		date < 1940.4.25
+		OR = {
+			tag = ENG
+			tag = FRA
+			is_in_faction_with = ENG	#UK's loyal friends
+		}
+		has_war_with = GER
+		NOT = { tag = POL }				#We can bomb whoever we want
+		NOT = { has_war_with = ITA }	#joined into the fray, abort
+		HOL = { has_war = no }			#no blitzkrieg going on
+		BEL	= { has_war = no }			#no blitzkrieg going on
+		FRA = { has_capitulated = no }	#once it does, abort
+	}
+
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 7 #Strategic Region ID - Western Germany
+		value = -50000
+	}
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 6 #Strategic Region ID - Northwest Germany
+		value = -50000
+	}
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 8 #Strategic Region ID - Eastern Germany
+		value = -50000
+	}
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 22 #Strategic Region ID - Bohemia , to be sure
+		value = -50000
+	}
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 21 #Strategic Region ID - Alpine Region
+		value = -50000
+	}
+	ai_strategy = {
+		type = strategic_air_importance
+		id = 275 #Strategic Region ID - Denmark, but also Schleswig/Holstein/Kiel
+		value = -50000
+	}
+}
+
+## END - FROM ENHANCED HISTORICAL AI MOD ##

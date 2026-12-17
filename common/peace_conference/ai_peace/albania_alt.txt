@@ -1,0 +1,36 @@
+peace_ai_desires = {
+
+    # Allies should try to liberate/force government on Albania, if the Albanian civil war didn't occur
+    allies_albania_alt = {
+        peace_action_type = { take_states liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            NOT = { has_global_flag = ALB_cw_fired }
+            FROM = {
+                original_tag = ALB
+            }
+            ROOT = {
+                NOT = { original_tag = SOV }
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+    		# Albania (only if their revolt fired, so they are in comintern). Litorale can be still contested, but not Istria, Zara or Dalmatia.
+                    state = 44
+                    state = 805
+                    state = 934
+                    state = 1129
+                }
+            }
+        }
+        ai_desire = 50
+    }
+}

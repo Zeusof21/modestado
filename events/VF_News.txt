@@ -1,0 +1,104 @@
+﻿add_namespace = fix_news
+# The bombing of Kassa - news
+news_event = {
+	id = fix_news.1
+	title = fix_news.1.t
+	desc = fix_news.1.d
+	picture = GFX_news_event_bombing_of_kassa
+
+	is_triggered_only = yes
+
+	option = {
+		name = fix_news.1.a
+		trigger = {
+			NOT = { original_tag = HUN
+				original_tag = ROM }
+			NOT = { has_war_with = GER }
+		}
+	}
+	option = {
+		name = fix_news.1.b
+		trigger = {
+			NOT = { original_tag = HUN
+				original_tag = ROM }
+			has_war_with = GER
+		}
+	}
+	option = {
+		name = fix_news.1.c
+		trigger = {
+			original_tag = ROM
+		}
+	}
+}
+news_event = {
+	id = fix_news.2
+	title = fix_news.2.t
+	desc = fix_news.2.d
+	picture = GFX_news_event_eng_decolonization
+
+	is_triggered_only = yes
+
+	option = {
+		name = fix_news.2.a
+		trigger = {
+			NOT = {
+				original_tag = ENG
+				original_tag = EGY
+			}
+		}
+	}
+	option = {
+		name = fix_news.2.b
+		trigger = {
+			original_tag = ENG
+		}
+	}
+}
+news_event = {
+	id = fix_news.3
+	title = fix_news.3.t
+	desc = fix_news.3.d
+	picture = GFX_news_event_SOV_supreme_soviet
+
+	is_triggered_only = yes
+
+	option = {
+		name = fix_news.3.a
+		trigger = {
+			NOT = {
+				original_tag = GER
+				original_tag = SOV
+			}
+		}
+	}
+	option = {
+		name = fix_news.3.b
+		trigger = {
+			original_tag = SOV
+		}
+	}
+}
+news_event = {
+	id = fix_news.4
+	title = fix_news.4.t
+	desc = fix_news.4.d
+	picture = GFX_news_event_soviet_soldiers_ruins
+
+	is_triggered_only = yes
+
+	option = {
+		name = fix_news.4.a
+		trigger = {
+			NOT = { original_tag = SOV }
+		}
+	}
+	option = {
+		name = fix_news.4.b
+		trigger = {
+			original_tag = TAN
+			original_tag = MON
+			original_tag = SIK
+		}
+	}
+}

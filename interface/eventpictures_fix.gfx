@@ -1,0 +1,14 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_news_event_bombing_of_kassa"
+		texturefile = "gfx/event_pictures/news_event_bombing_of_kassa.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_bombing_of_kassa"
+		texturefile = "gfx/event_pictures/report_event_bombing_of_kassa.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_league_of_the_nations"
+		texturefile = "gfx/event_pictures/news_event_league_of_the_nations.dds"
+	}
+}

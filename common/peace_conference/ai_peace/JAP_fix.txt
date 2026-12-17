@@ -1,0 +1,30 @@
+# Scripted AI desire for peace actions.
+# See documentation.info file for more detailed scripting information.
+
+peace_ai_desires = {
+
+    # If Tibet exists, cede Tibetan cores to them
+    JAP_tibet = {
+        peace_action_type = take_states
+        enable = {
+            FROM = {
+                original_tag = TIB
+            }
+            ROOT.FROM.FROM.FROM = { is_core_of = TIB }
+            ROOT = { original_tag = JAP }
+        }
+        ai_desire = 100
+    }
+
+###SOVIET CONTENT
+
+    # Always take North Sakhalin
+    JAP_north_sakhalin = {
+        peace_action_type = take_states
+        enable = {
+            FROM.FROM.FROM = { state = 655 }
+            ROOT = { original_tag = JAP }
+        }
+        ai_desire = 250
+    }
+}

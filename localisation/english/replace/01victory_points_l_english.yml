@@ -1,0 +1,17 @@
+﻿l_english:
+ VICTORY_POINTS_3488:0 "Eupen"
+ PAP_VICTORY_POINTS_6332: "Regiomontium"
+ VICTORY_POINTS_9832:0 "New London" #replaces Providence, which is moved to a new tile
+ VICTORY_POINTS_3414:0 "" #removed
+ GER_VICTORY_POINTS_3414: "" #removed
+ VICTORY_POINTS_3583:0 "" #removed
+ POL_VICTORY_POINTS_3583: "" #removed
+ GER_VICTORY_POINTS_3583: "" #removed
+ AUS_VICTORY_POINTS_3583: "" #removed
+ VICTORY_POINTS_6571: "Chust"
+ SLO_VICTORY_POINTS_6571: "Chust"
+ HUN_VICTORY_POINTS_6571: "Huszt"
+ GER_VICTORY_POINTS_6571: "Chust"
+ AUS_VICTORY_POINTS_6571: "Chust"
+ ROM_VICTORY_POINTS_6571: "Hust"
+ POL_VICTORY_POINTS_6571: "Chust"

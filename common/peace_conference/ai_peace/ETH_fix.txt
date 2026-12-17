@@ -1,0 +1,32 @@
+
+peace_ai_desires = {
+
+    # Ethiopia should focus on it's cores first
+    ETH_cores_first = {
+        peace_action_type = take_states
+        enable = {
+            FROM.FROM.FROM = {
+                is_core_of = ETH
+            }
+            ROOT = {
+                original_tag = ETH
+            }
+        }
+
+        ai_desire = 250
+    }
+    # Then take Eritrea
+    ETH_eritrea = {
+        peace_action_type = take_states
+        enable = {
+            FROM.FROM.FROM = {
+                    state = 550
+            }
+            ROOT = {
+                original_tag = ETH
+            }
+        }
+
+        ai_desire = 200
+    }
+}

@@ -1,0 +1,66 @@
+﻿add_namespace = azr
+
+country_event = {
+	id = azr.1
+	title = azr.1.t
+	desc = azr.1.d
+	picture = GFX_report_event_generic_read_write
+	fire_only_once = no
+	is_triggered_only = yes
+	# Release the Azerbaijan People's Government
+	option = {
+		name = PER_communist_events.20.a
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = AZR_peoples_government_tt
+		hidden_effect = {
+			if = {
+				limit = {
+					1000 = { is_owned_by = SOU }
+				}
+				AZR = { transfer_state = 1000 }
+			}
+			if = {
+				limit = {
+					420 = { is_owned_by = SOU }
+				}
+				AZR = { transfer_state = 420 }
+			}
+			SOU = { puppet = AZR }
+			AZR = {
+				set_politics = {
+					ruling_party = communism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = communism
+					popularity = 0.51
+				}
+				set_cosmetic_tag = AZR_peoples_government_communism
+				AZR_Jafar_Pishevari = {
+					add_country_leader_role = {
+						promote_leader = yes
+						country_leader = {
+							ideology = marxism
+							expire = "1965.1.1.1"
+							traits = { }
+						}
+					}
+				}
+				set_capital = { state = 1000 }
+			}
+		}
+	}
+	# Do not Release the Azerbaijan People's Government
+	option = {
+		name = PER_communist_events.20.b
+		ai_chance = {
+			base = 10
+			modifier = {
+				is_historical_focus_on = yes
+				factor = 0
+			}
+		}
+	}
+}

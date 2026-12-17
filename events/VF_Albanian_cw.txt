@@ -1,0 +1,81 @@
+﻿#If Yugoslavia revolted, soon Albania will do the same, if they get bordered by the Allies and the Comintern
+add_namespace = albaniancw
+
+country_event = {
+	id = albaniancw.1
+	title = albaniancw.1.t
+	desc = albaniancw.1.d
+	picture = GFX_report_event_generic_bombers
+
+	fire_only_once = yes
+
+	trigger = {
+		TAG = ALB
+		date > 1941.9.1
+		owns_state = 44
+		AND = {
+			OR = {
+				owns_state = 805
+				owns_state = 934
+			}
+		}
+		has_war_with = SOV
+		has_global_flag = YUG_revolt_fired
+		OR = {
+			AND = {
+				105 = { is_controlled_by = SOV }
+				GER = { has_war_with = SOV }
+				SOV = { has_government = communism }
+			}
+			AND = {
+				802 = { is_controlled_by = SOV }
+				GER = { has_war_with = SOV }
+				SOV = { has_government = communism }
+			}
+			AND = {
+				GER = { has_war_with = SOV }
+				GER = { has_war_with = YUG }
+				YUG = { is_in_faction_with = SOV }
+				SOV = { has_government = communism }
+				YUG = { has_government = communism }
+				OR = {
+					105 = { is_controlled_by = SOV }
+					802 = { is_controlled_by = SOV }
+					105 = { is_controlled_by = ROM }
+					802 = { is_controlled_by = ROM }
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = { 
+		days = 2
+	}
+
+	option = {
+		name = albaniancw.1.a
+
+		start_civil_war = {
+			ideology = communism
+			size = 0.35
+			keep_all_characters = yes
+			PREV = {  # Original country
+				ALB_enver_hoxha = { 
+					set_nationality = PREV.PREV
+				}
+			}
+		}
+		random_other_country = {
+			limit = { original_tag = ALB has_government = communism }
+			save_event_target_as = albanian_partisans
+		}
+		event_target:albanian_partisans = {
+			retire_country_leader = yes
+			set_cosmetic_tag = ALB_partisan
+		}
+		SOV = {
+			add_to_faction = event_target:albanian_partisans
+		}
+		set_global_flag = ALB_cw_fired
+	}
+}

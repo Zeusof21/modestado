@@ -1,0 +1,521 @@
+﻿l_english:
+
+ aet.1.t: "The Anglo-Egyptian Treaty of Alliance"
+ aet.1.d: "Today [ENG.GetLeader] and [EGY.GetLeader] signed The Treaty of Alliance Between His Majesty, in Respect of the United Kingdom, and His Majesty, the King of Egypt, highly increasing the autonomy of Egypt, similarly to the dominions of the United Kingdom."
+ aet.1.a: "Now we are controlling our own fate"
+
+ albaniancw.1.t: "The Albanian Civil War"
+ albaniancw.1.d: "Originally the albanian left and the right reached an agreement in principle and signed the Mukje Agreement, but since then the agreement broke down and escalated into an open conflict until it became a civil war."
+ albaniancw.1.a: "We must eradicate the revolters!"
+
+ azr.1.t: "The [AZR.GetAdjective] People Demand Autonomy"
+ azr.1.d: "In an effort to push back against detribalization efforts and an overall demand for more autonomy, the newly formed Democratic Party of Azerbaijan have formally requested that they function as a separate Socialist Republic within [SOU.GetNameDef]. We have a choice to make here. We can either maintain control over this region ourselves, or we can hand it over to the [AZR.GetAdjective] people."
+ AZR_peoples_government_tt: "Will release [AZR.GetNameDef] as §YThe Azerbaijan People's Government§!"
+
+ bulgariafix.1.t: "The Axis is obviously losing the war, perhaps we should leave them"
+ bulgariafix.1.d: "With the Allies controlling the Balkans and the Axis even losing Romania, we should think about leaving the sinking boat until it is late..."
+ bulgariafix.1.a: "Yes, we should leave"
+ bulgariafix.1.b: "No, we will stay"
+
+ croatia.1.t: "Handing Medimurje to Hungary"
+ croatia.1.d: "With the Hungarian's army occupying the territory and have it's allies supporting them, we can't hold our claim at [1100.GetName] anymore."
+ croatia.1.a: "We will take it back when it is the time."
+
+ fix_appeal_to_overseas_territories.1.t:0 "Territory of Cameroun and Central Africa with the excepton of Gabon switches sides"
+ fix_appeal_to_overseas_territories.1.d:0 "Led by administrator Félix Éboué, the colonies of central Africa have rallied to our cause, but Gabon remained under the Vichy government."
+
+ fix_appeal_to_overseas_territories.2.t:0 "St Pierre and Miquelon remains with Vichy"
+ fix_appeal_to_overseas_territories.2.d:0 "The governor of St Pierre and Miquelon has appealed to its citizens to remain calm and follow the orders of the legitimate government in Vichy. It appears that there is little discontent on the island, with most inhabitants going along with this order."
+ fix_appeal_to_overseas_territories.3.t:0 "St Pierre and Miquelon switches sides"
+ fix_appeal_to_overseas_territories.3.d:0 "The governor of St Pierre and Miquelon has offered the military bases on the island to our forces and those of our allies, asking for further support to secure it against any attack."
+
+ fix_appeal_to_overseas_territories.4.t:0 "Guiana remains with Vichy"
+ fix_appeal_to_overseas_territories.4.d:0 "The governor of Guiana has appealed to its citizens to remain calm and follow the orders of the legitimate government in Vichy. It appears that there is little discontent on the island, with most inhabitants going along with this order."
+ fix_appeal_to_overseas_territories.5.t:0 "Guiana declares for [This.GetNameDef]"
+ fix_appeal_to_overseas_territories.5.d:0 "The governor of Guiana has offered the military bases on the colony to our forces and those of our allies, asking for further support to secure it against any attack."
+
+ fix_appeal_to_overseas_territories.6.t:0 "Martinique with the French Caribbean remains with Vichy"
+ fix_appeal_to_overseas_territories.6.d:0 "The governor of Martinique has appealed to its citizens to remain calm and follow the orders of the legitimate government in Vichy. It appears that there is little discontent on the island, with most inhabitants going along with this order."
+ fix_appeal_to_overseas_territories.7.t:0 "Martinique with the French Caribbean switches sides"
+ fix_appeal_to_overseas_territories.7.d:0 "The governor of Martinique has offered the military bases on the island to our forces and those of our allies, asking for further support to secure it against any attack."
+
+ fix_france_vichy_notification_events.1.t:0 "Part of Central Africa defects to [FRA.GetLeader]"
+ fix_france_vichy_notification_events.2.t:0 "St Pierre and Miquelon defects to [FRA.GetLeader]"
+ fix_france_vichy_notification_events.3.t:0 "Guiana defects to [FRA.GetLeader]"
+ fix_france_vichy_notification_events.4.t:0 "Martinique with the French Caribbean defects to [FRA.GetLeader]"
+
+ fix_france_vichy_notification_events.5.t:0 "Pro-[FRA.GetLeader] coup in Gabon"
+ fix_france_vichy_notification_events.6.t:0 "Pro-[FRA.GetLeader] coup in St Pierre and Miquelon"
+ fix_france_vichy_notification_events.7.t:0 "Pro-[FRA.GetLeader] coup in Guiana"
+ fix_france_vichy_notification_events.8.t:0 "Pro-[FRA.GetLeader] coup in Martinique"
+
+ fix_france_vichy_notification_events.9.t:0 "Gabon defects to [FRA.GetLeader]"
+
+ FRA_gabon_intervention.1.t:0 "Allies secure Gabon"
+ FRA_gabon_intervention.1.desc:1 "Facing only moderate resistance, allied units have penetrated deeply into the Vichy-held areas of Gabon. Despite orders from Vichy to hold out as long as possible, French units in the area have largely ceased resistance and are no longer opposing the allied advance."
+ FRA_gabon_intervention.1.a:1 "They know who the real enemy is."
+ FRA_gabon_intervention.2.t:0 "Vichy holds onto Gabon"
+ FRA_gabon_intervention.2.desc:1 "French units in Gabon have put up unexpectedly strong resistance, ambushing several allied attack columns and inflicting painful casualties. Faced with a confusing situation and clearly having underestimated the enemy, the local allied commander has withdrawn his forces to their starting positions and dug in to wait for orders."
+ FRA_gabon_intervention.2.a:1 "Why would they resist their liberators?"
+ FRA_gabon_intervention.3.t:0 "Cease-Fire in Gabon"
+ FRA_gabon_intervention.3.desc:1 "Heavy fighting around several key locations in Gabon has left both sides exhausted and unable to continue operations. Although the Vichy French forces still control most of the key terrain in the region, allied forces were able to make small gains in some areas. However, the supply situation has deteriorated to the point where neither side will be able to launch a renewed offensive anytime soon."
+ FRA_gabon_intervention.3.a:1 "We gained nothing."
+
+ frgerocc.1.t: "Creating the French occupation zone"
+ frgerocc.1.d: "Originally there wasn't a French zone planned, and they weren't invited to Yalta, but De Gaulle demanded a French zone to be formed. The Americans and the British Agreed, Stalin too, but only with a condition that the French zone has to be formed out of the previously-agreed American and British zones."
+ frgerocc.1.a: "Okay"
+
+ frgerocc.2.t: "Our allies agreed to create a French Occupation Zone"
+ frgerocc.2.d: "Originally there wasn't a French zone planned, and we weren't invited to Yalta, but De Gaulle demanded a French zone to be formed. The Americans and the British Agreed, Stalin too, but only with a condition that the French zone has to be formed out of the previously-agreed American and British zones."
+ frgerocc.2.a: "Hooray!"
+
+ ger_banat.1.t: "Germany wants to establish West Banat as their own protectorate"
+ ger_banat.1.d: "The local German population agitated for the German government to establish a large German state in the Danube and Tisza valleys, expressing annoyance that the Bačka and Syrmia regions in the west were awarded to Hungary and Croatia respectively after the collapse of Yugoslavia. In spite of repeated personal appeals to Adolf Hitler, they were rebuffed in this objective. In the interest of maintaining close political ties with the Hungarian and Romanian regimes Berlin prefers to retain the Banat as a potential bargaining chip for the future.
+ ger_banat.1.a: "Allow them"
+ ger_banat.1.b: "Banat will remain ours /n (Germans won't be able to anything if we refuse)"
+
+ ger_banat.2.t: "Our demand for a West Banat protectorate got accepted"
+ ger_banat.2.d: "Our efforts were fruitful, our demand for the establishment for a West Banat protectorate got accepted".
+ ger_banat.2.a: "Great!"
+
+ ger_banat.3.t: "Our demand to demand a West Banat protectorate got refused"
+ ger_banat.3.d: "Despite our efforts, our demand for a West Banat protectorate got refused".
+ ger_banat.3.a: "Sad"
+
+ gersovpeace.1.t: "Stalin disappeared when Moscow got captured, who will replace him?"
+ gersovpeace.1.d: "Stalin stayed in Moscow to boost the defenders morale, but it deemed to be a mistake and he seems wasn't unable to leave the city and we lost the contact with him. Now we need to appoint a new leader. Beriya is also there."
+ gersovpeace.1.a: "Georgy Malenkov"
+ gersovpeace.1.b: "Vyacheslav Molotov"
+
+ gersovpeace.2.t: "We recaptured Moscow, Stalin comes out from hiding"
+ gersovpeace.2.d: "As we recaptured Moscow, Stalin appeared in the Kremlin, reassuming the control of our nation"
+ gersovpeace.2.a: "Good"
+
+ gersovpeace.3.t: "We are losing the war against the Germans, try to ask for a peace from them?"
+ gersovpeace.3.d: "We are clearly losing the war now, Moscow, Stalingrad and Leningrad under German control and losing so much units and manpower. Maybe we should surrender, even if it means losing the territories over the Astrakhan-Archangelsk line."
+ gersovpeace.3.a: "Ask for peace"
+ gersovpeace.3.b: "Never!"
+
+ gersovpeace.4.t: "Soviets asked peace from us, accept it?"
+ gersovpeace.4.d: "As the Soviets are clearly losing the war, [SOV.GetLeader] asked for a peace from us. Shall we accept."
+ gersovpeace.4.a: "Accept it, establish the Astrakhan-Archangelsk line as the new border"
+ gersovpeace.4.b: "We won't stop until the total annihilation of the reds!"
+
+ gersovpeace.5.t: "Stalin is killed in the Moscow Metro"
+ gersovpeace.5.d: "Recently the Gestapo got an information about the whereabout of Stalin. Even though the soviets destroyed the Metro before we captured Moscow, some sections left intact, perhaps to cover its connections with several bunkers and make us impossible to access where Stalin was hiding. An SS unit was able to enter there through the ventillation system and kill Stalin, among with Beriya and several lower ranked Soviet officers."
+ gersovpeace.5.a: "The Sovietunion is clearly de-stalinized now"
+
+ hungaryfix.1.t: "Croatia declared their independence from Yugoslavia, maybe it is time to retake our southern territories"
+ hungaryfix.1.d: "With Croatia's independence, Yugoslavia basically ceased to exist. We could seize Vojvodina or more without risking too much."
+ hungaryfix.1.a: "We must take what is ours!"
+ hungaryfix.1.b: "We won't give up our neutrality!"
+
+ hungaryfix.2.t: "The Bombing of Kassa"
+ hungaryfix.2.d: "A shocking revelation rocked the city of Kassa today, as unmarked bombers were spotted above the urban center in Southern Slovakia. The bombers caused severe damages in the city, and several military and civilian casualities were reported. The fighters that were scrambled to respond to the attack did not manage to identify the planes as belonging to any known airforce, and did not manage to take any of them down. The bombs used were of Soviet design and make, but could have been used by planes of other nations. It is currently unclear who performed the bombing, and what their motivations were."
+ hungaryfix.2.a: "This means war with the Sovietunion."
+ hungaryfix.2.b: "We need more information. Start an investigation."
+ 
+ hungaryfix.3.t: "The Bombing of Kassa: an accident"
+ hungaryfix.3.d: "After a thorough investigation in the matter, we still don't know too much about the case. The unexploded bombs were indeed Soviet, but other nations also bought Soviet-produced bombs. We can't rely the reports of civilians, so what remains are the report of the commander of the Airport of Kassa, Ádám Krúdy, who assumed the planes were maybe Savoyas, namely the Romanian type Savoya S-79B planes. Corporal János Balogh, who took off from his plane from Bustyaháza to catch the bombers said the bombers went to east-southeast direction - which means towards Romania."
+ hungaryfix.3.a: "The investigation doesn't matter. We needed an oppurtunity to attack the soviets anyway."
+ hungaryfix.3.b: "We can't do anything. Even if the Romanians were, we are allied."
+ hungaryfix.3.c: "Appeal at the Germans about the Romanian traitors. Request an investigation in Romania by them."
+
+ hungaryfix.4.t: "Hungarians request an investigation from us about the bombing of Kassa in Romania"
+ hungaryfix.4.d: "After a their investigation in the matter, the Hungarians accuse the Romanians with tha action, by the report of the commander of the Airport of Kassa, Ádám Krúdy, who assumed the planes were maybe Savoyas, namely the Romanian type Savoya S-79B planes. Corporal János Balogh, who took off from his plane from Bustyaháza to catch the bombers said the bombers went to east-southeast direction - which means towards Romania."
+ hungaryfix.4.a: "We should invastigate. Such things shouldn't happen inside the Axis."
+ hungaryfix.4.b: "We can't do anything, we have a war to fight together. Even if the Romanians were, we are allied."
+
+ hungaryfix.5.t: "Germans agree to investigate in Romania"
+ hungaryfix.5.d: "The Germans accepted our request and they will investigate at the Romanian airpors about signs of the action and questioning the airpots' personnel."
+ hungaryfix.5.a: "Great!"
+
+ hungaryfix.6.t: "Germans will investigate at us about the bombing of Kassa"
+ hungaryfix.6.d: "The Germans accepted a Hungarian request to investigate about the bombing of Kassa. They will investigate at our airpors about signs of the action and questioning the airpots' personnel."
+ hungaryfix.6.a: "Damn them! Cover up any possible evidence at once!"
+
+ hungaryfix.7.t: "The Germans won't investigate in Romania"
+ hungaryfix.7.d: "The Germans didn't accept our request, stating they are reserved with their war with the soviets, while Romanians are also involved against them."
+ hungaryfix.7.a: "Bad news."
+ hungaryfix.7.b: "Bad news. Perhaps time to leave the Axis...?"
+
+ hungaryfix.8.t: "The results of our investigation about the bombing of Kassa"
+ hungaryfix.8.d: "The investigators returned from the mission. They didn't find any direct evidence, but catched half-sentences from some Romanian pilots about the Hungarians now got their revenge for the Second Vienna Award, or more interestingly, Antonescu had to do something as the Hungarians didn't enter to the war yet. But the main question: what will we say to the Hungarians?"
+ hungaryfix.8.a: "Bad news."
+ hungaryfix.8.b: "Bad news. Perhaps time to leave the Axis...?"
+
+ hungaryfix.9.t: "The Germans didn't find any evidence"
+ hungaryfix.9.d: "The Germans conducted the investigation, but didn't find any evidence about the Romanians bombed Kassa"
+ hungaryfix.9.a: "Perhaps we will never know, who did it."
+
+ hungaryfix.10.t: "The Germans say they found evidence against the Romanians"
+ hungaryfix.10.d: "The Germans conducted the investigation, and found some any evidences about the Romanians bombed Kassa"
+ hungaryfix.10.a: "Blasted traitors!"
+
+ hungaryfix.11.t: "[FROM.GetNameDefCap] Demands Control of Bosnia"
+ hungaryfix.11.d: "The rash [FROM.GetLeader] has recently denounced our, as he stated it, unlawful occupation of our Bosnian lands. Now, we have received a [FROM.GetAdjective] ultimatum, and their troops are amassing on our border. How should we respond?"
+ hungaryfix.11.a: "It is not worth shedding any blood over"
+ hungaryfix.11.b: "Then come and get it!"
+
+ hungaryfix.12.t: "[FROM.GetNameDefCap] hands over their Bosnian Lands"
+ hungaryfix.12.d: "The reasonable [FROM.GetLeader] of [FROM.GetNameDef] has agreed to hand over their territories in Bosnia, and has told their troops to stand down and withdraw from the area. We stand victorious once again!"
+ hungaryfix.12.a: "This is a great day!"
+
+ hungaryfix.13.t: "[FROM.GetNameDefCap] Stands Firm"
+ hungaryfix.13.d: "Though not entirely unexpected, the foolish [FROM.GetLeader] of [FROM.GetNameDef] has put the nation's troops on high alert after receiving our ultimatum, and sent an envoy stating that they will not take one single step back regarding the dispute."
+ hungaryfix.13.a: "They will come to regret their decision!"
+ hungaryfix.13.b: "We must let this go"
+
+ hungaryfix.14.t: "[FROM.GetNameDefCap] wants to hold a conference about transferring Zara"
+ hungaryfix.14.d: "[FROM.GetLeader] came with a suggestion to hold a conference about transferring Zara under [FROM.GetAdjective] sovereignty for certain concessions. How should we respond?"
+ hungaryfix.14.a: "Okay, we can talk about it"
+ hungaryfix.14.b: "Zara is not a subject of any bargain"
+
+ hungaryfix.15.t: "[FROM.GetLeader] accepted the suggestion to hold the convention"
+ hungaryfix.15.d: "The reasonable [FROM.GetLeader] of [FROM.GetNameDef] has agreed to hold the convention. Now what should we offer?"
+ hungaryfix.15.a: "Offer to share our industrial capacity"
+ hungaryfix.15.b: "Offer to share our industrial capacity and relocate the Italian population"
+
+ hungaryfix.16.t: "[FROM.GetLeader] rejected the suggestion to hold the convention"
+ hungaryfix.16.d: "Though not entirely unexpected, the foolish [FROM.GetLeader] of [FROM.GetNameDef] rejected to hold the convention. Now what should we do?"
+
+ hungaryfix.17.t: "[FROM.GetNameDefCap] Offers to share their industrial capacity for the territorial transfer"
+ hungaryfix.17.d: "We can get two offmap civilian factories. Should we accept?"
+ hungaryfix.17.a: "Acccept it"
+ hungaryfix.17.b: "Reject it"
+
+ hungaryfix.18.t: "[FROM.GetNameDefCap] Offers to share their industrial capacity for the territorial transfer and transfer the Italians from Zara"
+ hungaryfix.18.d: "We can get two offmap civilian factories. and 12000 Manpower are relocated to Litorale. Should we accept?"
+
+ hungaryfix.19.t: "[FROM.GetLeader] accepted our offer"
+ hungaryfix.19.d: "The reasonable [FROM.GetLeader] of [FROM.GetNameDef] has agreed to our offer of the shared industrial capacity."
+ hungaryfix.19.a: "Viva [FROM.GetLeader]!"
+
+ hungaryfix.20.d: "The reasonable [FROM.GetLeader] of [FROM.GetNameDef] has agreed to our offer of the shared industrial capacity and the relocation of the Italian population."
+ hungaryfix.20.a: "Viva [FROM.GetLeader]! We should replenish the manpower loss though."
+
+ hungaryfix.21.t: "[FROM.GetLeader] rejected our offer"
+ hungaryfix.21.d: "Though not entirely unexpected, the foolish [FROM.GetLeader] of [FROM.GetNameDef] rejected our offer. Now what should we do?"
+
+ ilirebellion.1.t: "The Ili Rebellion"
+ ilirebellion.1.d: "The fragile peace in Sinkiang has been shattered once again. In the Ili Valley, long-standing grievances among the Turkic peoples of the region have erupted into open revolt against the provincial authorities. Reports from Ghulja speak of armed militias seizing government buildings, while local officials flee eastward under the cover of night. The rebellion has drawn support from disaffected Uyghur, Kazakh, and other Muslim communities who accuse the Sinkiang administration of corruption, repression, and subservience to outside powers. To raise the troubles, there are rumors that the insurgents are receiving assistance from the Soviet Union, worrying the leadership about a direct intervention from the communists once again. As fighting spreads through the Ili, Tarbagatai, and Altay districts, the authority of the provincial government hangs by a thread. What began as a local uprising may soon become a struggle that determines the future of Sinkiang itself."
+ ilirebellion.1.a: "We must stop the rebels at any cost."
+
+ ITA_armistice_tt: "In conlusion of losing the war, the leadersip will try to sign an armistice which can result a civil war in our country if our faction leader intervenes!"
+ ITA_we_will_transfer_the_following_states_alt_tt:0 "The following states will be transferred to §Y[RSI.GetFlag][RSI.GetNameDef]§!:"
+
+ itcw.1.t: "[ITA.GetName] is trying to sign an armistice!"
+ itcw.1.d: "The newly appointed leader of [ITA.GetName], [ITA.GetLeader], is trying to sign an armistice nehind our back. We must act fast or we will risk the collapse the [ITA.GetAdjective] frontline."
+ itcw.1.a: "We must intervene in [ITA.GetName]."
+ itcw.1.b: "Let them go."
+
+ itcw.5.t: "Our faction leader is trying to prevent the armistice"
+ itcw.5.d: "As we declared the armistice, or previous ally's troops immediately crossed the border, preventing us to make a fast peace."
+ itcw.5.a: "That is very bad news"
+
+ itcwger.1.t: "Civil war in [ITA.GetName]!"
+ itcwger.1.d: "The newly appointed leader of [ITA.GetName], [ITA.GetLeader], has been unable to address the rising tensions that have divided the [ITA.GetAdjective]s recently. This has caused a Civil War to erupt, tearing the country apart from within."
+ itcwger.1.a: "We must take over their occupation zones."
+
+ itcweng.1.t: "Civil war in [ITA.GetName]!"
+ itcweng.1.d: "The newly appointed leader of [ITA.GetName], [ITA.GetLeader], has been unable to address the rising tensions that have divided the [ITA.GetAdjective]s recently. This has caused a Civil War to erupt, tearing the country apart from within."
+ itcweng.1.a: "We should occupy some of their colonies."
+
+ itcweth.1.t: "Civil war in [ITA.GetName]!"
+ itcweth.1.d: "The newly appointed leader of [ITA.GetName], [ITA.GetLeader], has been unable to address the rising tensions that have divided the [ITA.GetAdjective]s recently. This has caused a Civil War to erupt, tearing the country apart from within."
+ itcweth.1.a: "This is our golden oppurtunity to take over what is ours!"
+
+ JAP_fix.1.t: "Germans hand over the Far East"
+ JAP_fix.1.d: "Following the capitulation of [SOV.GetName], [GER.GetLeader] approached us to get over the Far Eastern areas of the [SOV.GetName], honoring our agreement on the division of Asia."
+ JAP_fix.1.a: "Great!"
+
+ JAP_fix.2.t: "Deciding about the Transamur Region"
+ JAP_fix.2.desc: "Since we own Vladivostok now, we should decide about it. Historically it was part of China before 1860, when the Russians seized it, so maybe we could return it to Manchukuo, but annexing into Japan, or making a Transamurian white Russian puppet state is also an option. Or perhaps make a bigger Far Eastern state?"
+ JAP_fix.2.a: "It should be annexed into Japan"
+ JAP_fix.2.b: "It should be annexed into Manchukuo"
+ JAP_fix.2.c: "We should make the Vladivostok Imperial Protectorate"
+ JAP_fix.2.d: "Make it a part something bigger, make the Far Eastern Imperial Protectorate"
+
+ JAP_fix.3.t: "Deciding about the Amur Region"
+ JAP_fix.3.d: "Since we own the Amur Region now, we should decide about it. Historically it was part of China before 1858, when the Russians seized it, so maybe we could return it to Manchukuo. Our other options are either to place it under a military occupation or attach it to a white Russian puppet state."
+ JAP_fix.3.a: "Place it under a military occupation"
+ JAP_fix.3.b: "It should be annexed into Manchukuo"
+ JAP_fix.3.c: "Make it a part of the Far Eastern Imperial Protectorate"
+
+ JAP_fix.4.t: "Deciding about the Kamchatka Region"
+ JAP_fix.4.desc: "Since we own the Kamchatka Region now, we should decide about it. For a while it belonged to the Far Eastern Republic, so maybe we could attach to it. The northern part has a significant Chukchi population, so maybe we could make there a separate puppet state."
+ JAP_fix.4.a: "Place it under a military occupation"
+ JAP_fix.4.b: "Make it a part of the Far Eastern Imperial Protectorate"
+ JAP_fix.4.c: "Place it under a military occupation, but set up a Chukchi Protectorate at north"
+ JAP_fix.4.d: "Make it a part of the Far Eastern Imperial Protectorate, but set up a Chukchi Protectorate at north"
+
+ JAP_fix.5.t: "Deciding about the Yakutia Region"
+ JAP_fix.5.d: "Since we own the Yakutia Region now, we should decide about it. At the Russian civil war it became independent twice, so we could turn it into a Sakha protectorate. We can also just place it under military occupation or to a white Russian puppet state (if we made it)."
+ JAP_fix.5.a: "Place it under a military occupation"
+ JAP_fix.5.b: "Release a Sakha protectorate"
+ JAP_fix.5.c: "Make it a part of the Far Eastern Imperial Protectorate"
+
+ JAP_fix.6.t: "Deciding about the Transbaikal Region"
+ JAP_fix.6.desc: "Since we own the Transbaikal Region now, we should decide about it. Most of the population are Buryat-mongols and Russians. In the Russian civil war the Buryat-mongols declared independence on the area. This is the most resourceful area in the region, connected by the Trans-Siberian railway from Manchuria and Vladivostok. We should consider the occupation and the direct exploitation of it or we can make a Buryat-mongol protectorate or assign it to a Rusian protectorate, or expand Mengkukuo."
+ JAP_fix.6.a: "Place it under a military occupation"
+ JAP_fix.6.b: "Release a Buryat-mongol protectorate"
+ JAP_fix.6.c: "Make it a part of the Far Eastern Imperial Protectorate"
+ JAP_fix.6.d: "Give it to Mengkukuo"
+
+ JAP_fix.7.t: "Deciding about the Irkutsk Region"
+ JAP_fix.7.desc: "Since we own the Irkutsk Region now, we should decide about it. Most of the population are Russians, but the cisbaikal area has a significant Buryat-mongols population. This area is also rich in resources. We should consider the occupation and the direct exploitation of it or we can assign it to a Russian protectorate, or expand Mengkukuo or Buryatia with the Cisbaikal area (if we created these)."
+ JAP_fix.7.a: "Place it under a military occupation"
+ JAP_fix.7.b: "Make it a part of the Far Eastern Imperial Protectorate"
+ JAP_fix.7.c: "Place it under a military occupation, attach the Cisbaikal area to the Buryat-mongol protectorate"
+ JAP_fix.7.d: "Make it a part of the Far Eastern Imperial Protectorate, attach the Cisbaikal area to the Buryat-mongol protectorate"
+ JAP_fix.7.e: "Place it under a military occupation, attach the Cisbaikal area to Mengkukuo"
+ JAP_fix.7.f: "Make it a part of the Far Eastern Imperial Protectorate, attach the Cisbaikal area to Mengkukuo"
+
+ JAP_fix.8.t: "Deciding about the Inner Siberia Region"
+ JAP_fix.8.d: "Since we own the Inner Siberia Region now, we should decide about it. The area has no real value, and it is relatively unpopulated. We could maintain order without stationing too many troops, but we could just make puppet states based on the indigenious people living there, or just accah it to a Russian protectorate."
+ JAP_fix.8.a: "Place it under a military occupation"
+ JAP_fix.8.b: "Release indigenious protectorates"
+ JAP_fix.8.c: "Make it a part of the Far Eastern Imperial Protectorate"
+
+ JAP_fix.9.t: "The Soviets are losing, should we attack them too?"
+ JAP_fix.9.d: "Even though we signed the Soviet–Japanese Neutrality Pact, the Soviet defeat seems inevitable now. This is a golden oppurtunity to seize the Soviet Far East!"
+ JAP_fix.9.a: "Prepare the attack now!"
+ JAP_fix.9.b: "This isn't the right time..."
+
+ oil.1.t: "[From.GetName] nationalized our oil fields"
+ oil.1.d: "The new [From.GetNameAdj] government anounced the nationalization of our oil fields. There is nothing that we can do right now..."
+ oil.1.a: "Damn them!"
+
+ romaniafix.1.t: "Germany declared war on the Sovietunion, maybe it is time to retake Bessarabia"
+ romaniafix.1.d: "Germany is victorious so far in the world war, they will surely overrun the soviets too in this year. We should seize the oppurtunity to retake Bessarabia and Northern Bucovina and maybe seize Transnistria too, or even more."
+ romaniafix.1.a: "We must retake what is ours!"
+ romaniafix.1.b: "This is not the right time for it."
+
+ romaniafix.2.t: "The Tămădău affair"
+ romaniafix.2.d: "Early on the morning of [GetDateText], at the Tămădău airfield a group of prominent PNȚ politicians were arrested while attempting to flee the country. It is suspected they planned to establish a government in exile and undermine the communists. They were put on trial. Soon the monarchy was abolished too."
+ romaniafix.2.a: "This is high treason!"
+
+ fix_south_africa.1.t:0 "Freedom for [BST.GetName]"
+ fix_south_africa.1.d:0 "Having been liberated from the hold of their colonial oppressors, the people of [BST.GetName] stand ready to take charge of their own destiny. They have formed a provisional government and drafted a constitution. The only thing left is to transfer authority from our military governors to the new [BST.GetAdjective] government."
+ fix_south_africa.2.t:0 "Freedom for [SWA.GetName]"
+ fix_south_africa.2.d:0 "Having been liberated from the hold of their colonial oppressors, the people of [SWA.GetName] stand ready to take charge of their own destiny. They have formed a provisional government and drafted a constitution. The only thing left is to transfer authority from our military governors to the new [SWA.GetAdjective] government."
+
+ slovenia.1.t: "Slovenia's de facto independence"
+ slovenia.1.d: "With the loss of Croatia, we lost our contact with the Drava Banovina. We cannot do anything, but accept it's independence."
+ slovenia.1.a: "We will be back when it is the time."
+
+ slovenia.2.t: "The fate of Slovenia"
+ slovenia.2.d: "Slovenia became independent and it is fully isolated. Their nationalism is weak and they belonged to Austria before 1918 for decades. Perhaps we should act fast and invade them before they set up an army and get stronger."
+ slovenia.2.a: "Wörwarts, wörwarts! Annex them right now! (Hungary will get Prekmurje)"
+ slovenia.2.b: "Annex them, but give Ljubljana to our Italian ally. (Hungary will get Prekmurje)"
+ slovenia.2.c: "We shouldn't intervene."
+
+ slovenia.3.t: "Germany gave us Ljubljana"
+ slovenia.3.d: "Following the German invasion of Slovenia, also known the Drava Banovina, the Germans decided to give the southern part of it."
+ slovenia.3.a: "A cheers to our German brothers!"
+
+ slovenia.4.desc: "We decided to give up Slovania, now let's decide who we should give it."
+ slovenia.4.a: "Give the north to Austria, Ljubljana to Italy, Prekmurje to Hungary."
+ slovenia.4.b: "Give the north to Germany, Ljubljana to Italy, Prekmurje to Hungary."
+ slovenia.4.c: "Give it to Austria, Prekmurje to Hungary."
+ slovenia.4.d: "Give it to Germany, Prekmurje to Hungary."
+ slovenia.4.e: "Give it to Italy, Prekmurje to Hungary."
+
+ sovbul.1.t: "Send an ultimatum to Bulgaria?"
+ sovbul.1.d: "Even though Bulgaria didn't attack us, they are still in the Axis, thus posing a threath to our campaign against the Germans. We should consider an ultimatum on them, demanding them to leave the Axis and even declare a war on Germany."
+ sovbul.1.a: "Send an ultimatum!"
+ sovbul.1.b: "No need"
+
+ sovbul.2.t: "Ultimatum from the Sovietunion"
+ sovbul.2.d: "As we are still in the Axis, Soviets are demanding us to leave it and even declare a war on Germany. If we refuse it, the soviets might attack us."
+ sovbul.2.a: "We need to leave"
+ sovbul.2.b: "We can't afford a war against the Germans"
+
+ sovbul.3.t: "The Bulgarians refused the ultimatum"
+ sovbul.3.d: "Even though we were clear with our ultimatum, the Bulgarians refused it. What should we do?"
+ sovbul.3.a: "Declare a war on Bulgaria"
+ sovbul.3.b: "Leave them alone, for now"
+
+ sovcrumble.1.t: "Turkestan declares independence"
+ sovcrumble.1.d: "Following the death of Stalin, the order in our country is falling, resulted Turkestan declarated their independence."
+ sovcrumble.1.a: "Damn them!"
+
+ sovcrumble.2.t: "Idel-Ural declares independence"
+ sovcrumble.2.d: "Following the death of Stalin, the order in our country is falling, resulted Idel-Ural declarated their independence."
+
+ sovcrumble.3.t: "Yakutia declares independence"
+ sovcrumble.3.d: "Following the death of Stalin, the order in our country is falling, resulted Yakutia declarated their independence."
+
+ sovcrumble.4.t: "Chukotka declares independence"
+ sovcrumble.4.d: "Following the death of Stalin, the order in our country is falling, resulted Chukotka declarated their independence."
+
+ sovcrumble.5.t: "Kamchatka declares independence"
+ sovcrumble.5.d: "Following the death of Stalin, the order in our country is falling, resulted Kamchatka declarated their independence."
+
+ sovcrumble.6.t: "Tungus declares independence"
+ sovcrumble.6.d: "Following the death of Stalin, the order in our country is falling, resulted Tungus declarated their independence."
+
+ sovcrumble.7.t: "Buryatia declares independence"
+ sovcrumble.7.d: "Following the death of Stalin, the order in our country is falling, resulted Buryatia declarated their independence."
+
+ sovcrumble.8.t: "Altai declares independence"
+ sovcrumble.8.d: "Following the death of Stalin, the order in our country is falling, resulted Altai declarated their independence."
+
+ sovcrumble.9.t: "Primorye declares independence"
+ sovcrumble.9.d: "Following the death of Stalin, the order in our country is falling, resulted Primorye declarated their independence."
+
+ sovcrumble.10.t: "Should we ask for Japanese protection"
+ sovcrumble.10.d: "Our independence isn't recognized by any country yet other than Japan and it's allies and we are in the risk to be attacked by the Soviets. Should we ask for Japanese protection?"
+ sovcrumble.10.a: "Naturally!"
+ sovcrumble.10.b: "No need"
+
+ sovcrumble.11.t: "Japanese occupy North Sakhalin"
+ sovcrumble.11.d: "As we are losing control over our country, Japanese troops crossed the border at Sakhalin, occupying the northern part of the island within hours."
+ sovcrumble.11.a: "Curses!"
+
+ sovcrumble.12.t: "The Amur region joins us"
+ sovcrumble.12.d: "As the reds are losing control over the Far East, White Russian troops entering from Manchukuo occupied the Amur region declared their intent to join us."
+ sovcrumble.12.a: "Great!"
+
+ sovcrumble.13.t: "Siberia declares independence"
+ sovcrumble.13.d: "Following the death of Stalin, and our control at the Far East vanished, the order in our country is falling, resulted Siberia declarated their independence."
+
+ sovcrumble.14.t: "Tannu Tuva declares independence"
+ sovcrumble.14.d: "Following the death of Stalin, the order in our country is falling, resulted Tannu Tuva declarated their independence."
+
+ sovcrumble.15.t: "Dissolution of the Comintern"
+ sovcrumble.15.d: "As we are losing control over even our country, we can't exert our influence over our allies anymore. The Comintern is a dead term now."
+ sovcrumble.15.a: "We are all on our own now"
+
+ sovcurzon.1.t: "Handing over Poland their new western territories"
+ sovcurzon.1.d: "We will hand over Poland to their new western territories as a compensation for their territoris we took, as it was agreed in Yalta."
+ sovcurzon.1.a: "Okay"
+
+ sovgerocc.1.t: "Creating the Soviet occupation zone"
+ sovgerocc.1.d: "We will hand over the Soviet occupation zone, as it was agreed in Yalta."
+ sovgerocc.3.t: "The western allies hands over our German occupation zone"
+ sovgerocc.3.d: "As it was agreed in Yalta, the western allies handed over our German occupation zone."
+
+ sovmanchuria.1.t: "Withdraw our armies from Manchuria"
+ sovmanchuria.1.desc: "We agreed with China to withdraw our armies from Manchuria. The deadline is today, but which China we will hand the territories?"
+ sovmanchuria.1.a: "Hand over to the communists, but give Inner Mongolia to the Mongolian People's Republic"
+ sovmanchuria.1.b: "Hand over to the communists"
+ sovmanchuria.1.c: "Hand over to the Kuomintang, but give Inner Mongolia to the Mongolian People's Republic"
+ sovmanchuria.1.d: "Hand over to the Kuomintang"
+
+ usgerocc.1.t: "Creating the American occupation zone"
+ usgerocc.1.d: "We will hand over the American occupation zone, as it was agreed in Yalta."
+ usgerocc.1.a: "Okay"
+
+ usgerocc.2.t: "The UK hands over our German occupation zone"
+ usgerocc.2.d: "As it was agreed in Yalta, the British handed over our German occupation zone."
+ usgerocc.2.a: "Good"
+
+ wuw_GER_reichskommissariats.9.d: "It should be incorporated into Ural"
+
+ WW_hungaryfix.1.t: "Referendum to join the [HUN.GetAdjective] State"
+ WW_hungaryfix.1.d: "A public referendum has been ongoing for the last month in [975.GetName], with the goal of deciding whether or not they wish to join [HUN.GetNameDef]. Being approved by international observers, it can be safe to assume that not much electoral fraud will have taken place. The results are in however, with a large portion of the people voting to leave our nation. Should we accept this?"
+ WW_hungaryfix.1.a: "If it is what the people wish for"
+ WW_hungaryfix.1.b: "The referendum was fraudulent"
+
+ WW_hungaryfix.2.t: "[FROM.GetNameDefCap] Accepts the Referendum"
+ WW_hungaryfix.2.d: "The leadership in [FROM.GetNameDef] have gone out in public stating their unyielding support for the self-determination of the people in the region of [975.GetName]. It is time that they got to choose in which state they wish to live, stated [FROM.GetLeader] earlier this week, essentially relinquishing their claims to the area."
+ WW_hungaryfix.2.a: "A reasonable response"
+
+ WW_hungaryfix.3.t: "[FROM.GetNameDefCap] Declares the Referendum Illegitimate"
+ WW_hungaryfix.3.d: "The leadership in [FROM.GetNameDef] have gone out in public declaring the results of the referendums held in the region of [975.GetName] earlier this month to be illegitimate, stating that the voter turnouts and international observers were highly fraudulent, clearly harboring a bias towards the [ROOT.GetAdjective] government."
+ WW_hungaryfix.3.a: "We will have to accept it"
+
+ fix_GER_reichskommissariats.1.t: "The Status of Crimea"
+ fix_GER_reichskommissariats.1.d: "[ROOT.GetLeader] has been vocal about wishing to turn the Crimean Peninsula into a Reich territory and integrating it as far as possible. Many local administrators however think it would be wiser to govern it from Ukraine. How should the issue be dealt with?"
+ fix_GER_reichskommissariats.1.a: "It should be turned into a Reichsgebiet!"
+ fix_GER_reichskommissariats.1.b: "It should be incorporated into Ukraine"
+
+ yugofocus.1.t: "Offer Prekmurje to Hungary?"
+ yugofocus.1.d: "Prekmurje was always a separate entity from Slovenia and it was mostly attached to us to further isolate Hungary. It's unable to fulfill its function anymore. Should will offer it to Hungary as a sign of goodwill?"
+ yugofocus.1.a: "Offer it to Hungary"
+ yugofocus.1.b: "No need"
+
+ yugofocus.2.t: "The fate of Srem"
+ yugofocus.2.d: "Srem was Croatian-Slavonian since a long time, meanwhile the population already became Serbian before that, should our borders also represent the ethnical borders?"
+ yugofocus.2.a: "It should remain Croatian"
+ yugofocus.2.b: "Srem is Serbian"
+
+ yugofocus.3.t: "The fate of Neum"
+ yugofocus.3.desc: "Neum was attached to Bosnia in 1699 as a way to separate the republics of Venice and Ragusa thuis protect Ragusa of a venetian land attack. Meanwhile the population remaine entirely Croatian, so maybe it should be attached from Bosnia."
+ yugofocus.3.a: "It should remain Bosnian"
+ yugofocus.3.b: "It should be attached to Croatia"
+ yugofocus.3.c: "It should remain Dalmatian"
+ yugofocus.3.d: "It should be attached to Bosnia"
+
+ yugofocus.4.t: "The fate of Kotor"
+ yugofocus.4.desc: "Kotor was Venetian since 1420 until Austria annexed it, then it was governed as a part of Dalmatia. Only the Yugoslav territorial reorganization attached it to the Zeta Banovina in 1929. The pupulation is mixed Serbian-Croatian. Who should the city belong?"
+ yugofocus.4.a: "It should remain Montenegrin"
+ yugofocus.4.b: "It should be attached to Croatia"
+ yugofocus.4.c: "It should remain Dalmatian"
+ yugofocus.4.d: "It should be attached to Montenegro"
+
+ yugofocus.5.t: "Dissolving Bosnia between ourself and Croatia"
+ yugofocus.5.d: "Since Bosnia has mostly Serbian and Croatian population, we can ignore the Bosniaks and other muslim minorities. All is left to draw the new borders."
+ yugofocus.5.a: "Only attach to Croatia the areas where they have ethnic Majority"
+ yugofocus.5.b: "Appease Croatia and attach to them all of their claims, only keep ourselves the eastern strip"
+
+ yugofocus.6.t: "Dissolving Serbia"
+ yugofocus.6.d: "After releasing the Yugoslavian members, only remained to dissolve what remained of Yugoslavia. Meanwhile we have areas claimed by Albania and Bulgaria. Should we offer them some areas?"
+ yugofocus.6.a: "Yes"
+ yugofocus.6.b: "Never!"
+
+ yugofocus.7.t: "What areas should we offer?"
+ yugofocus.7.d: "We can either offer the 1941 partition borders to Albania and Bulgaria or make offers separately for them"
+ yugofocus.7.a: "Offer the 1941 partition borders"
+ yugofocus.7.b: "Offer the 1941 partition borders, but keep the territory of Novi pazar"
+ yugofocus.7.c: "Make separate offers"
+
+ yugofocus.8.t: "What areas should we offer to Albania?"
+ yugofocus.8.desc: "We have various options from historical, to minimal offers, or even to nothing"
+ yugofocus.8.c: "Offer minimal territories"
+ yugofocus.8.d: "We won't give to Albania anything"
+
+ yugofocus.9.t: "What areas should we offer to Bulgaria?"
+ yugofocus.9.desc: "We have can offer the historical borders, or just Macedonia or even nothing"
+ yugofocus.9.b: "Offer the 1941 partition borders, but additionally West Macedonia too"
+ yugofocus.9.c: "Offer only East Macedonia"
+ yugofocus.9.d: "Offer only Macedonia"
+ yugofocus.9.e: "We won't give to Bulgaria anything"
+
+ yugofocus.10.t: "Should we release the Sandzak of Novi Pazar?"
+ yugofocus.10.d: "In 1878 the pesent day novi Pazar Sandzak was formed under the influence of Austria-Hungary. Upon the annexation of Bosnia-Herzegovina the Austrian troops withdrew and in 1913 the region was split between Serbia and Montenegro, meanwhile the population largely remained muslim. Should we give them their own autonomy?"
+ yugofocus.10.a: "Never!"
+ yugofocus.10.b: "Of course!"
+ yugofocus.10.c: "It should be attached to Bosnia"
+
+ yugofocus.11.t: "Conficting claims of the member nations"
+ yugofocus.11.d: "Montenegro got a large amount of lands in 1913 which were also laimed by us and by Albanians. We must solve how to divide it between us permanently."
+ yugofocus.11.a: "Preserve the 1913 borders"
+ yugofocus.11.b: "Detach the Albanian territories from Montenegro and compensate them with Northern Sandzak"
+ yugofocus.11.c: "Give Montenegro all their claims"
+
+ yugorevolt.1.t: "Yugoslav partisans capture Belgrade"
+ yugorevolt.1.d: "Today the Yugoslav partisans captured Belgrade, essentially lifting the German occupation of Serbia, seizing it as a strategic holdout in the Balkans, and severing German communication lines between Greece and Hungary."
+ yugorevolt.1.a: "We should suppressed them earlier!"
+
+ fix_news.1.t: "The Bombing of Kassa"
+ fix_news.1.d: "A shocking revelation rocked the city of Kassa today, as unmarked bombers were spotted above the urban center in Southern Slovakia. The bombers caused severe damages in the city, and several military and civilian casualities were reported. The fighters that were scrambled to respond to the attack did not manage to identify the planes as belonging to any known airforce, and did not manage to take any of them down. The bombs used were of Soviet design and make, but could have been used by planes of other nations. It is currently unclear who performed the bombing, and what their motivations were."
+ fix_news.1.a: "How awful!"
+ fix_news.1.b: "We don't care what happens in the Axis"
+ fix_news.1.c: "And now we wait..."
+
+ fix_news.2.t: "The Anglo-Egyptian Treaty of Alliance"
+ fix_news.2.d: "Today [ENG.GetLeader] and [EGY.GetLeader] signed The Treaty of Alliance Between His Majesty, in Respect of the United Kingdom, and His Majesty, the King of Egypt, highly increasing the autonomy of Egypt, similarly to the dominions of the United Kingdom."
+ fix_news.2.a: "The English are losing their control over their colonies?"
+ fix_news.2.b: "We did what was necessary to keep our control over Egypt."
+
+ fix_news.3.t: "The Death of Stalin"
+ fix_news.3.d: "Recently the Gestapo got an information about the whereabout of Stalin. Even though the soviets destroyed the Metro before we captured Moscow, some sections left intact, perhaps to cover its connections with several bunkers and make us impossible to access where Stalin was hiding. An SS unit was able to enter there through the ventillation system and kill Stalin, among with Beriya and several lower ranked Soviet officers."
+ fix_news.3.a: "The Sovietunion is clearly de-stalinized now"
+ fix_news.3.b: "What will become of us without Stalin?"
+
+ fix_news.4.t: "Dissolution of the Comintern"
+ fix_news.4.d: "After the rapid falling of the order in the Sovietunion, the Comintern ceased to exist. The Soviet allies are on their own now."
+ fix_news.4.a: "The red threat is fading"
+ fix_news.4.b: "What will become of us without the Soviet protection?"

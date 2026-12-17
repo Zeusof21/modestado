@@ -1,0 +1,22 @@
+characters={
+	KOS_ajet_gurguri={
+		name="Ajet Gurguri"
+		portraits={
+			civilian={
+				large="gfx/leaders/KOS/portrait_KOS_Ajet_Gurguri.dds"
+			}
+		}
+		country_leader={
+			ideology = conservatism
+			traits = {}
+			expire="1965.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology = oligarchism
+			traits = {}
+			expire="1965.1.1"
+			id=-1
+		}
+	}
+}

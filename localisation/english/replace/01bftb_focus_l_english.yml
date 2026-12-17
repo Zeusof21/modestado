@@ -1,0 +1,4 @@
+﻿l_english:
+ BUL_appeal_to_european_capitalists_cg_tt:1 "Modify §YForeign Industry§! National Spirit by \nConsumer Goods Factories: §Y-[GetBULConsumerGoods]§!"
+ BUL_assert_our_claims_historical_claims_tt: "Grants cores on any historically claimed state fully controlled by §Y[BUL.GetNameWithFlag]§!.\nHistorically claimed states: §Y[106.GetName]§!, §Y[803.GetName]§!, §Y[1127.GetName]§!, §Y[77.GetName]§!, §Y[184.GetName]§!, §Y[731.GetName]§!, §Y[971.GetName]§!."
+ TUR_readdress_the_montreux_convention_desc: "When we first held the Montreux Convention, we were perhaps too harsh when considering the [SOV.GetAdjective] position. We ought to revisit the signed declaration and make the concessions that [SOV.GetNameDef]s asked for in the name of friendship and cooperation."

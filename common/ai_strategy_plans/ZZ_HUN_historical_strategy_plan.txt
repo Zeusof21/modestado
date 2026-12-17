@@ -1,0 +1,85 @@
+ZZ_HUN_historical = {
+	name = "Hungarian historical plan"
+	desc = "Adjusted by 1939fix mod"
+
+	allowed = {
+		original_tag = HUN
+		#has_dlc = "Death or Dishonor"
+		NOT = {
+			has_dlc = "Gotterdammerung"
+		}
+	}
+	enable = {
+		has_start_date > 1939.01.01
+		OR = {
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = HUN_ai_behavior
+					option = DEFAULT
+				}
+			}
+			has_country_flag = HUN_AI_RANDOM_FASCIST_HISTORICAL
+			has_game_rule = {
+				rule = HUN_ai_behavior
+				option = FASCIST_HISTORICAL
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		#1939
+		HUN_support_domestic_industry
+
+		#1940
+		HUN_support_urbanization
+		HUN_institute_for_industrial_techniques
+		HUN_fighter_competition		#moved
+		HUN_bomber_competition		#moved, HUN gets Transylvania from event
+		HUN_the_botond		#added
+		HUN_demand_transylvania		#gets bypassed
+		HUN_joint_aluminum_mining_company
+
+		#1941
+		HUN_join_axis				#gets bypassed
+		HUN_expand_the_manfred_weiss_steel_works
+		HUN_develop_tanks
+		HUN_armored_warfare		
+
+		#1942
+		HUN_expand_the_technical_university_of_budapest
+		HUN_mobile_corps_doctrine
+		HUN_expand_the_aluminum_industry
+		HUN_joint_tank_procurement	
+	}
+
+	research = {
+		
+	}
+
+	ideas = {
+		
+	}
+
+	traits = {
+
+	}
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+	focus_factors = {
+		
+	}
+
+}
+

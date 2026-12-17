@@ -1,0 +1,10 @@
+characters = {
+	AZR_Jafar_Pishevari = {
+		name = AZR_Jafar_Pishevari
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZR/portrait_AZR_Jafar_Pishevari.dds"
+			}
+		}
+	}
+}

@@ -1,0 +1,20 @@
+SYR_dont_join_japan = {
+	allowed = {
+		tag = SYR
+	}
+	enable = {
+		is_historical_focus_on = yes
+		country_exists = JAP
+	}
+	abort = {
+		OR = {
+			NOT = { country_exists = JAP }
+			date > 1946.01.01
+		}
+	}
+	ai_strategy = {
+		type = alliance
+		id = "JAP"
+		value = -500
+	}
+}

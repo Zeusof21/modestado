@@ -1,0 +1,986 @@
+peace_ai_desires = {
+    # Allies shouldn't mess with soviet claims
+    allies_dont_mess_with_soviet_claims = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            ROOT = {
+                NOT = { original_tag = SOV }
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+                NOT = { has_government = fascism }
+		NOT = {
+			AND = {
+				is_in_faction_with = GER
+                		GER = {
+					OR = {
+                				has_government = fascism
+                				has_government = neutrality
+					}
+				}
+			}
+		}
+		NOT = {
+			AND = {
+				is_in_faction_with = ITA
+                		ITA = {
+                			has_government = fascism
+				}
+			}
+		}
+		NOT = {
+			AND = {
+				is_in_faction_with = JAP
+                		JAP = {
+					OR = {
+                				has_government = fascism
+                				has_government = neutrality
+					}
+				}
+			}
+		}
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                	is_claimed_by = SOV
+                	is_core_of = SOV
+                }
+            }
+        }
+        ai_desire = -1250
+    }
+    # Stalin wants Transcarpathia
+    SOV_wants_transcarpathia = {
+        peace_action_type = take_states
+        enable = {
+            tag = SOV
+            FROM = { tag = ROOT }
+            FROM.FROM.FROM = {
+                OR = {
+			state = 73
+			state = 1132
+                }
+            }
+        }
+
+        ai_desire = 1000
+    }
+    # and not giving to Czechs
+    SOV_wont_give_czechs = {
+        peace_action_type =  { puppet liberate }
+        enable = {
+            tag = SOV
+            FROM = { tag = ROOT }
+            FROM.FROM.FROM = {
+                OR = {
+			state = 73
+			state = 1132
+                }
+            }
+        }
+
+        ai_desire = -250
+    }
+    # Allies shouldn't try to liberate Trancarpathia to Ukraine
+    allies_wont_give_to_ukr = {
+        peace_action_type = liberate
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                NOT = { original_tag = SOV }
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+			state = 73
+			state = 1132
+                }
+            }
+        }
+
+        ai_desire = -2250
+    }
+    # Don't contest the soviet sphere
+    allies_leave_soviet_sphere = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                NOT = { original_tag = SOV }
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+    		# Direct Soviet gains
+                    state = 73
+                    state = 78
+                    state = 80
+                    state = 146
+                    state = 147
+                    state = 188
+                    state = 722
+                    state = 763
+                    state = 766
+                    state = 1132
+    		# Bulgaria
+                    state = 48
+                    state = 77
+                    state = 211
+                    state = 212
+                    state = 801
+    		# Czechoslovakia
+                    state = 9
+                    state = 69
+                    state = 70
+                    state = 71
+                    state = 72
+                    state = 74
+                    state = 75
+                    state = 664
+                    state = 972
+                    state = 1133
+    		# Hungary
+                    state = 43
+                    state = 154
+                    state = 155
+                    state = 973
+                    state = 974
+    		# Poland
+                    state = 5
+                    state = 10
+                    state = 63
+                    state = 66
+                    state = 67
+                    state = 68
+                    state = 85
+                    state = 86
+                    state = 87
+                    state = 88
+                    state = 90
+                    state = 92
+                    state = 97
+                    state = 98
+                    state = 762
+                    state = 807
+    		# Romania
+                    state = 46
+                    state = 76
+                    state = 79
+                    state = 81
+                    state = 82
+                    state = 83
+                    state = 84
+                    state = 971
+                }
+            }
+        }
+        ai_desire = -250
+    }
+    # Don't contest the soviet sphere in Yugoslavia
+    allies_leave_soviet_sphere_in_yugoslavia = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            has_global_flag = YUG_revolt_fired
+            ROOT = {
+                NOT = { original_tag = SOV }
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+    		# Yugoslavia (only if their revolt fired, so they are in comintern). Litorale can be still contested, but not Istria, Zara or Dalmatia.
+                    state = 45
+                    state = 102
+                    state = 103
+                    state = 104
+                    state = 105
+                    state = 106
+                    state = 107
+                    state = 108
+                    state = 109
+                    state = 163
+                    state = 736
+                    state = 764
+                    state = 802
+                    state = 803
+                    state = 804
+                    state = 852
+                    state = 853
+                    state = 970
+                    state = 1097
+                    state = 1099
+                    state = 1100
+                    state = 1101
+                    state = 1102
+                    state = 1104
+                    state = 1105
+                    state = 1106
+                    state = 1107
+                    state = 1108
+                    state = 1109
+                    state = 1110
+                    state = 1111
+                    state = 1112
+                    state = 1113
+                    state = 1114
+                    state = 1115
+                    state = 1116
+                    state = 1117
+                    state = 1118
+                    state = 1119
+                    state = 1120
+                    state = 1121
+                    state = 1122
+                    state = 1123
+                    state = 1124
+                    state = 1125
+                    state = 1126
+                    state = 1127
+                    state = 1128
+                }
+            }
+        }
+        ai_desire = -250
+    }
+    # Don't contest the soviet sphere in Albania
+    allies_leave_soviet_sphere_in_albania = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            has_global_flag = ALB_cw_fired
+            ROOT = {
+                NOT = { original_tag = SOV }
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+    		# Albania (only if their civil war fired, so they are in comintern).
+                    state = 44
+                    state = 805
+                    state = 934
+                    state = 1129
+                }
+            }
+        }
+        ai_desire = -250
+    }
+    # Don't contest Trieste at all
+    soviet_litorale = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            has_global_flag = YUG_revolt_fired
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 1095
+                    state = 1096
+                    state = 1098
+                }
+            }
+        }
+        ai_desire = -250
+    }
+    # Don't contest the allied sphere
+    soviets_leave_allied_sphere = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+    		# Denmark
+                    state = 37
+                    state = 99
+                    state = 100
+                    state = 101
+                    state = 337
+                    state = 910
+                    state = 911
+                    state = 912
+    		# Greece
+                    state = 47
+                    state = 164
+                    state = 182
+                    state = 184
+                    state = 185
+                    state = 186
+                    state = 187
+                    state = 731
+    		# Italy
+                    state = 2
+                    state = 39
+                    state = 114
+                    state = 115
+                    state = 117
+                    state = 156
+                    state = 157
+                    state = 158
+                    state = 159
+                    state = 160
+                    state = 161
+                    state = 162
+                    state = 849
+                    state = 850
+    		# Norway
+                    state = 110
+                    state = 142
+                    state = 143
+                    state = 144
+                    state = 914
+                    state = 920
+                    state = 921
+                    state = 922
+                    state = 923
+                    state = 924
+                    state = 925
+    		# Sweden (if somehow Germans took it)
+                    state = 38
+                    state = 124
+                    state = 138
+                    state = 139
+                    state = 140
+                    state = 141
+                    state = 666
+                    state = 913
+                    state = 915
+                    state = 916
+                    state = 917
+                    state = 918
+                    state = 919
+    		# Switzerland (if somehow Germans took it)
+                    state = 3
+                    state = 151
+                    state = 845
+                    state = 846
+                    state = 847
+                }
+            }
+		}
+        ai_desire = -250
+    }
+    # Soviets shouldn't make puppets or anything on Vichy/Italian colonies or Ethiopia/Afar itself
+    soviets_dont_mess_with_france = {
+        peace_action_type = { puppet take_states liberate force_government }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                	is_claimed_by = FRA
+                	is_core_of = FRA
+                	is_core_of = SYR
+                	is_core_of = LEB
+                	is_core_of = ETH
+                	is_core_of = AFA
+                	is_core_of = ERI
+                	is_core_of = SOM
+                	is_core_of = LBA
+                }
+            }
+        }
+        ai_desire = -1250
+    }
+    # Allies shouldn't make puppets or anything on French claims
+    allies_dont_mess_with_france1 = {
+        peace_action_type = { puppet liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = ENG
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                is_claimed_by = FRA
+            }
+        }
+        ai_desire = -1250
+    }
+    allies_dont_mess_with_france2 = {
+        peace_action_type = { puppet liberate }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = USA
+                SOV = { has_war_with = GER }
+                NOT = { ENG = { has_war_with = SOV } }
+                NOT = { USA = { has_war_with = SOV } }
+            }
+            FROM.FROM.FROM = {
+                is_claimed_by = FRA
+            }
+        }
+        ai_desire = -1250
+    }
+    # Hungary fix, because somehow they are always annexed by default
+    soviets_hun1 = {
+        peace_action_type = { puppet }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+    		# Hungary
+                    state = 43
+                    state = 154
+                    state = 155
+                    state = 973
+                    state = 974
+            	}
+            }
+        }
+        ai_desire = 250
+    }
+    # Hungary fix, because somehow they are always annexed by default
+    soviets_hun2 = {
+        peace_action_type = { take_states }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+    		# Hungary
+                    state = 43
+                    state = 154
+                    state = 155
+                    state = 973
+                    state = 974
+            	}
+            }
+        }
+        ai_desire = -250
+    }
+    # Transylvania fix, because somehow sometimes the area gets annexed by default
+    soviets_tra1 = {
+        peace_action_type = { puppet }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 76
+                    state = 82
+                    state = 83
+                    state = 84
+            	}
+            }
+        }
+        ai_desire = 250
+    }
+    # Transylvania fix, because somehow sometimes the area gets annexed by default
+    soviets_tra2 = {
+        peace_action_type = { take_states }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 76
+                    state = 82
+                    state = 83
+                    state = 84
+            	}
+            }
+        }
+        ai_desire = -250
+    }
+    # Another Transylvania fix, to be attached to Romania and not to create a separate puppet if Romania switched sides
+    soviets_tra3 = {
+        peace_action_type = { take_states }
+        enable = {
+            FROM = {
+                original_tag = ROM
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            	ROM = { exists = yes }
+           	ROM = { is_in_faction_with = SOV }
+		84 = { is_owned_by = ROM } # so Hungary didn't seize all of Transylvania
+            }
+            FROM.FROM.FROM = {
+                   state = 76
+            }
+        }
+        ai_desire = 250
+    }
+    # Soviets shouldn't puppet Transylvania to Hungary
+   soviets_tra5 = {
+        peace_action_type = { puppet }
+        enable = {
+            FROM = {
+                original_tag = HUN
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            	ROM = { exists = yes }
+           	ROM = { is_in_faction_with = SOV }
+		84 = { is_owned_by = ROM } # so Hungary didn't seize all of Transylvania
+            }
+            FROM.FROM.FROM = {
+                   state = 76
+            }
+        }
+        ai_desire = -250
+    }
+    # Push Romania to seize North Transylvania
+   rom_tra = {
+        peace_action_type = { take_states }
+        enable = {
+            ROOT = {
+                original_tag = ROM
+            	ROM = { exists = yes }
+		84 = { is_owned_by = ROM } # so Hungary didn't seize all of Transylvania
+            }
+            FROM.FROM.FROM = {
+                   state = 76
+            }
+        }
+        ai_desire = 1000
+    }
+    # Soviets should take East Prussia, Pomerania and Silesia for themselves if there is no better option
+    soviets_pol_west_noannex = {
+        peace_action_type = { take_states }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 5
+                    state = 63
+                    state = 66
+                    state = 67
+                    state = 68
+                    state = 88
+            	}
+            }
+        }
+        ai_desire = 250
+    }
+    # Soviets shouldn't give East Prussia, Pomerania and Silesia to Germany
+    soviets_pol_west_noger = {
+        peace_action_type = { puppet }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = GER
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 5
+                    state = 63
+                    state = 66
+                    state = 67
+                    state = 68
+            	}
+            }
+        }
+        ai_desire = -250
+    }
+    # Soviets should give East Prussia, Pomerania and Silesia to Poland
+    soviets_pol_west = {
+        peace_action_type = { puppet }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = POL
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 5
+                    state = 63
+                    state = 66
+                    state = 67
+                    state = 68
+                    state = 88
+            	}
+            }
+        }
+        ai_desire = 1000
+    }
+    # Soviets shouldn't give Moldova to Moldavia
+    soviets_mol = {
+        peace_action_type = { puppet }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                tag = MOL
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                    state = 79
+            }
+        }
+        ai_desire = -250
+    }
+    # Soviets should add Austria to their Occupation Zone
+    soviet_aus_occ = {
+        peace_action_type = { puppet }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = GER
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 4
+                    state = 975
+            	}
+            }
+        }
+        ai_desire = 900
+    }
+    # Soviets shouldn't puppet Austria
+    soviet_aus_nopuppet = {
+        peace_action_type = { puppet }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = AUS
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 4
+                    state = 975
+            	}
+            }
+        }
+        ai_desire = -250
+    }
+    # Americans should add Austria to their Occupation Zone
+    american_aus_occ = {
+        peace_action_type = { puppet }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = GER
+            }
+            ROOT = {
+                original_tag = USA
+                USA = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 152
+                    state = 848
+                    state = 153
+            	}
+            }
+        }
+        ai_desire = 900
+    }
+    # Americans shouldn't puppet Austria
+    american_aus_nopuppet = {
+        peace_action_type = { puppet liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = AUS
+            }
+            ROOT = {
+                original_tag = USA
+                USA = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 152
+                    state = 848
+                    state = 153
+            	}
+            }
+        }
+        ai_desire = -250
+    }
+    # British should add Austria to their Occupation Zone
+    british_aus_occ = {
+        peace_action_type = { puppet }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = GER
+            }
+            ROOT = {
+                original_tag = ENG
+                ENG = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                    state = 976
+            }
+        }
+        ai_desire = 900
+    }
+    # British shouldn't puppet Austria
+    british_aus_nopuppet = {
+        peace_action_type = { puppet liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = AUS
+            }
+            ROOT = {
+                original_tag = ENG
+                ENG = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 976
+            	}
+            }
+        }
+        ai_desire = -250
+    }
+    # Don't contest American Austrian Occupation
+    allies_USA_aus_occ = {
+        peace_action_type = { puppet take_states liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                NOT = { original_tag = USA }
+                USA = { has_war_with = GER }
+            }
+            FROM = {
+                original_tag = GER
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 152
+                    state = 848
+                    state = 153
+            	}
+            }
+        }
+        ai_desire = -900
+    }
+    # Don't try to liberate or puppet Austria on the American Austrian Zone
+    allies_USA_aus_occ_nofreeaus = {
+        peace_action_type = { puppet liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                NOT = { original_tag = USA }
+                USA = { has_war_with = GER }
+            }
+            FROM = {
+                original_tag = AUS
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 152
+                    state = 848
+                    state = 153
+            	}
+            }
+        }
+        ai_desire = -9999
+    }
+    # Don't contest English Austrian Occupation
+    allies_ENG_aus_occ = {
+        peace_action_type = { puppet take_states liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                NOT = { original_tag = ENG }
+                ENG = { has_war_with = GER }
+            }
+            FROM = {
+                original_tag = GER
+            }
+            FROM.FROM.FROM = {
+		state = 976
+            }
+        }
+        ai_desire = -900
+    }
+    # Don't try to liberate or puppet Austria on the English Austrian Zone
+    allies_ENG_aus_occ_nofreeaus = {
+        peace_action_type = { puppet liberate }
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                NOT = { original_tag = ENG }
+                ENG = { has_war_with = GER }
+            }
+            FROM = {
+                original_tag = AUS
+            }
+            FROM.FROM.FROM = {
+		state = 976
+            }
+        }
+        ai_desire = -9999
+    }
+}

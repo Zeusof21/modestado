@@ -1,0 +1,414 @@
+FIN_avoid_allies_war = {
+	allowed = {
+		original_tag = FIN
+	}
+	enable = {
+		is_historical_focus_on = yes
+	}
+	abort = {
+		AND = {
+			GER = { has_war_with = SOV }
+			date > 1941.12.01
+		}
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = GER
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ITA
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = TUR
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ROM
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = GRE
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = YUG
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = HUN
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = SLO
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = CZE
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = JAP
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = FRA
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = AUS
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = CRO
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = BUL
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = IRQ
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = D04
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = SYR
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = LEB
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = PER
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ALB
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = MNT
+		target_country = ENG
+		value = 99999
+	}
+	ai_strategy = {
+		type = declare_war
+		id = ENG			
+		value = -2000 
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = GER
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ITA
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = TUR
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ROM
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = GRE
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = YUG
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = HUN
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = SLO
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = CZE
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = JAP
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ENG
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = AUS
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = CRO
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = BUL
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = IRQ
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = D04
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = SYR
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = LEB
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = PER
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ALB
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = MNT
+		target_country = FRA
+		value = 99999
+	}
+	ai_strategy = {
+		type = declare_war
+		id = FRA			
+		value = -2000 
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = GER
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = ITA
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = SLO
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = ROM
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = BUL
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = HUN
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = FIN
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = SOV
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = JAP
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = YUG
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = TUR
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = GRE
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = FRA
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = ENG
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = AUS
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = CZE
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = IRQ
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = D04
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = SYR
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = LEB
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = PER
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = ALB
+		value = -1000
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		target = join_allies
+		id = MNT
+		value = -1000
+	}
+}

@@ -1,0 +1,44 @@
+characters = {
+	BRN_ahmad_tajuddin = {
+		name = "Ahmad Tajuddin" 
+		portraits = {
+			civilian = {
+				large="gfx/leaders/BRN/portrait_BRN_Sultan_Tajuddin.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1950.6.4"
+			traits = {
+			}
+			id = -1
+		}
+		
+		field_marshal = {
+			traits = {
+				caring_leader
+			}
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+	BRN_omar_ali_saifuddien = {
+		name = "Omar Ali Saifuddien III" 
+		portraits = {
+			civilian = {
+				large="gfx/leaders/BRN/portrait_BRN_Omar_Ali_Saifuddien_III.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			traits = {
+			}
+			id = -1
+		}
+	}
+}

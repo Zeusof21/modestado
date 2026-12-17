@@ -1,0 +1,593 @@
+JAP_northern_expansion = {
+
+	JAP_strike_north  = {
+
+		priority = 99
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 100
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+			is_subject = no
+			country_exists = SOV
+			SOV = {
+				has_war = yes
+				has_capitulated = no
+				surrender_progress > 0.65
+			}
+			NOT = { has_war_with = SOV }
+			JAP = { NOT = { surrender_progress > 0.35 }}
+			has_country_flag = JAP_strike_north_unlocked
+			NOT = { has_country_flag = JAP_strike_north_flag }
+		} 
+
+		available = {
+			country_exists = SOV
+			SOV = { has_capitulated = no }
+			NOT = { has_war_with = SOV }
+		}
+
+		days_remove = 15 
+
+		cost = 0
+
+		complete_effect = {
+		}
+
+		modifier = {
+		}
+
+		remove_effect = {
+			declare_war_on = {
+				target = SOV
+				type = take_state_focus
+				generator = { 655 408 409 560 561 657 562 874 822 875 637 563 564 565 574 644 877 876 }
+			}
+			MON = {
+				if = {
+					limit = {
+						is_in_faction_with = SOV
+						has_war = yes
+					}
+					ROOT = { declare_war_on = { target = MON type = annex_everything }}
+				}
+			}
+			TAN = {
+				if = {
+					limit = {
+						is_in_faction_with = SOV
+						has_war = yes
+					}
+					ROOT = { declare_war_on = { target = TAN type = annex_everything }}
+				}
+			}
+			SIK = {
+				if = {
+					limit = {
+						is_in_faction_with = SOV
+						has_war = yes
+					}
+					ROOT = { declare_war_on = { target = SIK type = annex_everything }}
+				}
+			}
+		}
+	}
+
+	JAP_integrate_north_sakhalin  = {
+
+		priority = 98
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 100
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 655
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+			NOT = { has_country_flag = JAP_integrated_north_sakhalin_flag }
+			655 = {
+				NOT = {
+					is_core_of = ROOT
+				}
+			}
+		} 
+
+		available = {
+			owns_state = 655
+		}
+
+		days_remove = 30 
+
+		cost = 10
+
+		complete_effect = {
+		}
+
+		modifier = {
+			political_power_factor = -0.1
+		}
+
+		remove_effect = {
+			
+			IF = {
+				limit = {
+					655 = {
+						is_claimed_by = ROOT
+					}
+				}
+				655 = {
+					remove_claim_by = ROOT
+				}
+			}
+
+			IF = {
+				limit = {
+					655 = {
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+				}
+				655 = {
+					add_core_of = ROOT
+				}
+			}
+			655 = {
+				remove_core_of = SOV
+				remove_core_of = FER
+				remove_core_of = SIB
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_integrated_north_sakhalin_flag
+			}
+		}
+	}
+
+	JAP_cede_mongolia_and_tannu_tuva_to_mengkukuo  = {
+
+		priority = 97
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 95
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 330
+				state = 817
+				state = 818
+				state = 819
+				state = 820
+				state = 329
+			}
+		}
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+			MEN = { exists = yes }
+			MEN = { is_in_faction_with = ROOT }
+		} 
+
+		available = {
+			owns_state = 330
+			owns_state = 817
+			owns_state = 818
+			owns_state = 819
+			owns_state = 820
+			owns_state = 329
+		}
+
+		cost = 10
+
+		complete_effect = {
+			330 = { transfer_state_to = MEN }
+			817 = { transfer_state_to = MEN }
+			818 = { transfer_state_to = MEN }
+			819 = { transfer_state_to = MEN }
+			820 = { transfer_state_to = MEN }
+			329 = { transfer_state_to = MEN }
+			hidden_effect = {
+				330 = {
+					remove_claim_by = MEN
+					add_core_of = MEN
+				}
+				817 = {
+					remove_claim_by = MEN
+					add_core_of = MEN
+				}
+				818 = {
+					remove_claim_by = MEN
+					add_core_of = MEN
+				}
+				819 = {
+					remove_claim_by = MEN
+					add_core_of = MEN
+				}
+				820 = {
+					remove_claim_by = MEN
+					add_core_of = MEN
+				}
+				329 = {
+					remove_claim_by = MEN
+					add_core_of = MEN
+					remove_core_of = SOV
+				}
+			}
+		}
+	}
+
+	JAP_cede_mongolia_and_tannu_tuva_to_manchukuo  = {
+
+		priority = 97
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 95
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 330
+				state = 817
+				state = 818
+				state = 819
+				state = 820
+				state = 329
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+			MEN = { exists = no }
+			MAN = { exists = yes }
+			MAN = { is_in_faction_with = ROOT }
+		} 
+
+		available = {
+			owns_state = 330
+			owns_state = 817
+			owns_state = 818
+			owns_state = 819
+			owns_state = 820
+			owns_state = 329
+		}
+
+		cost = 10
+
+		complete_effect = {
+			330 = { transfer_state_to = MAN }
+			817 = { transfer_state_to = MAN }
+			818 = { transfer_state_to = MAN }
+			819 = { transfer_state_to = MAN }
+			820 = { transfer_state_to = MAN }
+			329 = { transfer_state_to = MAN }
+
+			hidden_effect = {
+				330 = { add_claim_by = MAN }
+				817 = { add_claim_by = MAN }
+				818 = { add_claim_by = MAN }
+				819 = { add_claim_by = MAN }
+				820 = { add_claim_by = MAN }
+				329 = {
+					add_claim_by = MAN
+					remove_core_of = SOV
+				}
+			}
+		}
+	}
+
+	JAP_fate_of_transamur  = {
+
+		priority = 96
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 90
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 408
+				state = 409
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+		} 
+
+		available = {
+			owns_state = 408
+		}
+
+		cost = 10
+
+		complete_effect = {
+			JAP = { country_event = { id = JAP_fix.2 hours = 0 } }
+		}
+	}
+
+	JAP_fate_of_amur_region  = {
+
+		priority = 95
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 50
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 560
+				state = 561
+				state = 657
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+		} 
+
+		available = {
+			owns_state = 560
+			owns_state = 561
+			owns_state = 657
+		}
+
+		cost = 10
+
+		complete_effect = {
+			JAP = { country_event = { id = JAP_fix.3 hours = 0 } }
+		}
+	}
+
+	JAP_fate_of_kamchatka_region  = {
+
+		priority = 94
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 50
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 562
+				state = 874
+				state = 637
+				state = 822
+				state = 875
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+		} 
+
+		available = {
+			owns_state = 562
+			owns_state = 874
+			owns_state = 637
+			owns_state = 822
+			owns_state = 875
+		}
+
+		cost = 10
+
+		complete_effect = {
+			JAP = { country_event = { id = JAP_fix.4 hours = 0 } }
+		}
+	}
+
+	JAP_fate_of_yakutia_region  = {
+
+		priority = 93
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 20
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 574
+				state = 644
+				state = 877
+				state = 876
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+		} 
+
+		available = {
+			owns_state = 574
+			owns_state = 644
+			owns_state = 877
+			owns_state = 876
+		}
+
+		cost = 10
+
+		complete_effect = {
+			JAP = { country_event = { id = JAP_fix.5 hours = 0 } }
+		}
+	}
+
+	JAP_fate_of_transbaikal_region  = {
+
+		priority = 92
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 20
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 563
+				state = 564
+				state = 565
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+		} 
+
+		available = {
+			owns_state = 563
+			owns_state = 564
+			owns_state = 565
+		}
+
+		cost = 10
+
+		complete_effect = {
+			JAP = { country_event = { id = JAP_fix.6 hours = 0 } }
+		}
+	}
+
+	JAP_fate_of_irkutsk_region  = {
+
+		priority = 91
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 20
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 566
+				state = 567
+				state = 568
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+			OR = {
+				has_country_flag = JAP_transbaikal_annex
+				has_country_flag = JAP_buryatia
+				has_country_flag = JAP_transbaikal_fer
+				has_country_flag = JAP_transbaikal_men
+			} 
+		} 
+
+		available = {
+			owns_state = 566
+			owns_state = 567
+			owns_state = 568
+		}
+
+		cost = 10
+
+		complete_effect = {
+			JAP = { country_event = { id = JAP_fix.7 hours = 0 } }
+		}
+	}
+
+	JAP_fate_of_inner_siberia_region  = {
+
+		priority = 90
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 10
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 575
+				state = 576
+				state = 516
+				state = 878
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			original_tag = JAP
+		} 
+
+		available = {
+			owns_state = 575
+			owns_state = 576
+			owns_state = 516
+			owns_state = 878
+		}
+
+		cost = 10
+
+		complete_effect = {
+			JAP = { country_event = { id = JAP_fix.8 hours = 0 } }
+		}
+	}
+}

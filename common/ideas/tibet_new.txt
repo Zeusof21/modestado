@@ -1,0 +1,22 @@
+ideas = {
+	country = {
+		TIB_tibetan_empire = {
+			allowed = {
+				original_tag = TIB
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = raj_indian_gentlemen_officers
+
+			modifier = {
+				stability_factor = 0.1
+				war_support_factor = 0.05
+				compliance_gain = 0.01
+				resistance_target = -0.05
+				non_core_manpower = 0.03
+				justify_war_goal_time = -0.5
+			}
+		}
+	}
+}

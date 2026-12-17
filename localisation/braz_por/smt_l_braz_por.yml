@@ -1,0 +1,30 @@
+﻿l_braz_por:
+  
+ smt_on: "Ferramenta de Gerenciamento de Estado: £trigger_no"
+ smt_off: "Ferramenta de Gerenciamento de Estado: £trigger_yes"
+ 
+ smt_marked:0   "     Desmarcar Estado "
+ smt_unmarked: "      Marcar Estado  "
+ 
+ SMT_STATE_MARK: "§HMarcar Estado§!\nMarcar o estado selecionado para gerenciá-lo \n"
+ SMT_STATE_UNMARK: "§HDesmarcar Estado§!\nDesmarca o Estado selecionado\n"
+ 
+ SMT_MARK_ALL: "§HMarcar todos Estados§!\n\nMarca todos os estados desse país\n\n"
+ SMT_MARK_CORES: "§HMarcar Núcleo§!\n\nMarca todos os estados integrados desse país\n\n"
+ SMT_MARK_COLONIES: "§HMarcar Colônias§!\n\nMarcar todos os estados colôniais desse país\n\n"
+ SMT_UNMARK_ALL: "§HLimpar todos estado Marcados§!\n\nQualquer Marca no mundo será removida\n\n"
+ 
+ SMT_OWNERSHIP: "§HTransferir posse§!\n\nTransferir a posse de todos os estados marcados para este país\n\n"
+ SMT_CONTROL: "§HTransferir Controle§!\n\nTransferir o controle de todos os estados marcados para este país\n\n"
+ SMT_CAPITAL: "§HDefinir Capital§!\n\nFaz esse estado capital do país\n\n"
+ 
+ SMT_CORE: "§HAdd Cores§!\n\nFaz desses estados marcados integrados desse pais\n\n"
+ SMT_UNCORE: "§HRemover Integração§!\n\nRemove integrações marcadas por esse pais\n\n"
+ SMT_CLAIM: "§HAdicionar Reinvindicações§!\n\nAdiciona reinvindicações no estado marcado por este pais\n\n"
+ SMT_UNCLAIM: "§HRemove Reinvindicações§!\n\nRemove Reinvindicações marcadas por esse country\n\n"
+ SMT_DEMILIT: "§HDesmilitarizar Estados Marcados§!"
+ SMT_REMILIT: "§HRemilitarizar Estados Marcados§!"
+ 
+ SMT_NAME: "§0[This.GetName]§! in §Y[From.Owner.GetNameDef]§!"
+ 
+ 

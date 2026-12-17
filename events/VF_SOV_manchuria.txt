@@ -1,0 +1,389 @@
+﻿#Soviet transfer of Manchuria to China triggered by a decision
+
+add_namespace = sovmanchuria
+
+country_event = {
+	id = sovmanchuria.1
+	title = sovmanchuria.1.t
+	desc = sovmanchuria.1.desc
+	picture = GFX_report_event_chinese_soldiers_running
+	is_triggered_only = yes
+
+	option = { #Transfer Manchuria to the PRC, Inner Mongolia to the MPR - only visible if the MPC has claims
+		name = sovmanchuria.1.a
+
+		ai_chance = {
+			base = 1000
+		}
+		trigger = {
+			611 = { is_claimed_by = MON }
+			612 = { is_claimed_by = MON }
+			1043 = { is_claimed_by = MON }
+			PRC = {
+				exists = yes
+				NOT = { has_war_with = SOV }
+			}
+			MON = {
+				exists = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		PRC = {
+			#Manchukuo (including Rehe) and Dalian
+			if = {
+				limit = {
+					328 = { is_owned_by = SOV }
+				}
+				transfer_state = 328
+			}
+			if = {
+				limit = {
+					610 = { is_owned_by = SOV }
+				}
+				transfer_state = 610
+			}
+			if = {
+				limit = {
+					714 = { is_owned_by = SOV }
+				}
+				transfer_state = 714
+			}
+			if = {
+				limit = {
+					715 = { is_owned_by = SOV }
+				}
+				transfer_state = 715
+			}
+			if = {
+				limit = {
+					716 = { is_owned_by = SOV }
+				}
+				transfer_state = 716
+			}
+			if = {
+				limit = {
+					717 = { is_owned_by = SOV }
+				}
+				transfer_state = 717
+			}
+			if = {
+				limit = {
+					745 = { is_owned_by = SOV }
+				}
+				transfer_state = 745
+			}
+			if = {
+				limit = {
+					761 = { is_owned_by = SOV }
+				}
+				transfer_state = 761
+			}
+			#Not Machuria, but wasn't claimed and attached to Inner Mongolia
+			if = {
+				limit = {
+					1039 = { is_owned_by = SOV }
+				}
+				transfer_state = 1039
+			}
+		}
+		MON = {
+			#Mengkukuo
+			if = {
+				limit = {
+					611 = { is_owned_by = SOV }
+				}
+				transfer_state = 611
+			}
+			if = {
+				limit = {
+					612 = { is_owned_by = SOV }
+				}
+				transfer_state = 612
+			}
+			if = {
+				limit = {
+					1043 = { is_owned_by = SOV }
+				}
+				transfer_state = 1043
+			}
+		}
+	}
+	option = { #Transfer Manchuria and Inner Mongolia to the PRC
+		name = sovmanchuria.1.b
+
+		ai_chance = {
+			base = 15
+		}
+		trigger = {
+			PRC = {
+				exists = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		PRC = {
+			#Manchukuo (including Rehe) and Dalian
+			if = {
+				limit = {
+					328 = { is_owned_by = SOV }
+				}
+				transfer_state = 328
+			}
+			if = {
+				limit = {
+					610 = { is_owned_by = SOV }
+				}
+				transfer_state = 610
+			}
+			if = {
+				limit = {
+					714 = { is_owned_by = SOV }
+				}
+				transfer_state = 714
+			}
+			if = {
+				limit = {
+					715 = { is_owned_by = SOV }
+				}
+				transfer_state = 715
+			}
+			if = {
+				limit = {
+					716 = { is_owned_by = SOV }
+				}
+				transfer_state = 716
+			}
+			if = {
+				limit = {
+					717 = { is_owned_by = SOV }
+				}
+				transfer_state = 717
+			}
+			if = {
+				limit = {
+					745 = { is_owned_by = SOV }
+				}
+				transfer_state = 745
+			}
+			if = {
+				limit = {
+					761 = { is_owned_by = SOV }
+				}
+				transfer_state = 761
+			}
+			#Mengkukuo
+			if = {
+				limit = {
+					611 = { is_owned_by = SOV }
+				}
+				transfer_state = 611
+			}
+			if = {
+				limit = {
+					612 = { is_owned_by = SOV }
+				}
+				transfer_state = 612
+			}
+			if = {
+				limit = {
+					1039 = { is_owned_by = SOV }
+				}
+				transfer_state = 1039
+			}
+			if = {
+				limit = {
+					1043 = { is_owned_by = SOV }
+				}
+				transfer_state = 1043
+			}
+		}
+	}
+	option = { #Transfer Manchuria to the KMT, Inner Mongolia to the MPR - only visible if the MPC has claims
+		name = sovmanchuria.1.c
+
+		ai_chance = {
+			base = 1
+		}
+		trigger = {
+			611 = { is_claimed_by = MON }
+			612 = { is_claimed_by = MON }
+			1043 = { is_claimed_by = MON }
+			CHI = {
+				exists = yes
+				NOT = { has_war_with = SOV }
+			}
+			MON = {
+				exists = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		CHI = {
+			#Manchukuo (including Rehe) and Dalian
+			if = {
+				limit = {
+					328 = { is_owned_by = SOV }
+				}
+				transfer_state = 328
+			}
+			if = {
+				limit = {
+					610 = { is_owned_by = SOV }
+				}
+				transfer_state = 610
+			}
+			if = {
+				limit = {
+					714 = { is_owned_by = SOV }
+				}
+				transfer_state = 714
+			}
+			if = {
+				limit = {
+					715 = { is_owned_by = SOV }
+				}
+				transfer_state = 715
+			}
+			if = {
+				limit = {
+					716 = { is_owned_by = SOV }
+				}
+				transfer_state = 716
+			}
+			if = {
+				limit = {
+					717 = { is_owned_by = SOV }
+				}
+				transfer_state = 717
+			}
+			if = {
+				limit = {
+					745 = { is_owned_by = SOV }
+				}
+				transfer_state = 745
+			}
+			if = {
+				limit = {
+					761 = { is_owned_by = SOV }
+				}
+				transfer_state = 761
+			}
+			#Not Machuria, but wasn't claimed and attached to Inner Mongolia
+			if = {
+				limit = {
+					1039 = { is_owned_by = SOV }
+				}
+				transfer_state = 1039
+			}
+		}
+		MON = {
+			#Mengkukuo
+			if = {
+				limit = {
+					611 = { is_owned_by = SOV }
+				}
+				transfer_state = 611
+			}
+			if = {
+				limit = {
+					612 = { is_owned_by = SOV }
+				}
+				transfer_state = 612
+			}
+			if = {
+				limit = {
+					1043 = { is_owned_by = SOV }
+				}
+				transfer_state = 1043
+			}
+		}
+	}
+
+	option = { #Transfer Manchuria and Inner Mongolia to the KMT
+		name = sovmanchuria.1.d
+
+		ai_chance = {
+			base = 0
+		}
+		trigger = {
+			CHI = {
+				exists = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		CHI = {
+			#Manchukuo (including Rehe) and Dalian
+			if = {
+				limit = {
+					328 = { is_owned_by = SOV }
+				}
+				transfer_state = 328
+			}
+			if = {
+				limit = {
+					610 = { is_owned_by = SOV }
+				}
+				transfer_state = 610
+			}
+			if = {
+				limit = {
+					714 = { is_owned_by = SOV }
+				}
+				transfer_state = 714
+			}
+			if = {
+				limit = {
+					715 = { is_owned_by = SOV }
+				}
+				transfer_state = 715
+			}
+			if = {
+				limit = {
+					716 = { is_owned_by = SOV }
+				}
+				transfer_state = 716
+			}
+			if = {
+				limit = {
+					717 = { is_owned_by = SOV }
+				}
+				transfer_state = 717
+			}
+			if = {
+				limit = {
+					745 = { is_owned_by = SOV }
+				}
+				transfer_state = 745
+			}
+			if = {
+				limit = {
+					761 = { is_owned_by = SOV }
+				}
+				transfer_state = 761
+			}
+			#Mengkukuo
+			if = {
+				limit = {
+					611 = { is_owned_by = SOV }
+				}
+				transfer_state = 611
+			}
+			if = {
+				limit = {
+					612 = { is_owned_by = SOV }
+				}
+				transfer_state = 612
+			}
+			if = {
+				limit = {
+					1039 = { is_owned_by = SOV }
+				}
+				transfer_state = 1039
+			}
+			if = {
+				limit = {
+					1043 = { is_owned_by = SOV }
+				}
+				transfer_state = 1043
+			}
+		}
+	}
+}

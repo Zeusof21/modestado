@@ -1,0 +1,39 @@
+# Scripted AI desire for peace actions.
+# See documentation.info file for more detailed scripting information.
+
+peace_ai_desires = {
+
+    # If Poland exists, even if surrendered, the Soviets shouldn't take for themselves anything over the Curzon Line
+    SOV_pol_curzon = {
+        peace_action_type = take_states
+        enable = {
+			NOT = {
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+            tag = SOV
+            FROM = { tag = ROOT }
+            POL = { exists = yes }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 5
+                    state = 10
+                    state = 85
+                    state = 86
+                    state = 87
+                    state = 88
+                    state = 90
+                    state = 92
+                    state = 97
+                    state = 98
+                    state = 762
+                    state = 807
+                }
+            }
+        }
+
+        ai_desire = -250
+    }
+}

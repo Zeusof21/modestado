@@ -1,0 +1,294 @@
+add_namespace = conquest_integration
+
+# ============================================================================
+# .1  ANNEX  -  fired from on_annex. ROOT = annexer, event_target:ci_conquered_country = annexed.
+# ============================================================================
+country_event = {
+	id = conquest_integration.1
+	title = conquest_integration.1.t
+	desc = conquest_integration.1.desc
+	picture = GFX_report_event_german_soldiers_marching
+
+	is_triggered_only = yes
+
+	# Group all people into one choice; the War Trials still apply per category.
+	option = {
+		name = conquest_integration.1.personnel
+		trigger = {
+			event_target:ci_conquered_country = {
+				OR = {
+					any_character = {
+						OR = { is_advisor = yes is_unit_leader = yes }
+					}
+					any_scientist = { always = yes }
+				}
+			}
+		}
+		set_country_flag = ci_trial_advisors
+		set_country_flag = ci_trial_commanders
+		set_country_flag = ci_trial_scientists
+		country_event = { id = conquest_integration.2 days = 0 }
+	}
+
+	# Integrate their war industry if the pre-game cap has not been reached.
+	option = {
+		name = conquest_integration.1.industry
+		trigger = {
+			OR = {
+				has_game_rule = { rule = ci_industry_cap option = CI_IND_UNLIMITED }
+				AND = {
+					has_game_rule = { rule = ci_industry_cap option = CI_IND_5 }
+					check_variable = { ci_mio_level < 5 }
+				}
+				AND = {
+					has_game_rule = { rule = ci_industry_cap option = CI_IND_10 }
+					check_variable = { ci_mio_level < 10 }
+				}
+				AND = {
+					has_game_rule = { rule = ci_industry_cap option = CI_IND_20 }
+					check_variable = { ci_mio_level < 20 }
+				}
+			}
+		}
+		custom_effect_tooltip = ci_industry_integration_tt
+		country_event = { id = conquest_integration.3 days = 0 }
+	}
+
+	# Integrate everyone and everything
+	option = {
+		name = conquest_integration.1.all
+		ai_chance = { base = 100 }   # AI grabs everything when the rule lets it play
+		set_country_flag = ci_trial_advisors
+		set_country_flag = ci_trial_commanders
+		set_country_flag = ci_trial_scientists
+		country_event = { id = conquest_integration.2 days = 0 }
+		custom_effect_tooltip = ci_industry_integration_tt
+		country_event = { id = conquest_integration.3 days = 0 }
+	}
+
+	# Take none of them
+	option = {
+		name = conquest_integration.1.decline
+		ai_chance = { base = 0 }
+	}
+}
+
+# ============================================================================
+# .2  THE WAR TRIALS  -  only a random fraction of the integrated characters
+#     survive the tribunals. Flags from .1 decide which categories are culled.
+# ============================================================================
+country_event = {
+	id = conquest_integration.2
+	title = conquest_integration.2.t
+	desc = conquest_integration.2.desc
+	picture = GFX_report_event_soviet_purge_trial
+
+	is_triggered_only = yes
+
+	option = {
+		name = conquest_integration.2.a
+
+		ci_set_trial_chance = yes
+
+		if = {
+			limit = { has_country_flag = ci_trial_advisors }
+			event_target:ci_conquered_country = {
+				every_character = {
+					limit = { is_advisor = yes }
+					random = { chance = global.ci_trial_chance ci_integrate_character = yes }
+				}
+			}
+		}
+		if = {
+			limit = { has_country_flag = ci_trial_commanders }
+			event_target:ci_conquered_country = {
+				every_character = {
+					limit = { is_unit_leader = yes }
+					random = { chance = global.ci_trial_chance ci_integrate_character = yes }
+				}
+			}
+		}
+		if = {
+			limit = { has_country_flag = ci_trial_scientists }
+			event_target:ci_conquered_country = {
+				every_scientist = {
+					random = { chance = global.ci_trial_chance ci_integrate_character = yes }
+				}
+			}
+		}
+		clr_country_flag = ci_trial_advisors
+		clr_country_flag = ci_trial_commanders
+		clr_country_flag = ci_trial_scientists
+	}
+}
+
+# ============================================================================
+# .3/.4/.7  INDUSTRY INTEGRATION  -  each accepted industry starts at 50%
+#           strength, rises to 75% after 180 days, and matures after 720 days.
+# ============================================================================
+country_event = {
+	id = conquest_integration.3
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		# Existing saves used ci_mio_level at full strength. Preserve those levels.
+		if = {
+			limit = {
+				has_variable = ci_mio_level
+				NOT = { has_variable = ci_industry_effective_level }
+			}
+			set_variable = { ci_industry_effective_level = ci_mio_level }
+		}
+
+		if = {
+			limit = { has_game_rule = { rule = ci_industry_cap option = CI_IND_5 } }
+			set_variable = { ci_industry_cap = 5 }
+		}
+		else_if = {
+			limit = { has_game_rule = { rule = ci_industry_cap option = CI_IND_20 } }
+			set_variable = { ci_industry_cap = 20 }
+		}
+		else_if = {
+			limit = { has_game_rule = { rule = ci_industry_cap option = CI_IND_UNLIMITED } }
+			set_variable = { ci_industry_cap = 100000 }
+		}
+		else = {
+			set_variable = { ci_industry_cap = 10 }
+		}
+
+		if = {
+			limit = { check_variable = { ci_mio_level < ci_industry_cap } }
+			add_to_variable = { ci_mio_level = 1 }
+			add_to_variable = { ci_industry_effective_level = 0.5 }
+			set_variable = { ci_industry_bonus = ci_industry_effective_level }
+			multiply_variable = { ci_industry_bonus = 0.02 }
+			set_variable = { ci_consumer_goods_bonus = ci_industry_effective_level }
+			multiply_variable = { ci_consumer_goods_bonus = -0.01 }
+			add_dynamic_modifier = { modifier = ci_integrated_industry }
+			country_event = { id = conquest_integration.4 days = 180 }
+			country_event = { id = conquest_integration.7 days = 720 }
+		}
+	}
+}
+
+country_event = {
+	id = conquest_integration.4
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		add_to_variable = { ci_industry_effective_level = 0.25 }
+		set_variable = { ci_industry_bonus = ci_industry_effective_level }
+		multiply_variable = { ci_industry_bonus = 0.02 }
+		set_variable = { ci_consumer_goods_bonus = ci_industry_effective_level }
+		multiply_variable = { ci_consumer_goods_bonus = -0.01 }
+		add_dynamic_modifier = { modifier = ci_integrated_industry }
+	}
+}
+
+country_event = {
+	id = conquest_integration.7
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		add_to_variable = { ci_industry_effective_level = 0.25 }
+		set_variable = { ci_industry_bonus = ci_industry_effective_level }
+		multiply_variable = { ci_industry_bonus = 0.02 }
+		set_variable = { ci_consumer_goods_bonus = ci_industry_effective_level }
+		multiply_variable = { ci_consumer_goods_bonus = -0.01 }
+		add_dynamic_modifier = { modifier = ci_integrated_industry }
+	}
+}
+
+# ============================================================================
+# .5  SEIZE STRATEGIC ASSETS  -  one consolidated capitulation event for the
+#     commanders, fleet and one advanced air/naval technology each.
+# ============================================================================
+country_event = {
+	id = conquest_integration.5
+	title = conquest_integration.5.t
+	desc = conquest_integration.5.desc
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# Seize every useful strategic asset in one click.
+	option = {
+		name = conquest_integration.5.a
+		ai_chance = { base = 100 }
+
+		# Advisor roles include high command and army/navy/air chiefs as well as political advisors.
+		# One pass gives characters with both advisor and commander roles one survival roll.
+		ci_set_trial_chance = yes
+		event_target:ci_defeated_country = {
+			every_character = {
+				limit = { OR = { is_unit_leader = yes is_advisor = yes } }
+				random = { chance = global.ci_trial_chance ci_integrate_character = yes }
+			}
+		}
+
+		if = {
+			limit = { event_target:ci_defeated_country = { has_navy_size = { size > 0 } } }
+			event_target:ci_defeated_country = {
+				transfer_navy = { target = ROOT }
+			}
+		}
+
+		# The same native effect used by intelligence operations: unlock one random
+		# air and one random naval technology the defeated country is ahead in.
+		if = {
+			limit = { has_dlc = "By Blood Alone" }
+			steal_random_tech_bonus = {
+				folder = bba_air_techs_folder
+				bonus = 3.0
+				dynamic = yes
+				instant = yes
+				name = operation_steal_tech_airforce
+				target = event_target:ci_defeated_country
+				uses = 1
+			}
+		}
+		else = {
+			steal_random_tech_bonus = {
+				folder = air_techs_folder
+				bonus = 3.0
+				dynamic = yes
+				instant = yes
+				name = operation_steal_tech_airforce
+				target = event_target:ci_defeated_country
+				uses = 1
+			}
+		}
+		if = {
+			limit = { has_dlc = "Man the Guns" }
+			steal_random_tech_bonus = {
+				folder = mtgnavalfolder
+				bonus = 3.0
+				dynamic = yes
+				instant = yes
+				name = operation_steal_tech_navy
+				target = event_target:ci_defeated_country
+				uses = 1
+			}
+		}
+		else = {
+			steal_random_tech_bonus = {
+				folder = naval_folder
+				bonus = 3.0
+				dynamic = yes
+				instant = yes
+				name = operation_steal_tech_navy
+				target = event_target:ci_defeated_country
+				uses = 1
+			}
+		}
+	}
+
+	# Leave all strategic assets behind.
+	option = {
+		name = conquest_integration.5.b
+		ai_chance = { base = 0 }
+	}
+}

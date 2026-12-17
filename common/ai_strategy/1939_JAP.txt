@@ -1,0 +1,28 @@
+JAP_1939_finish_the_bbs = {
+	allowed = {
+		original_tag = JAP
+		has_start_date > 1939.01.01
+	}
+	enable = {
+		has_completed_focus = JAP_naval_armaments_program
+	}
+	abort = {
+		OR = {
+			date > 1942.2.1
+			has_equipment = {
+				ship_hull_super_heavy_1 > 0		#doesn't seem to work
+			}
+			surrender_progress > 0.2
+		}
+	}
+	ai_strategy = {			#note: Applies separately to BB and BC!
+		type = equipment_production_min_factories_archetype
+		id = ship_hull_heavy
+		value = 5
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_shbb
+		value = 9
+	}
+}

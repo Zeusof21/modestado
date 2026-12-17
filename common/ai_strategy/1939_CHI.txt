@@ -1,0 +1,34 @@
+CHI_1939_defend_capitol = {		#should be in EHAI, but it is crucial for balance of 1939 scenario, AI is idiot
+	allowed = {
+		has_start_date > 1939.01.01
+		original_tag = CHI
+	}
+	enable = {
+		has_war = yes
+		1037 = {
+			is_owned_by = ROOT
+			any_neighbor_state = {
+				NOT = { state = 325 }	#yunnan
+				is_owned_by = ROOT
+				NOT = {
+					is_fully_controlled_by = ROOT
+				}
+			}
+		}	
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = put_unit_buffers
+		ratio = 0.30
+		states = {
+			1037
+			1041		#north
+			748		#south
+		}
+		subtract_invasions_from_need = no
+		subtract_fronts_from_need = yes
+	}
+}
+
+

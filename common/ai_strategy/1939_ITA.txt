@@ -1,0 +1,41 @@
+
+ITA_1939_delay_greece_france_first = {
+	allowed = {
+		has_start_date > 1939.01.01
+		original_tag = ITA
+	}
+	enable = {
+		has_war_with = FRA
+		FRA = { has_capitulated = no }
+	}
+	abort_when_not_enabled = yes
+	
+
+	ai_strategy = {
+		type = declare_war
+		id = "GRE"			
+		value = -1000 
+	}
+}
+
+ITA_1939_leave_SWI_alone = {	#added 1.12
+	allowed = {
+		has_start_date > 1939.01.01
+		is_historical_focus_on = yes
+		tag = ITA
+	}
+	enable = {
+		always = yes
+	}
+	abort = {
+		OR = {
+			has_war_with = SWI
+			date > 1946.1.1
+		}
+	}
+	ai_strategy = {
+		type = ignore_claim
+		id = "SWI"
+		value = 1
+	}
+}

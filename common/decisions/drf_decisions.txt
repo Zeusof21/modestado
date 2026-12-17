@@ -1,0 +1,148 @@
+drf_request_filters_category = {
+	drf_block_all_requests = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		visible = {
+			OR = {
+				NOT = { has_country_flag = drf_block_military_access_requests }
+				NOT = { has_country_flag = drf_block_docking_rights_requests }
+				NOT = { has_country_flag = drf_block_air_base_access_requests }
+				NOT = { has_country_flag = drf_block_non_aggression_pact_requests }
+			}
+		}
+		available = { always = yes }
+		complete_effect = {
+			set_country_flag = drf_block_military_access_requests
+			set_country_flag = drf_block_docking_rights_requests
+			set_country_flag = drf_block_air_base_access_requests
+			set_country_flag = drf_block_non_aggression_pact_requests
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	drf_allow_all_requests = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		visible = {
+			OR = {
+				has_country_flag = drf_block_military_access_requests
+				has_country_flag = drf_block_docking_rights_requests
+				has_country_flag = drf_block_air_base_access_requests
+				has_country_flag = drf_block_non_aggression_pact_requests
+			}
+		}
+		available = { always = yes }
+		complete_effect = {
+			clr_country_flag = drf_block_military_access_requests
+			clr_country_flag = drf_block_docking_rights_requests
+			clr_country_flag = drf_block_air_base_access_requests
+			clr_country_flag = drf_block_non_aggression_pact_requests
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	drf_block_military_access = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		visible = {
+			NOT = { has_country_flag = drf_block_military_access_requests }
+		}
+		available = { always = yes }
+		complete_effect = {
+			set_country_flag = drf_block_military_access_requests
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	drf_allow_military_access = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		visible = {
+			has_country_flag = drf_block_military_access_requests
+		}
+		available = { always = yes }
+		complete_effect = {
+			clr_country_flag = drf_block_military_access_requests
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	drf_block_docking_rights = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		visible = {
+			NOT = { has_country_flag = drf_block_docking_rights_requests }
+		}
+		available = { always = yes }
+		complete_effect = {
+			set_country_flag = drf_block_docking_rights_requests
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	drf_allow_docking_rights = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		visible = {
+			has_country_flag = drf_block_docking_rights_requests
+		}
+		available = { always = yes }
+		complete_effect = {
+			clr_country_flag = drf_block_docking_rights_requests
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	drf_block_air_base_access = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		visible = {
+			NOT = { has_country_flag = drf_block_air_base_access_requests }
+		}
+		available = { always = yes }
+		complete_effect = {
+			set_country_flag = drf_block_air_base_access_requests
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	drf_allow_air_base_access = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		visible = {
+			has_country_flag = drf_block_air_base_access_requests
+		}
+		available = { always = yes }
+		complete_effect = {
+			clr_country_flag = drf_block_air_base_access_requests
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	drf_block_non_aggression_pacts = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		visible = {
+			NOT = { has_country_flag = drf_block_non_aggression_pact_requests }
+		}
+		available = { always = yes }
+		complete_effect = {
+			set_country_flag = drf_block_non_aggression_pact_requests
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	drf_allow_non_aggression_pacts = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		visible = {
+			has_country_flag = drf_block_non_aggression_pact_requests
+		}
+		available = { always = yes }
+		complete_effect = {
+			clr_country_flag = drf_block_non_aggression_pact_requests
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+

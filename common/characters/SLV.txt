@@ -1,0 +1,36 @@
+characters={
+	SLV_marko_natlacen={
+		name="Marko Natlačen"
+		portraits={
+			civilian={
+				large="gfx/leaders/SLV/portrait_SLV_Marko_Natlacen.dds"
+			}
+		}
+		country_leader={
+			ideology = oligarchism
+			traits = { smooth_talking_charmer }
+			expire="1965.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology = fascism_ideology
+			traits = { smooth_talking_charmer }
+			expire="1965.1.1"
+			id=-1
+		}
+	}
+	SLV_miha_krek={
+		name="Miha Krek"
+		portraits={
+			civilian={
+				large="gfx/leaders/SLV/portrait_SLV_Miha_Krek.dds"
+			}
+		}
+		country_leader={
+			ideology=conservatism
+			traits={  }
+			expire="1969.11.18"
+			id=-1
+		}
+	}
+}

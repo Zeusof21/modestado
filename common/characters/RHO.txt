@@ -1,0 +1,29 @@
+characters = {
+
+	RHO_ian_smith={
+		name="Ian Smith"
+		portraits={
+			civilian={
+				large = "gfx/leaders/RHO/portrait_RHO_Ian_Smith.dds"
+			}
+		}
+		country_leader={
+			ideology=fascism_ideology
+			expire="2007.11.20"
+			id=-1
+			traits = { } 
+		}
+		country_leader={
+			ideology= oligarchism
+			expire="2007.11.20"
+			id=-1
+			traits = { } 
+		}
+		country_leader={
+			ideology=conservatism
+			expire="2007.11.20"
+			id=-1
+			traits = { } 
+		}
+	}
+}

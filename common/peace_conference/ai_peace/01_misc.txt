@@ -1,0 +1,90 @@
+# Scripted AI desire for peace actions.
+# See documentation.info file for more detailed scripting information.
+
+peace_ai_desires = {
+
+    # Missing from the game, only handled by making exceptions for the ai actions, but should be added to make sure AI will always take their claims after their cores
+    take_our_claims = {
+        peace_action_type = take_states
+        enable = {
+            ROOT = { tag = ROOT.FROM } #We are negotiating for ourselves
+            ROOT.FROM.FROM.FROM = { is_claimed_by = ROOT.FROM } #It is ours
+        }
+        ai_desire = 300
+    }
+
+    # Countries the ai should never release in a peace deal
+    impossible_countries = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            is_historical_focus_on = yes
+            FROM = {
+                is_impossible_country_tag = yes
+            }
+        }
+        ai_desire = -9999
+    }
+
+    # Quebec's independence should be suported only by France
+    quebec = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            is_historical_focus_on = yes
+            FROM.FROM.FROM = {
+                	is_core_of = QUE
+            }
+            ROOT = {
+		NOT = {
+                	original_tag = FRA
+		}
+            }
+        }
+        ai_desire = -9999
+    }
+
+    # Yugoslavian countries shouldn't be liberated other than to Yugoslavia itself
+    yugo_handler1 = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            is_historical_focus_on = yes
+            FROM = {
+		is_yugoslavian_country = yes
+            }
+            NOT = { country_exists = CRO }
+        }
+        ai_desire = -9999
+    }
+
+    # Yugoslavian countries shouldn't be liberated other than to Yugoslavia itself
+    yugo_handler2 = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            is_historical_focus_on = yes
+            FROM = {
+		is_yugoslavian_country = yes
+            }
+            country_exists = CRO
+            ROOT = {
+		has_war_with = CRO
+            }
+        }
+        ai_desire = -9999
+    }
+
+    # Yugoslavian countries shouldn't be liberated other than to Yugoslavia itself, except Slovenia when Croatia exists and we are not in war with them
+    yugo_handler3 = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            is_historical_focus_on = yes
+            FROM = {
+		is_yugoslavian_country_noslovenia = yes
+            }
+            country_exists = CRO
+            ROOT = {
+		NOT = { has_war_with = CRO }
+            }
+        }
+        ai_desire = -9999
+    }
+
+}

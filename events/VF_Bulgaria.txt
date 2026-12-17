@@ -1,0 +1,338 @@
+﻿#Separate event to transfer Central Macedonia
+
+add_namespace = bftb_bulgarian_claims_fix
+add_namespace = bulgariafix
+
+#Germany transferred Bulgaria's claimed states - Event for BUL
+country_event = {
+	id = bftb_bulgarian_claims_fix.4
+	title = bftb_bulgarian_claims.4.t
+	desc = bftb_bulgarian_claims.4.desc
+	picture = GFX_report_event_bul_imro_chieftain
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			GER = { country_event = bftb_bulgarian_claims_fix.5 }
+		
+			if = {
+				limit = {
+					any_state = {
+						OR = {
+							is_controlled_by = GER
+							controller = {
+								is_in_faction_with = GER
+								NOT = { original_tag = BUL }
+								NOT = { owns_state = PREV } #Not owner (it should be actually occupating the state -> Also prevents the issue in YUG with IMRO removing the core)
+								NOT = { PREV = { is_core_of = controller } }
+							}
+						}
+					}
+				}
+				every_state = {
+					limit = {
+						AND = {
+							state = 731
+							has_state_flag = BUL_bulgarian_claim_warranted_flag
+						}
+						OR = {
+							is_controlled_by = GER
+							controller = {
+								is_in_faction_with = GER
+								NOT = { original_tag = BUL }
+								NOT = { owns_state = PREV } #Not owner (it should be actually occupating the state -> Also prevents the issue in YUG with IMRO removing the core)
+								#PREV = { NOT = { is_core_of = controller } }
+							}
+						}
+					}
+					controller = { country_event = bftb_bulgarian_claims_fix.6 }
+					remove_dynamic_modifier = { modifier = bulgarian_territorial_expansion_arranged }
+				}
+			}
+		}
+	}
+
+	option = {
+		name = bftb_bulgarian_claims.4.a
+
+		add_opinion_modifier = { 
+			target = GER
+			modifier = BUL_honored_bulgarian_claims
+		}
+
+		custom_effect_tooltip = if_they_accept_tt
+		effect_tooltip = {
+			every_state = {
+				limit = {
+					AND = {
+						state = 731
+						has_state_flag = BUL_bulgarian_claim_warranted_flag
+					}
+					OR = {
+						is_controlled_by = GER
+						controller = {
+							is_in_faction_with = GER
+							NOT = { original_tag = BUL }
+						}
+					}	
+					NOT = { is_core_of = controller } 
+				}
+				BUL = {
+					transfer_state = PREV
+					hidden_effect = {
+						set_state_controller = PREV
+					}
+				}
+			}
+		}
+		
+	}
+}
+
+#Germany transferred Bulgaria's claimed states - Event for GER
+country_event = {
+	id = bftb_bulgarian_claims_fix.5
+	title = bftb_bulgarian_claims.5.t
+	desc = bftb_bulgarian_claims.5.desc
+	picture = GFX_report_event_bul_troops_dobrudja
+
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	option = {
+		name = bftb_bulgarian_claims.5.a
+
+		custom_effect_tooltip = if_they_accept_tt
+		effect_tooltip = {
+			BUL = {
+				add_opinion_modifier = { 
+					target = GER
+					modifier = BUL_honored_bulgarian_claims
+				}
+			}
+			every_state = {
+				limit = {
+					AND = {
+						state = 731
+						has_state_flag = BUL_bulgarian_claim_warranted_flag
+					}
+					ITA = { is_in_faction_with = GER }
+					OR = {
+						is_controlled_by = GER
+						controller = {
+							is_in_faction_with = GER
+						}
+					}
+				}
+				remove_claim_by = ITA # Italy shouln't claim those states anymore if in the Axis and the territories are awarded to Bulgaria
+			}
+			every_state = {
+				limit = {
+					AND = {
+						state = 731
+						has_state_flag = BUL_bulgarian_claim_warranted_flag
+					}
+					OR = {
+						is_controlled_by = GER
+						controller = {
+							is_in_faction_with = GER
+						}
+					}		
+				}
+				BUL = { set_state_controller = PREV }
+			}
+		}
+	}
+}
+
+#Germany transferred Bulgaria's claimed states - Event for any allied controller of transferred states
+country_event = {
+	id = bftb_bulgarian_claims_fix.6
+	title = bftb_bulgarian_claims.6.t
+	desc = bftb_bulgarian_claims.6.desc
+	picture = GFX_report_event_bul_troops_dobrudja 
+
+	is_triggered_only = yes
+
+	option = {
+		name = bftb_bulgarian_claims.6.a
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 1.5
+				is_historical_focus_on = yes
+			}
+		}
+		every_state = {
+			limit = {
+				AND = {
+					NOT = { state = 731 } # Separate event for Central Macedonia, only after the Italian surrender
+					has_state_flag = BUL_bulgarian_claim_warranted_flag
+				}
+				ITA = { is_in_faction_with = GER }
+				OR = {
+					is_controlled_by = GER
+					controller = {
+						is_in_faction_with = GER
+					}
+				}
+			}
+			remove_claim_by = ITA # Italy shouln't claim those states anymore if in the Axis and the territories are awarded to Bulgaria
+		}
+		every_state = {
+			limit = {
+				AND = {
+					state = 731
+					has_state_flag = BUL_bulgarian_claim_warranted_flag
+				}
+				is_controlled_by = ROOT	
+				NOT = {
+					is_core_of = ROOT
+				}
+			}
+			BUL = {
+				transfer_state = PREV
+				hidden_effect = {
+					set_state_controller = PREV
+				}
+			}
+		}
+
+	}
+	option = {
+		name = bftb_bulgarian_claims.6.b
+		ai_chance = {
+			base = 0
+		}
+
+		BUL = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = BUL_hindered_planned_expansion
+			}	
+		}
+
+		GER = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = BUL_hindered_planned_expansion
+			}	
+		}
+
+		hidden_effect = {
+			every_state = {
+				limit = {
+					AND = {
+						state = 731
+						has_state_flag = BUL_bulgarian_claim_warranted_flag
+					}
+					OR = {
+						is_controlled_by = GER
+						controller = {
+							is_in_faction_with = GER
+						}
+					}		
+				}
+				clr_state_flag = BUL_bulgarian_claim_warranted_flag
+			}
+		}
+
+	}
+}
+
+# Allies are pushing in the Balkans, the soviets are in Romania, should we leave the Axis?
+country_event = {
+	id = bulgariafix.1
+	title = bulgariafix.1.t
+	desc = bulgariafix.1.d
+	picture = GFX_report_event_bul_soviet_army_sofia
+
+	fire_only_once = yes
+
+	mean_time_to_happen = { days = 1 }
+
+	trigger = {
+		TAG = BUL
+		date > 1942.1.1
+		has_war = no
+		AND = {
+			OR = {
+				AND = {
+					46 = { is_controlled_by = SOV }
+					GER = { has_war_with = SOV }
+					SOV = { has_government = communism }
+				}
+				AND = {
+					46 = { is_controlled_by = ROM }
+					GER = { has_war_with = SOV }
+					GER = { has_war_with = ROM }
+				}
+				AND = {
+					46 = { is_controlled_by = ENG }
+					GER = { has_war_with = ENG }
+				}
+				AND = {
+					46 = { is_controlled_by = USA }
+					GER = { has_war_with = USA }
+				}
+			}
+			OR = {
+				AND = {
+					47 = { is_controlled_by = GRE }
+					GER = { has_war_with = ENG }
+					GER = { has_war_with = GRE }
+				}
+				AND = {
+					47 = { is_controlled_by = ENG }
+					GER = { has_war_with = ENG }
+				}
+				AND = {
+					47 = { is_controlled_by = USA }
+					GER = { has_war_with = USA }
+				}
+			}
+			OR = {
+				AND = {
+					107 = { is_controlled_by = YUG }
+					GER = { has_war_with = YUG }
+				}
+				AND = {
+					107 = { is_controlled_by = SOV }
+					GER = { has_war_with = SOV }
+				}
+				AND = {
+					107 = { is_controlled_by = ENG }
+					GER = { has_war_with = ENG }
+				}
+				AND = {
+					107 = { is_controlled_by = USA }
+					GER = { has_war_with = USA }
+				}
+			}
+		}
+	}
+
+	# Yes, leave
+	option = {
+		name = bulgariafix.1.a
+		if = {
+			limit = {
+				BUL = { is_in_faction = yes }
+			}
+			leave_faction = yes
+		}
+		ai_chance = {
+			base = 99
+		}
+	}
+	
+	# Stay
+	option = {
+		name = bulgariafix.1.b
+		ai_chance = {
+			base = 1
+		}
+	}
+}

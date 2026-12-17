@@ -1,0 +1,118 @@
+ZZ_ITA_historical_plan_39 = {
+	name = "Italy historical plan 1939"
+	desc = "This one takes precedence over original (1939 Start mod)"
+
+	allowed = {
+		original_tag = ITA
+	}
+	enable = {
+		has_start_date > 1939.01.01
+		OR = {
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = ITA_ai_behavior
+					option = DEFAULT
+				}
+			}
+			has_country_flag = ITA_AI_RANDOM_FASCIST_HISTORICAL
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = FASCIST_HISTORICAL
+			}
+		}
+	}
+	abort = {
+		GER = {
+			OR = {
+				has_completed_focus = GER_oppose_hitler_ww
+				has_completed_focus = GER_oppose_hitler
+			}
+		}
+	}
+
+	ai_national_focuses = {
+		#1939
+		ITA_potential_allies_in_the_balkans #35 #CAUTION: IF REPLACING THIS OR MOVING IT PAST AUGUST 1939, NEED TO REMOVE THE EXTRA FASCISM GIVEN TO BUL and YUG in 1939 BOOKMARK
+		ITA_develop_eritrea #35
+		ITA_industria_della_gomma_sintetica #35
+		ITA_albanian_occupation #35 #Apr 1939
+		ITA_pact_of_steel #35 #May 39
+		ITA_expand_naval_facilities #35
+		ITA_stockpile_fuel #35
+		ITA_develop_ethiopia #35
+		ITA_regional_development
+
+		#1940 (Oct -> Invasion of Greece)
+		ITA_german_military_cooperation #35
+		ITA_italian_irredentism
+		ITA_support_albanian_irredentism #35
+		ITA_a_bandits_war
+		ITA_treaty_with_germany #35
+		ITA_war_with_greece #35			#1939 Moved 35 days up
+		ITA_superesercito #35 #Jun 40
+		ITA_superaereo #35 #Jun 40
+
+		#1941 (Apr -> Invasion of Yugoslavia)
+		ITA_milizia_marittima_di_artiglieria
+		ITA_supermarina #35 Jun 40
+		ITA_prospect_for_oil #35
+		ITA_army_leaders
+		ITA_italian_tankettes
+		ITA_strengthen_northern_industry
+		ITA_ministero_della_cultura_popolare #35
+		ITA_believe_obey_fight #35
+
+		#1942
+		ITA_investments_in_edison
+		ITA_expand_national_universities
+		ITA_legge_bottai #35
+		ITA_self_propelled_guns
+		ITA_banda_carita
+		ITA_modernize_ansaldo_facilities
+
+		#1943
+		ITA_bersaglieri
+		ITA_ferrea_mole_ferreo_cuore #35
+		ITA_brescia_small_arms_industry #35
+		ITA_milan_comms_industry #35
+		ITA_redirect_alfa_romeo_production
+		ITA_polizia_dell_africa_italiana
+		ITA_increase_production #35
+
+		#1944
+		ITA_banda_koch
+
+		#1945
+
+	}
+
+	#Focuses never to take
+	focus_factors = {
+		ITA_defy_the_duce = 0
+		ITA_unite_the_opposition = 0
+		ITA_liberate_gramsci = 0
+		ITA_convene_the_grand_council = 0
+		ITA_undermine_the_duce = 0
+		ITA_guarantee_austrian_independence = 0 #Italy First is okay to take if Pact of Steel is unavailable
+		ITA_claims_on_turkey_bba = 0		#EHAI Fix
+	}			
+
+	research = {
+
+	}
+
+	ideas = {
+
+	}
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+}

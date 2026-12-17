@@ -1,0 +1,115 @@
+﻿l_german:
+ infantry_equipment: "£crunch_infantry_equipment_texticon Infanterieausrüstung"
+ infantry_equipment_short: "£crunch_infantry_equipment_texticon Inf.-Ausr."
+
+ support_equipment_short: "£crunch_support_equipment_texticon Unterstütz.-Ausr."
+ support_equipment: "£crunch_support_equipment_texticon Unterstützungsausrüstung"
+
+ artillery_equipment: "£crunch_artillery_texticon Artillerie"
+ artillery_equipment_short: "£crunch_artillery_texticon Artillerie"
+
+ rocket_artillery_equipment: "£crunch_rocketartillery_texticon Raketenartillerie"
+ rocket_artillery_equipment_short: "£crunch_rocketartillery_texticon Rak.-Art."
+ 
+ super_heavy_artillery_equipment: "£crunch_superheavyartillery_texticon Überschwere Haubitze"
+ super_heavy_artillery_equipment_short: "£crunch_superheavyartillery_texticon ÜS. Haubitze"
+
+ self_propelled_super_heavy_artillery_equipment: "£crunch_selfpropelledsuperheavyartillery_texticon Selbstfahrende überschwere Haubitze"
+ self_propelled_super_heavy_artillery_equipment_short: "£crunch_selfpropelledsuperheavyartillery_texticon Sfl. ÜS. Haubitze"
+
+ anti_air_equipment: "£crunch_antiair_texticon Flugabwehr"
+ anti_air_equipment_short: "£crunch_antiair_texticon Flugabwehr"
+ 
+ anti_tank_equipment: "£crunch_antitank_texticon Panzerabwehr"
+ anti_tank_equipment_short: "£crunch_antitank_texticon Panzerabwehr"
+ 
+ light_tank_flame_chassis: "£crunch_flametank_texticon Leichter Flammenpanzer"
+ medium_tank_flame_chassis: "£crunch_flametank_texticon Mittlerer Flammenpanzer"
+ heavy_tank_flame_chassis: "£crunch_flametank_texticon Schwerer Flammenpanzer"
+ 
+ medium_tank_chassis: "£crunch_mediumtank_texticon Mittlerer Panzer"
+ light_tank_chassis: "£crunch_lighttank_texticon Leichter Panzer"
+ heavy_tank_chassis: "£crunch_heavytank_texticon Schwerer Panzer"
+ modern_tank_chassis: "£crunch_moderntank_texticon Moderner Panzer"
+
+ medium_tank_destroyer_chassis: "£crunch_mediumtank_texticon Mittlerer Panzerjäger"
+ light_tank_destroyer_chassis: "£crunch_lighttank_texticon Leichter Panzerjäger"
+ heavy_tank_destroyer_chassis: "£crunch_heavytank_texticon Schwerer Panzerjäger"
+ 
+ medium_tank_aa_chassis: "£crunch_mediumtank_texticon Mittlerer Flugabwehrpanzer"
+ light_tank_aa_chassis: "£crunch_lighttank_texticon Leichter Flugabwehrpanzer"
+ heavy_tank_aa_chassis: "£crunch_heavytank_texticon Schwerer Flugabwehrpanzer"
+ 
+ medium_tank_artillery_chassis: "£crunch_mediumtank_texticon Mittlere Selbstfahrlafette"
+ light_tank_artillery_chassis: "£crunch_lighttank_texticon Leichte Selbstfahrlafette"
+ heavy_tank_artillery_chassis: "£crunch_heavytank_texticon Schwere Selbstfahrlafette"
+ 
+ 
+
+ armor: "£crunch_armortechnology_texticon Panzertechnologie"
+ 
+ super_heavy_tank_chassis: "£crunch_superheavytank_texticon Überschwerer Panzer"
+ super_heavy_tank_destroyer_chassis: "£crunch_superheavytank_texticon Überschwerer Panzerjäger"
+ 
+ land_cruiser_chassis: "£crunch_superheavytank_texticon Landkreuzer"
+ 
+ mio_cat_eq_all_heavy_tank: "Alle £crunch_heavyarmortechnology_texticon Ausrüstung schwerer Panzer"
+ mio_cat_eq_all_medium_tank: "Alle £crunch_mediumarmortechnology_texticon Ausrüstung mittlerer Panzer"
+ mio_cat_eq_all_light_tank: "Alle £crunch_lightarmortechnology_texticon Ausrüstung leichter Panzer"
+ 
+
+ motorized_equipment: "£crunch_motorized_texticon Lastwagen"
+
+ mechanized_equipment_short: "£crunch_mechanized_texticon Mechanisiert"
+ 
+ armored_car_equipment: "£crunch_armoredcar_texticon Panzerwagen"
+ 
+ amphibious_mechanized_equipment: "£crunch_amphibiousmech_texticon Amphibienfahrzeuge"
+ amphibious_mechanized_equipment_short: "£crunch_amphibiousmech_texticon Amphibienfahrzeuge"
+ 
+ amphibious_tank_chassis: "£crunch_amphibioustank_texticon Amphibienpanzer"
+ amphibious_tank_equipment_short: "£crunch_amphibioustank_texticon Amphibienpanzer"
+ 
+ light_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Leichte Amphibienpanzer"
+ light_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon L. Amphibienpanzer"
+ medium_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Mittlere Amphibienpanzer"
+ medium_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon M. Amphibienpanzer"
+ heavy_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Schwere Amphibienpanzer"
+ heavy_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon S. Amphibienpanzer"
+ 
+ land_cruiser_equipment: "Landkreuzer"
+ land_cruiser_equipment_desc: "$land_cruiser_chassis_desc$"
+ land_cruiser_equipment_1: "Landkreuzer"
+ land_cruiser_equipment_1_short: "Landkreuzer"
+ 
+#################################################### BUILDINGS
+ 
+ arms_factory: "£crunch_mil_factory_texticon Militärfabrik"
+ arms_factory_plural: "£crunch_mil_factory_texticon Militärfabriken"
+ 
+ industrial_complex: "£crunch_civ_factory_texticon Zivilfabrik"
+ industrial_complex_plural: "£crunch_civ_factory_texticon Zivilfabriken"
+ 
+ dockyard: "£crunch_dockyard_texticon Marinewerft"
+ dockyard_plural: "£crunch_dockyard_texticon Marinewerften"
+ 
+ infrastructure: "£crunch_infrastructure_texticon Infrastruktur"
+ infrastructure_plural: "£crunch_infrastructure_texticon Infrastruktur"
+ 
+ air_base: "£crunch_airbase_texticon Luftwaffenstützpunkt"
+ air_base_plural: "£crunch_airbase_texticon Luftwaffenstützpunkte"
+ 
+ naval_base: "£crunch_naval_base_texticon Marinestützpunkt"
+ naval_base_plural: "£crunch_naval_base_texticon Marinestützpunkte"
+ 
+ synthetic_refinery: "£crunch_refinery_texticon Raffinerie"
+ synthetic_refinery_plural: "£crunch_refinery_texticon Raffinerien"
+ 
+ fuel_silo: "£crunch_silo_texticon Treibstoffsilo"
+ fuel_silo_plural: "£crunch_silo_texticon Treibstoffsilos"
+
+ rail_way: "£crunch_railways_texticon Eisenbahnen"
+ 
+ EFFECT_ADD_EXTRA_STATE_SHARED_BUILDING_SLOTS: "Füge $COUNT|G$ £crunch_buildingslot_texticon Bauplätze hinzu."
+ EFFECT_REMOVE_EXTRA_STATE_SHARED_BUILDING_SLOTS: "Entferne $COUNT|R$ £crunch_buildingslot_texticon Bauplätze."
+```

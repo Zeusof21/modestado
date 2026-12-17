@@ -1,0 +1,152 @@
+political_actions = {
+	IRQ_nationalize_the_oil = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {
+			original_tag = IRQ
+		}
+		available = {
+			controls_state = 676
+			controls_state = 291
+		}
+		visible = {
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				add = 100
+				OR = {
+					has_government = fascism
+					has_government = communism
+				}
+			}
+		}
+		complete_effect = {
+			add_war_support = 0.05
+			FRA = {
+				remove_resource_rights = 676
+				country_event = {
+					id = oil.1
+					days = 1
+				}
+			}
+			ENG = { 
+				remove_resource_rights = 291
+				country_event = {
+					id = oil.1
+					days = 1
+				}
+			}
+		}
+	}
+	SAU_nationalize_the_oil = {
+
+		icon = generic_prepare_civil_war
+		targets = { USA }
+		allowed = {
+			original_tag = SAU
+		}
+		available = {
+			controls_state = 859
+		}
+		visible = {
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				add = 100
+				OR = {
+					has_government = fascism
+					has_government = communism
+				}
+			}
+		}
+		complete_effect = {
+			add_war_support = 0.05
+			USA = { 
+				remove_resource_rights = 859
+				country_event = {
+					id = oil.1
+					days = 1
+				}
+			}
+		}
+	}
+	PER_nationalize_the_oil = {
+
+		icon = generic_prepare_civil_war
+		targets = { ENG }
+		allowed = {
+			original_tag = PER
+		}
+		available = {
+			controls_state = 413
+			controls_state = 412
+		}
+		visible = {
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				add = 100
+				OR = {
+					has_government = fascism
+					has_government = communism
+				}
+			}
+		}
+		complete_effect = {
+			add_war_support = 0.05
+			ENG = { 
+				remove_resource_rights = 413
+				remove_resource_rights = 412
+				country_event = {
+					id = oil.1
+					days = 1
+				}
+			}
+		}
+	}
+	OMA_nationalize_the_oil = {
+
+		icon = generic_prepare_civil_war
+		targets = { ENG }
+		allowed = {
+			original_tag = OMA
+		}
+		available = {
+			controls_state = 294
+		}
+		visible = {
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				add = 100
+				OR = {
+					has_government = fascism
+					has_government = communism
+				}
+			}
+		}
+		complete_effect = {
+			add_war_support = 0.05
+			ENG = { 
+				remove_resource_rights = 294
+				country_event = {
+					id = oil.1
+					days = 1
+				}
+			}
+		}
+	}
+}	

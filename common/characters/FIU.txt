@@ -1,0 +1,16 @@
+characters = {
+	FIU_riccardo = {
+	name = "Riccardo Zanella"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FIU/Portrait_Fiume_Riccardo.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1955.1.1.1"
+    traits = {
+
+    }
+}
+	

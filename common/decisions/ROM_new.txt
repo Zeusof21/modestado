@@ -1,0 +1,86 @@
+ROM_diversion = {
+	ROM_bomb_kassa = {
+		priority = 100
+
+		icon = decision_generic_nationalism
+
+		ai_will_do = {
+			base = 100
+		}
+
+		allowed = {
+			original_tag = ROM
+		}
+
+		available = {
+			date > 1941.06.26
+			GER = { has_war_with = SOV }
+			ROM = {
+				has_war_with = SOV
+				OR = { 
+					has_country_flag = second_vienna_accepted_north
+					has_country_flag = second_vienna_accepted_all
+				}
+			}
+			HUN = {
+				NOT = {
+					has_war_with = SOV
+				}
+				NOT = {
+					is_in_faction_with = SOV
+				}
+				is_in_faction_with = GER
+				is_in_faction_with = ROM
+				owns_state = 664 #Southern Slovakia
+			}
+		}
+
+		visible = {
+			GER = { has_war_with = SOV }
+			ROM = {
+				has_war_with = SOV
+				OR = { 
+					has_country_flag = second_vienna_accepted_north
+					has_country_flag = second_vienna_accepted_all
+				}
+			}
+			HUN = {
+				NOT = {
+					has_war_with = SOV
+				}
+				NOT = {
+					is_in_faction_with = SOV
+				}
+				is_in_faction_with = GER
+				is_in_faction_with = ROM
+				owns_state = 664 #Southern Slovakia
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+
+		complete_effect = {
+			664 = {
+				damage_building = {
+					type = infrastructure
+					damage = 0.1
+				}
+			}
+			HUN = {	add_manpower = -32 }
+			HUN = {	country_event = { id = hungaryfix.2 hours = 4 } }
+			hidden_effect = { news_event = { id = fix_news.1 hours = 8 } }
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							original_tag = ROM
+						}
+					}
+					news_event = { id = fix_news.1 hours = 8 }
+				}
+			}
+		}
+	}
+}

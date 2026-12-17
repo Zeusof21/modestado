@@ -1,0 +1,67 @@
+characters = {
+	BOS_mehmed_spaho = {
+		name = "Mehmed Spaho"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BOS/portrait_BOS_Mehmed_Spaho.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1939.6.29"
+			id = -1
+		}
+		country_leader = {
+			ideology = oligarchism
+			traits = { }
+			expire = "1939.6.29"
+			id = -1
+		}
+	}
+	BOS_dzafer_kulenovic = {
+		name = "Dzafer Kulenovic"
+		portraits = {
+			civilian={
+				large="gfx/leaders/BOS/BOS_dzafer_kulenovic.png"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			traits = { }
+			expire = "1939.6.29"
+			id = -1
+		}
+	}
+
+	BOS_husein_isabegovic={
+		name="Husein Isabegović"
+		portraits={
+			civilian={
+				large="gfx/leaders/BOS/portrait_BOS_Husein_Isabegovic.dds"
+			}
+		}
+		country_leader={
+			ideology=oligarchism
+			traits={ } 
+			expire="1955.4.10"
+			id=-1
+		}
+	}
+	BOS_rodoljub_colakovic = {
+		name = "Rodoljub Colakovic"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/BOS/portrait_BOS_Rodoljub_Colakovic.png"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			expire = "1965.1.1"
+			id = -1
+			traits = {
+				#
+			}
+		}
+	}
+}

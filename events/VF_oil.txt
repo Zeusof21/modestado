@@ -1,0 +1,17 @@
+﻿#notification event for oil nationalizations in MEO_decisions
+
+add_namespace = oil
+
+country_event = {
+	id = oil.1
+	title = oil.1.t
+	desc = oil.1.d
+	picture = GFX_report_event_tur_industry
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = oil.1.a
+	}
+}

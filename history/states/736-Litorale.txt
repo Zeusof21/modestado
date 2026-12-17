@@ -1,0 +1,25 @@
+
+state={
+	id=736
+	name="STATE_736" #Litorale
+	manpower=102544
+
+	state_category = city
+
+	history={
+		owner = ITA
+		add_core_of = ITA
+		add_core_of = YUG
+		add_core_of = SLV
+		add_core_of = LBV
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		599 11595 
+	}
+
+	local_supplies = 0.0 
+}

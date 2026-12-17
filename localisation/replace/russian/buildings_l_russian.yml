@@ -1,0 +1,112 @@
+﻿l_russian:
+
+ #STATE BUILDINGS
+ 
+ infrastructure: "£infrastructure_building_texticon  Инфраструктура"
+ infrastructure_plural: "£infrastructure_building_texticon  Инфраструктура"
+ GER_autobahn_tt:0 "Добавит максимум £infrastructure_building_texticon  §Yинфраструктуры§! в §YБранденбурге§!, §YГанновере§!, §YТюрингии§! и §YФранконии§!"
+ SPA_facilitate_pyrenees_freight_transports_tt: "Добавить максимум £infrastructure_building_texticon  §Yед. инфраструктуры§! в §YМадриде§!, §YГвадалахаре§!, §YВосточном Арагоне§!, §YКаталонии§!, §YБургосе§! и §YПаис Баско§!."
+ 
+ air_base: "£air_base_building_texticon  Авиабаза"
+ air_base_plural: "£air_base_building_texticon  Авиабазы"
+ 
+ anti_air_building: "£anti_air_building_texticon  ПВО"
+ anti_air_building_plural: "£anti_air_building_texticon  ПВО"
+ air_defense_focus_tt:1 "Ввести в строй максимальное число батарей £anti_air_building_texticon  §YПВО§! в §YВосточной Англии§!, §YСассексе§! и §YЮго-Западной Англии§!"
+ 
+ radar_station: "£radar_station_building_texticon  Радарная станция"
+ radar_station_plural: "£radar_station_building_texticon  Радарные станции"
+ 
+ #SHARED BUILDINGS
+ 
+ EFFECT_ADD_EXTRA_STATE_SHARED_BUILDING_SLOTS: "Будет добавлено ячеек для строительства: $COUNT|G$ £building_slot_building_texticon  ."
+ EFFECT_REMOVE_EXTRA_STATE_SHARED_BUILDING_SLOTS: "Будет убрано ячеек для строительства: $COUNT|R$ £building_slot_building_texticon  ."
+ UNLOCKED_SLOTS: "Доступно ячеек: $NUM|Y$/$MAX|Y$ £building_slot_building_texticon  "
+ 
+ arms_factory: "£military_factory_building_texticon  Военный завод"
+ arms_factory_plural: "£military_factory_building_texticon  Военные заводы"
+ 
+ industrial_complex: "£civilian_factory_building_texticon  Фабрика"
+ industrial_complex_plural: "£civilian_factory_building_texticon  Фабрики"
+ 
+ dockyard: "£naval_dockyard_building_texticon  Верфь"
+ dockyard_plural: "£naval_dockyard_building_texticon  Верфи"
+ 
+ synthetic_refinery: "£synthetic_refinery_building_texticon  Нефтеперерабатывающий завод"
+ synthetic_refinery_plural: "£synthetic_refinery_building_texticon  Нефтеперерабатывающие заводы"
+ 
+ fuel_silo: "£fuel_silo_building_texticon  Топливное хранилище"
+ fuel_silo_plural: "£fuel_silo_building_texticon  Топливные хранилища"
+ 
+ rocket_site: "£rocket_site_building_texticon  Ракетная площадка"
+ rocket_site_plural: "£rocket_site_building_texticon  Ракетные площадки"
+ 
+ energy_infrastructure: "£reinforced_electrical_grid_building_texticon  Усиленная энергосеть"
+ 
+ industrial_infrastructure: "£high_capacity_electrical_grid_building_texticon  Высокоемкая энергосеть"
+ 
+ #PROVINCE BUILDINGS
+ 
+ supply_node: "£supply_hub_building_texticon  Узел снабжения"
+ supply_node_plural: "£supply_hub_building_texticon  Центры снабжения"
+ 
+ rail_way: "£railway_building_texticon  Железные дороги"
+ EFFECT_BUILD_RAILWAY: "Построить железную дорогу «$FROM|Y$—$TO|Y$» $LEVEL|Y$ £railway_building_texticon  -го уровня."
+ EFFECT_BUILD_RAILWAY_IN_STATE: "Построить железную дорогу $LEVEL|Y$ £railway_building_texticon  -го уровня в регионе $STATE|Y$."
+ GER_expand_the_reichsautobahn_south_tt: "$infrastructure$:"
+ GER_expand_the_reichsautobahn_east_tt: "$infrastructure$:"
+ 
+ naval_base: "£naval_base_building_texticon  Морская база"
+ naval_base_plural: "£naval_base_building_texticon  Морские базы"
+ 
+ cat_fortification: "£land_fort_building_texticon  Строительство укреплений"
+ 
+ bunker: "£land_fort_building_texticon  Укрепление"
+ bunker_plural: "£land_fort_building_texticon  Укрепления"
+ modifier_state_bunker_max_level_terrain_limit: "$bunker$ Максимальный уровень укрепления"
+ 
+ coastal_bunker: "£coastal_fort_building_texticon  Береговое укрепление"
+ coastal_bunker_plural: "£coastal_fort_building_texticon  Береговые укрепления"
+ modifier_state_coastal_bunker_max_level_terrain_limit: "$coastal_bunker$ Максимальный уровень берегового укрепления"
+ 
+ naval_supply_hub: "£naval_supply_hub_building_texticon  Морской узел снабжения"
+ 
+ naval_headquarters: "£naval_headquarters_building_texticon  Морской штаб"
+ 
+ # EXPERIMENTAL FACILITIES
+ 
+ naval_facility: "£naval_facility_building_texticon  Институт военно-морской техники"
+ naval_facility_plural: "£naval_facility_building_texticon  Институты военно-морской техники"
+ 
+ nuclear_facility: "£nuclear_facility_building_texticon  Центр ядерных исследований"
+ nuclear_facility_plural: "£nuclear_facility_building_texticon  Центры ядерных исследований"
+ 
+ air_facility: "£air_facility_building_texticon  Институт аэродинамики и авионики"
+ air_facility_plural: "£ari_facility_building_texticon  Институты аэродинамики и авионики"
+ 
+ land_facility: "£land_facility_building_texticon  Институт наземной войны"
+ land_facility_plural: "£land_facility_building_texticon  Институты наземной войны"
+ 
+ # SPECIAL BUILDINGS
+ 
+ dam: "£dam_building_texticon  Плотина"
+ dam_plural: "£dam_building_texticon  Плотины"
+ 
+ stronghold_network: "£stronghold_network_building_texticon  Цепь укреплений"
+ stronghold_network_plural: "£stronghold_network_building_texticon  Цепи укреплений"
+ 
+ mega_gun_emplacement: "£mega_gun_building_texticon  Многозарядное крупнокалиберное орудие"
+ mega_gun_emplacement_plural: "£mega_gu_building_texticon  Многозарядное орудие"
+ 
+ nuclear_reactor: "£nuclear_reactor_building_texticon  Ядерный реактор"
+ nuclear_reactor_plural: "£nuclear_reactor_building_texticon  Ядерные реакторы"
+ 
+ nuclear_reactor_heavy_water: "£heavy_water_nuclear_reactor_building_texticon  Ядерный реактор на тяжелой воде"
+ nuclear_reactor_heavy_water_plural: "£heavy_water_nuclear_reactor_building_texticon  Ядерные реакторы на тяжелой воде"
+ 
+ commercial_nuclear_reactor: "£civilian_nuclear_reactor_building_texticon  Мирный ядерный реактор"
+ commercial_nuclear_reactor_plural: "£civilian_nuclear_reactor_building_texticon  Мирные ядерные реакторы"
+ sp_commercial_nuclear_reactor: "£civilian_nuclear_reactor_building_texticon  Коммерческий ядерный реактор"
+ 
+ canal_kiel: "£canal_locks_building_texticon  Шлюзы Кильского канала"
+ canal_panama: "£canal_locks_building_texticon  Шлюзы Панамского канала"

@@ -1,0 +1,73 @@
+
+SOV_diplomacy_asia_decision_category = {
+
+	SOV_return_manchuria_to_china = {
+		priority = 51
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 15
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 328
+				state = 610
+				state = 714
+				state = 715
+				state = 716
+				state = 717
+				state = 745
+				state = 761
+				state = 611
+				state = 612
+				state = 1039
+				state = 1043
+			}
+		}
+
+		visible = {
+			original_tag = SOV
+			OR = {
+				AND = {
+					country_exists = CHI
+					NOT = { has_war_with = CHI }
+				}
+				AND = {
+					country_exists = PRC
+					NOT = { has_war_with = PRC }
+				}
+			}
+			OR = {
+			#Manchukuo (including Rehe) and Dalian
+				owns_state = 328
+				owns_state = 610
+				owns_state = 714
+				owns_state = 715
+				owns_state = 716
+				owns_state = 717
+				owns_state = 745
+				owns_state = 761
+			#Mengkukuo
+				owns_state = 611
+				owns_state = 612
+				owns_state = 1039
+				owns_state = 1043
+			}
+		}
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+		}
+
+		days_remove = 90
+
+		remove_effect = {
+			country_event = { id = sovmanchuria.1 }
+		} 
+	}
+}

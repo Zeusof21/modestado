@@ -1,0 +1,38 @@
+characters = {
+
+	FSA_localrulers = {
+
+		name = "Local rulers"
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FSA/portrait_localrulers.dds"
+			}
+		}
+
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	FSA_bernard_rawdon_reilly = {
+
+		name = "Bernard Rawdon Reilly"
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FSA/portrait_Bernard_Rawdon_Reilly.dds"
+			}
+		}
+
+		country_leader = {
+			ideology = oligarchism
+			traits = {  }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+}

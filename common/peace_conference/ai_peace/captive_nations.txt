@@ -1,0 +1,265 @@
+# Captive nations peace conference for USA, UK and generic democracies
+
+
+peace_ai_desires = {
+    # USA shouldn't create unlisted nations
+    USA_cn_nounlisted = {
+        peace_action_type = { puppet liberate }
+        enable = {
+            FROM = {
+		OR = {
+                	original_tag = VLA
+                	original_tag = FER
+                	original_tag = SIB
+                	original_tag = CKK
+                	original_tag = KMC
+                	original_tag = TUG
+                	original_tag = YAK
+                	original_tag = BYA
+                	original_tag = EVE
+                	original_tag = TAY
+                	original_tag = KHA
+                	original_tag = OVO
+                	original_tag = YAM
+                	original_tag = KOM
+                	original_tag = NEN
+                	original_tag = SMI
+                	original_tag = KAR
+                	original_tag = BSK
+                	original_tag = TAT
+                	original_tag = UDM
+                	original_tag = MEL
+                	original_tag = CHU
+                	original_tag = MRD
+                	original_tag = KAZ
+                	original_tag = KYR
+                	original_tag = KHI
+                	original_tag = BUK
+                	original_tag = TMS
+                	original_tag = KKP
+                	original_tag = UZB
+                	original_tag = TAJ
+                	original_tag = VGE
+                	original_tag = KAL
+                	original_tag = DON
+                	original_tag = KUB
+                	original_tag = DAG
+                	original_tag = CIN
+                	original_tag = NOA
+                	original_tag = KBK
+                	original_tag = KCH
+                	original_tag = ABK
+            	}
+            }
+            ROOT = {
+                original_tag = USA
+            }
+        }
+        ai_desire = -250
+    }
+    # USA shouldn't add Altai Krai to the Altai Republic
+    USA_cn_noalt = {
+        peace_action_type = { puppet liberate }
+        enable = {
+            FROM = {
+                original_tag = ALT
+            }
+            FROM.FROM.FROM = { state = 40 }
+            ROOT = {
+                original_tag = USA
+            }
+        }
+        ai_desire = -250
+    }
+    # USA shouldn't add Kherson to Crimea
+    USA_cn_nocri = {
+        peace_action_type = { puppet liberate }
+        enable = {
+            FROM = {
+                original_tag = CRI
+            }
+            FROM.FROM.FROM = { state = 196 }
+            ROOT = {
+                original_tag = USA
+            }
+        }
+        ai_desire = -250
+    }
+    # USA shouldn't add Balta-Tiraspol to Moldavia
+    USA_cn_nomol = {
+        peace_action_type = { puppet liberate }
+        enable = {
+            FROM = {
+                original_tag = MOL
+            }
+            FROM.FROM.FROM = { state = 834 }
+            ROOT = {
+                original_tag = USA
+            }
+        }
+        ai_desire = -250
+    }
+    # USA should liberate their recognized nations
+    USA_cn_rec = {
+        peace_action_type = { liberate }
+        enable = {
+            FROM = {
+		OR = {
+                	original_tag = EST
+                	original_tag = LAT
+                	original_tag = LIT
+                	original_tag = BLR
+                	original_tag = UKR
+                	original_tag = GEO
+                	original_tag = ARM
+                	original_tag = AZR
+                	original_tag = TRK
+                	original_tag = CSK
+                	original_tag = IDU
+            	}
+            }
+            FROM.FROM.FROM = { state = 834 }
+            ROOT = {
+                original_tag = USA
+            }
+        }
+        ai_desire = 50
+    }
+    # UK shouldn't create unlisted nations
+    ENG_cn_nounlisted = {
+        peace_action_type = { puppet liberate }
+        enable = {
+            FROM = {
+		OR = {
+                	original_tag = VLA
+                	original_tag = FER
+                	original_tag = SIB
+                	original_tag = CKK
+                	original_tag = KMC
+                	original_tag = TUG
+                	original_tag = YAK
+                	original_tag = BYA
+                	original_tag = EVE
+                	original_tag = TAY
+                	original_tag = KHA
+                	original_tag = OVO
+                	original_tag = YAM
+                	original_tag = KOM
+                	original_tag = NEN
+                	original_tag = SMI
+                	original_tag = KAR
+                	original_tag = BSK
+                	original_tag = TAT
+                	original_tag = UDM
+                	original_tag = MEL
+                	original_tag = CHU
+                	original_tag = MRD
+                	original_tag = KAZ
+                	original_tag = KYR
+                	original_tag = KHI
+                	original_tag = BUK
+                	original_tag = TMS
+                	original_tag = KKP
+                	original_tag = UZB
+                	original_tag = TAJ
+                	original_tag = VGE
+                	original_tag = KAL
+                	original_tag = DON
+                	original_tag = KUB
+                	original_tag = DAG
+                	original_tag = CIN
+                	original_tag = NOA
+                	original_tag = KBK
+                	original_tag = KCH
+                	original_tag = ABK
+            	}
+            }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = -250
+    }
+    # UK shouldn't add Altai Krai to the Altai Republic
+    ENG_cn_noalt = {
+        peace_action_type = { puppet liberate }
+        enable = {
+            FROM = {
+                original_tag = ALT
+            }
+            FROM.FROM.FROM = { state = 40 }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = -250
+    }
+    # UK shouldn't add Kherson to Crimea
+    ENG_cn_nocri = {
+        peace_action_type = { puppet liberate }
+        enable = {
+            FROM = {
+                original_tag = CRI
+            }
+            FROM.FROM.FROM = { state = 196 }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = -250
+    }
+    # UK shouldn't add Balta-Tiraspol to Moldavia
+    ENG_cn_nomol = {
+        peace_action_type = { puppet liberate }
+        enable = {
+            FROM = {
+                original_tag = MOL
+            }
+            FROM.FROM.FROM = { state = 834 }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = -250
+    }
+    # UK should liberate their recognized nations, but focusing on the southern region
+    ENG_cn_rec_1 = {
+        peace_action_type = { liberate }
+        enable = {
+            FROM = {
+		OR = {
+                	original_tag = TRK
+                	original_tag = GEO
+                	original_tag = ARM
+                	original_tag = AZR
+            	}
+            }
+            FROM.FROM.FROM = { state = 834 }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = 60
+    }
+    ENG_cn_rec_2 = {
+        peace_action_type = { liberate }
+        enable = {
+            FROM = {
+		OR = {
+                	original_tag = EST
+                	original_tag = LAT
+                	original_tag = LIT
+                	original_tag = BLR
+                	original_tag = UKR
+                	original_tag = CSK
+                	original_tag = IDU
+            	}
+            }
+            FROM.FROM.FROM = { state = 834 }
+            ROOT = {
+                original_tag = ENG
+            }
+        }
+        ai_desire = 50
+    }
+}

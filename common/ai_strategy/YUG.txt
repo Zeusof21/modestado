@@ -1,0 +1,86 @@
+YUG_dont_join_allies = {
+	allowed = {
+		original_tag = YUG
+	}
+	enable = {
+		is_historical_focus_on = yes
+		country_exists = ENG
+	}
+	abort = {
+		OR = {
+			NOT = { country_exists = ENG }
+			date > 1943.01.01
+		}
+	}
+
+	ai_strategy = {
+		type = diplo_action_desire
+		id = ENG
+		target = join_allies
+		value = -99999
+	}
+
+	ai_strategy = {
+		type = diplo_action_acceptance
+		id = ENG
+		target = call_allies
+		value = -99999
+	}
+
+	ai_strategy = {
+		type = dont_join_wars_with
+		id = ENG
+		value = 1000000
+	}
+	ai_strategy = {
+		type = alliance
+		id = "ENG"
+		value = -99999
+	}
+}
+YUG_noninterfered = {
+	allowed = { original_tag = ENG }
+	enable = {
+		is_historical_focus_on = yes
+		country_exists = ENG
+	}
+	abort = {
+		OR = {
+			NOT = { country_exists = ENG }
+			date > 1943.01.01
+		}
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		id = YUG
+		target = guarantee
+		value = -99999
+	}
+}
+YUG_dont_join_soviet = {
+	allowed = {
+		original_tag = YUG
+	}
+	enable = {
+		is_historical_focus_on = yes
+		country_exists = SOV
+	}
+	abort = {
+		OR = {
+			NOT = { country_exists = ENG }
+			date > 1943.01.01
+		}
+	}
+
+	ai_strategy = {
+		type = diplo_action_desire
+		id = SOV
+		target = join_allies
+		value = -99999
+	}
+	ai_strategy = {
+		type = alliance
+		id = "SOV"
+		value = -99999
+	}
+}

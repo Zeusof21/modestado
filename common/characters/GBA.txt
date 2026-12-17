@@ -1,0 +1,17 @@
+characters={
+	GBA_abba_jofir = {
+		name = ETH_abba_jofir
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_abba_jofir
+			}
+		}
+		### Country leader role to be added via event
+		# country_leader = {
+		# 	ideology = fascism_ideology 
+		# 	expire = "1965.1.1.1"
+		# 	traits = { tainted_ras }
+		# 	id = -1
+		# }
+	}
+}

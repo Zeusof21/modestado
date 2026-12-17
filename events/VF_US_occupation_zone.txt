@@ -1,0 +1,266 @@
+﻿#Sometimes USA is bugged and won't get any vp at the peace conference, so UK must hand it over
+
+add_namespace = usgerocc
+
+country_event = {
+	id = usgerocc.1
+	title = usgerocc.1.t
+	desc = usgerocc.1.d
+	picture = GFX_report_event_soldiers_in_france
+
+	fire_only_once = yes
+
+	trigger = {
+		TAG = ENG
+		has_global_flag = yalta_agreed_flag
+		USA = { is_in_faction_with = ENG }
+		OR = {
+			AND = {
+				OR = {
+					50 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					52 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					53 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					54 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					55 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					978 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					152 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					153 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+					848 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				OR = {
+					NOT = { 50 = { is_owned_by = GER } }
+					NOT = { 52 = { is_owned_by = GER } }
+					NOT = { 53 = { is_owned_by = GER } }
+					NOT = { 54 = { is_owned_by = GER } }
+					NOT = { 55 = { is_owned_by = GER } }
+					NOT = { 978 = { is_owned_by = GER } }
+					NOT = { 152 = { is_owned_by = GER } }
+					NOT = { 153 = { is_owned_by = GER } }
+					NOT = { 848 = { is_owned_by = GER } }
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = { 
+		days = 1
+	}
+
+	option = {
+		name = usgerocc.1.a
+
+		USA = {
+			if = {
+				limit = {
+					50 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 50
+			}
+			if = {
+				limit = {
+					52 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 52
+			}
+			if = {
+				limit = {
+					53 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 53
+			}
+			if = {
+				limit = {
+					54 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 54
+			}
+			if = {
+				limit = {
+					55 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 55
+			}
+			if = {
+				limit = {
+					978 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 978
+			}
+			if = {
+				limit = {
+					152 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 152
+			}
+			if = {
+				limit = {
+					153 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 153
+			}
+			if = {
+				limit = {
+					848 = {
+						OR = {
+							is_owned_by = ENG
+							owner = { is_subject_of = ENG }
+						}
+					}
+				}
+				transfer_state = 848
+			}
+			hidden_effect = {
+				USA = { country_event = { id = usgerocc.2 hours = 2 } }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = usgerocc.2
+	title = usgerocc.2.t
+	desc = usgerocc.2.d
+	picture = GFX_report_event_soldiers_in_france
+
+	is_triggered_only = yes
+
+	option = {
+		name = usgerocc.2.a
+		random_other_country = {
+			limit = { original_tag = GER is_puppet_of = USA }
+			save_event_target_as = us_zone
+		}
+		if = {
+			limit = {
+				any_country_with_original_tag = {
+					original_tag_to_check = GER
+					is_puppet_of = USA # Check if the Us occupoation zone already exists (just on less states)
+				}
+			}
+			every_state = {
+				limit = {
+					AND = {
+						is_owned_by = USA
+						OR = {
+							is_core_of = GER
+							is_core_of = AUS
+						}
+						NOT = { is_core_of = USA }
+					}
+				}
+				event_target:us_zone = { transfer_state = PREV }
+			}
+		}
+		else = {
+			create_dynamic_country = {
+				original_tag = GER
+				save_event_target_as = us_zone
+				every_state = {
+					limit = {
+						AND = {
+							is_owned_by = USA
+							OR = {
+								is_core_of = GER
+								is_core_of = AUS
+							}
+							NOT = { is_core_of = USA }
+						}
+					}
+					event_target:us_zone = { transfer_state = PREV }
+				}
+				USA = {
+					puppet = event_target:us_zone
+					set_autonomy = { 
+						target = event_target:us_zone 
+						autonomy_state = autonomy_supervised_state
+					}
+				}
+			}
+		}
+	}
+}

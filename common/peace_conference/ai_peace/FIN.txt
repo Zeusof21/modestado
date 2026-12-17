@@ -1,0 +1,29 @@
+
+peace_ai_desires = {
+
+    # Always take back lost Finnish lands
+    FIN_karelia = {
+        peace_action_type = take_states
+        enable = {
+           tag = FIN
+            ROOT.FROM.FROM.FROM = { is_core_of = FIN }
+        }
+        ai_desire = 250
+    }
+
+    # Take Eastern Karelia
+    FIN_easterm_karelia = {
+        peace_action_type = take_states
+        enable = {
+           tag = FIN
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 213
+                    state = 215
+                    state = 216
+                }
+            }
+        }
+        ai_desire = 200
+    }
+}

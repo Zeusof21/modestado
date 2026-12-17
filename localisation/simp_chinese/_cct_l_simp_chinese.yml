@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ cct_on: "意识形态工具: £trigger_yes"
+ cct_off: "意识形态工具: £trigger_no"
+ CCT_communism_pretend: "共产主义"
+ CCT_democratic_pretend: "民主主义"
+ CCT_fascism_pretend: "法西斯主义"
+ CCT_neutrality_pretend: "中立主义"
+ CCT_target_pretend: "当前意识形态"
+ CCT_clear_pretend: "清除意识形态"

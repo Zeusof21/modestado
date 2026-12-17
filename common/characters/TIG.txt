@@ -1,0 +1,17 @@
+characters={
+	TIG_seyoum_mengesha = {
+		name = ETH_seyoum_mengesha
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_seyoum_mengesha
+			}
+		}
+		### Country leader role to be added via event
+		# country_leader = {
+		# 	ideology = fascism_ideology 
+		# 	expire = "1965.1.1.1"
+		# 	traits = { eager_collaborator }
+		# 	id = -1
+		# }
+	}
+}

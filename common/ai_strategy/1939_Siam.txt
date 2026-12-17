@@ -1,0 +1,51 @@
+SIA_1939_dont_join_axis = {
+	allowed = {
+		tag = SIA
+		has_start_date > 1939.01.01
+	}
+	enable = {
+		country_exists = JAP
+	}
+	abort = {
+		OR = {
+			NOT = { country_exists = JAP }
+			JAP = { is_subject = yes }
+			NOT = { has_government = fascism }
+		}
+	}
+	ai_strategy = {
+		type = alliance
+		id = "GER"
+		value = -500
+	}
+
+}
+
+SIA_1939_prepare_army = {
+	allowed = {
+		tag = SIA
+		has_start_date > 1939.01.01
+	}
+	enable = {
+		has_idea = militarism_focus
+		OR = {
+			FRA = { has_war = yes }
+			has_government = fascism
+		}
+	}
+	abort = {
+		OR = {
+			has_army_manpower = { size > 120000 }
+			date > 1943.1.1
+			NOT = { country_exists = JAP }
+			JAP = { NOT = { has_government = fascism } }
+			has_government = democratic
+		}
+	}
+	ai_strategy = {
+        type = force_build_armies
+        value = 30
+    }
+}
+
+

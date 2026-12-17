@@ -1,0 +1,124 @@
+# Scripted AI desire for peace actions.
+# See documentation.info file for more detailed scripting information.
+
+peace_ai_desires = {
+
+    # Upper Hungary should be attached to Czechoslovakia
+    SOV_uh_fix = {
+        peace_action_type = { puppet }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = CZE
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+			state = 664
+			state = 1132
+		}
+            }
+        }
+        ai_desire = 250
+    }
+
+    # Tesin should be attached to Czechoslovakia
+    SOV_tes_fix = {
+        peace_action_type = { puppet }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = CZE
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+		state = 72
+            }
+        }
+        ai_desire = 250
+    }
+
+    # Sobrance should be attached to Czechoslovakia
+    SOV_sob_fix = {
+        peace_action_type = { puppet }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = CZE
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+		state = 1133
+            }
+        }
+        ai_desire = 250
+    }
+    # and not taken
+    SOV_sob_fix2 = {
+        peace_action_type = { take_states }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+		state = 1133
+            }
+        }
+        ai_desire = -250
+    }
+
+    # Vojvodina should be attached to Yugoslavia
+    SOV_voi_fix = {
+        peace_action_type = { liberate puppet }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = YUG
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+			state = 45
+			state = 764
+		}
+            }
+        }
+        ai_desire = 250
+    }
+
+    # and not to be left at Hungary
+    SOV_voi_fix2 = {
+        peace_action_type = { liberate puppet }
+        enable = {
+            has_global_flag = yalta_agreed_flag
+            FROM = {
+                original_tag = HUN
+            }
+            ROOT = {
+                original_tag = SOV
+                SOV = { has_war_with = GER }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+			state = 45
+			state = 764
+		}
+            }
+        }
+        ai_desire = -250
+    }
+}

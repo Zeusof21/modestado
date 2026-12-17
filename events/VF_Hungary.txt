@@ -1,0 +1,827 @@
+﻿add_namespace = hungaryfix
+country_event = {
+	id = hungaryfix.1
+	title = hungaryfix.1.t
+	desc = hungaryfix.1.d
+	picture = GFX_report_event_generic_bombers
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = hungaryfix.1.a
+		ai_chance = {
+			factor = 100
+		}
+
+		HUN = {
+			declare_war_on = {
+				target = YUG
+				type = take_claimed_state
+				generator = { 45 }
+			}
+		}
+
+	}
+	option = {
+		name = hungary.1.b
+		ai_chance = {
+			factor = 0
+		}
+
+		add_war_support = -0.05
+
+	}
+}
+
+# The bombing of Kassa - Hungarian reaction
+country_event = {
+	id = hungaryfix.2
+	title = hungaryfix.2.t
+	desc = hungaryfix.2.d
+	picture = GFX_report_event_bombing_of_kassa
+	
+	is_triggered_only = yes
+
+	# This means war.
+	option = {
+		name = hungaryfix.2.a
+		ai_chance = { factor = 100 }
+		declare_war_on = { target = SOV type = annex_everything }
+	}
+	
+	# We need more information. Start an investigation.
+	option = {
+		name = hungaryfix.2.b
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = HUN_bombing_kassa_an_investigation_will_be_conducted
+		hidden_effect = {
+			country_event = { id = hungaryfix.3 days = 7 }
+		}
+	}
+}
+
+# The bombing of Kassa - results of the investigation
+country_event = {
+	id = hungaryfix.3
+	title = hungaryfix.3.t
+	desc = hungaryfix.3.d
+	picture = GFX_report_event_generic_bombers
+	
+	is_triggered_only = yes
+
+	# We will dow the soviets anyway
+	option = {
+		name = hungaryfix.3.a
+		declare_war_on = { target = SOV type = annex_everything }
+	}
+
+	# Do nothing
+	option = {
+		name = hungaryfix.3.b
+		add_stability = -0.15
+		add_war_support = -0.05
+	}
+	
+	# Appeal at the Germans about the Romanian traitors
+	option = {
+		name = hungaryfix.3.c
+		add_political_power = -5
+		GER = { country_event = { id = hungaryfix.4 hours = 6 } }
+	}
+}
+
+# Hungarians request an investigation from us about the bombing of Kassa in Romania
+country_event = {
+	id = hungaryfix.4
+	title = hungaryfix.4.t
+	desc = hungaryfix.4.d
+	picture = GFX_report_event_generic_bombers
+	
+	is_triggered_only = yes
+	
+	# We will investigate
+	option = {
+		name = hungaryfix.4.a
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 1.5
+				has_opinion = { target = HUN value > 24 }
+			}
+			modifier = {
+				factor = 2
+				has_opinion = { target = HUN value > 49 }
+			}
+			modifier = {
+				factor = 3
+				has_opinion = { target = HUN value > 149 }
+			}
+			modifier = {
+				factor = 0.75
+				has_opinion = { target = ROM value > 24 }
+			}
+			modifier = {
+				factor = 0.5
+				has_opinion = { target = ROM value > 49 }
+			}
+		}
+		add_political_power = -25
+		HUN = {
+			country_event = { id = hungaryfix.5 hours = 6 }
+		}
+		ROM = {
+			country_event = { id = hungaryfix.6 hours = 6 }
+		}
+	}
+	
+	# We are in war, we are busy
+	option = {
+		name = hungaryfix.4.b
+		ai_chance = {
+			base = 30
+			modifier = {
+				factor = 3
+				NOT = { has_opinion = { target = HUN value > -1 } }
+			}
+			modifier = {
+				factor = 1.5
+				has_opinion = { target = ROM value > 24 }
+			}
+			modifier = {
+				factor = 2
+				has_opinion = { target = ROM value > 49 }
+			}
+			modifier = {
+				factor = 3
+				has_opinion = { target = ROM value > 149 }
+			}
+		}
+		HUN = {
+			country_event = { id = hungaryfix.7 hours = 6 }
+		}
+	}
+}
+
+# Germans agree to investigate in Romania
+country_event = {
+	id = hungaryfix.5
+	title = hungaryfix.5.t
+	desc = hungaryfix.5.d
+	picture = GFX_report_event_generic_bombers
+	
+	is_triggered_only = yes
+	
+	# Great!
+	option = {
+		name = hungaryfix.5.a
+	}
+}
+
+# Germans agree to investigate at us
+country_event = {
+	id = hungaryfix.6
+	title = hungaryfix.6.t
+	desc = hungaryfix.6.d
+	picture = GFX_report_event_generic_bombers
+	
+	is_triggered_only = yes
+	
+	# Damn them!
+	option = {
+		name = hungaryfix.6.a
+		hidden_effect = {
+			GER = {
+				country_event = { id = hungaryfix.8 hours = 72 random_hours = 72 }
+			}
+		}
+	}
+}
+
+# Germans won't investigate in Romania
+country_event = {
+	id = hungaryfix.7
+	title = hungaryfix.7.t
+	desc = hungaryfix.7.d
+	picture = GFX_report_event_generic_bombers
+	
+	is_triggered_only = yes
+	
+	# Bad news
+	option = {
+		name = hungaryfix.7.a
+		ai_chance = {
+			base = 99
+			modifier = {
+				factor = 0.5
+				NOT = { has_opinion = { target = GER value > -1 } }
+			}
+		}
+		add_political_power = -10
+	}
+	
+	# Bad news, leave the Axis
+	option = {
+		name = hungaryfix.7.b
+		if = {
+			limit = {
+				HUN = { is_in_faction = yes }
+			}
+			leave_faction = yes
+		}
+		ai_chance = {
+			base = 1
+			modifier = {
+				factor = 50
+				NOT = { has_opinion = { target = GER value > -1 } }
+			}
+		}
+	}
+}
+
+# Results of the investigation
+country_event = {
+	id = hungaryfix.8
+	title = hungaryfix.8.t
+	desc = hungaryfix.8.d
+	picture = GFX_report_event_generic_bombers
+	
+	is_triggered_only = yes
+	
+	# Say we didn't find any evidence
+	option = {
+		name = hungaryfix.8.a
+		hidden_effect = {
+			HUN = {
+				country_event = { id = hungaryfix.9 hours = 6 }
+			}
+		}
+		ai_chance = {
+			base = 99
+			modifier = {
+				factor = 0.5
+				ROM = {
+					NOT = { has_opinion = { target = GER value > -1 } }
+				}
+			}
+		}
+	}
+	
+	# Say that it was the Romanians
+	option = {
+		name = hungaryfix.8.b
+		hidden_effect = {
+			HUN = {
+				country_event = { id = hungaryfix.10 hours = 6 }
+			}
+		}
+		ai_chance = {
+			base = 1
+			modifier = {
+				factor = 50
+				ROM = {
+					NOT = { has_opinion = { target = GER value > -1 } }
+				}
+			}
+		}
+	}
+}
+
+# Germans didn't find any evidence
+country_event = {
+	id = hungaryfix.9
+	title = hungaryfix.9.t
+	desc = hungaryfix.9.d
+	picture = GFX_report_event_generic_bombers
+	
+	is_triggered_only = yes
+	
+	# Perhaps we will never know
+	option = {
+		name = hungaryfix.9.a
+	}
+}
+
+# Germans say the Romanians did it
+country_event = {
+	id = hungaryfix.10
+	title = hungaryfix.10.t
+	desc = hungaryfix.10.d
+	picture = GFX_report_event_generic_bombers
+	
+	is_triggered_only = yes
+	
+	# Blasted traitors!
+	option = {
+		name = hungaryfix.10.a
+		add_political_power = 100
+		ROM = { add_political_power = -100 }
+		HUN = { add_opinion_modifier = { target = ROM modifier = fix_traitor } }
+	}
+}
+
+# Hungary demands ownership of our Bosnian territories - event for owner of a Bosnian state
+country_event = {
+	id = hungaryfix.11
+	title = hungaryfix.11.t
+	desc = hungaryfix.11.d
+	picture = GFX_report_event_HUN_hungary_occupies_area
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# It is not worth shedding blood over
+	option = { 
+		name = hungaryfix.11.a
+		ai_chance = {
+			factor = 60
+			modifier = {
+				factor = 0.5
+				original_tag = CRO
+			}
+			modifier = {
+				strength_ratio = { tag = HUN ratio < 1 }
+				factor = 2
+			}
+			modifier = {
+				factor = 2
+				is_ally_with = HUN
+			}
+		}
+
+		# They accept - event for HUN
+		FROM = { 
+			country_event = {
+				id = hungaryfix.12
+				days = 2
+				random_days = 3
+			}
+		} 
+
+	}
+
+	# Then come and get it!
+	option = { 
+		name = hungaryfix.11.b
+		ai_chance = {
+			factor = 40
+			modifier = {
+				factor = 1.5
+				original_tag = CRO
+			}
+			modifier = {
+				strength_ratio = { tag = HUN ratio > 1 }
+				factor = 2
+			}
+			modifier = {
+				factor = 0.5
+				is_ally_with = HUN
+			}
+		}
+
+		# They reject - event for HUN
+		FROM = { 
+			country_event = {
+				id = hungaryfix.13
+				days = 2
+				random_days = 3
+			}
+		} 
+
+	}
+}
+
+# FROM hands over their Bosnian territories - event for HUN
+country_event = {
+	id = hungaryfix.12
+	title = hungaryfix.12.t
+	desc = hungaryfix.12.d
+	picture = GFX_report_event_HUN_hungary_occupies_area
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# This is a great day!
+	option = { 
+		name = hungaryfix.12.a
+		ai_chance = {
+			factor = 100
+		}
+
+		add_war_support = 0.01
+		add_stability = 0.01
+
+		every_state = {
+			limit = {
+				OR = {
+					state = 104
+					state = 804
+				}
+				is_owned_and_controlled_by = FROM
+			}
+			transfer_state_to = ROOT
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		IF = {
+			limit = {
+				OR = {
+					FROM = {
+						original_tag = CRO
+					}
+					CRO = {
+						exists = no
+					}
+				}
+			}
+
+		}
+
+	}
+}
+
+# FROM does not hand over their Bosnian territories - event for HUN
+country_event = {
+	id = hungaryfix.13
+	title = hungaryfix.13.t
+	desc = hungaryfix.13.d
+	picture = GFX_report_event_HUN_hungary_occupies_area
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# They will regret their decision
+	option = { 
+		name = hungaryfix.13.a
+		ai_chance = {
+			factor = 80
+		}
+
+		add_war_support = 0.02
+
+		create_wargoal = {
+			type = take_claimed_state
+			target = FROM
+		}
+
+	}
+
+	# We must let this go
+	option = { 
+		name = hungaryfix.13.b
+		ai_chance = {
+			factor = 20
+		}
+
+		add_political_power = 25
+
+		add_war_support = -0.02
+		add_stability = -0.02
+
+	}
+}
+
+# Hungary wants the Zara convention
+country_event = {
+	id = hungaryfix.14
+	title = hungaryfix.14.t
+	desc = hungaryfix.14.d
+	picture = GFX_report_event_HUN_hungary_occupies_area
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# Okay
+	option = { 
+		name = hungaryfix.14.a
+		ai_chance = {
+			factor = 60
+			modifier = {
+				strength_ratio = { tag = HUN ratio < 1 }
+				factor = 2
+			}
+			modifier = {
+				factor = 2
+				is_ally_with = HUN
+			}
+		}
+
+		# They accept - event for HUN
+		FROM = { 
+			country_event = {
+				id = hungaryfix.15
+
+			}
+		} 
+
+	}
+
+	# Nope
+	option = { 
+		name = hungaryfix.11.b
+		ai_chance = {
+			factor = 20
+			modifier = {
+				strength_ratio = { tag = HUN ratio > 1 }
+				factor = 2
+			}
+			modifier = {
+				factor = 0.5
+				is_ally_with = HUN
+			}
+		}
+
+		# They reject - event for HUN
+		FROM = { 
+			country_event = {
+				id = hungaryfix.16
+				days = 2
+				random_days = 3
+			}
+		} 
+
+	}
+}
+
+# FROM accepts to hold the convention - event for HUN
+country_event = {
+	id = hungaryfix.15
+	title = hungaryfix.15.t
+	desc = hungaryfix.15.d
+	picture = GFX_report_event_vienna_award_negotiations
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	option = { 
+		name = hungaryfix.15.a
+		ai_chance = {
+			factor = 50
+		}
+
+		FROM = { 
+			country_event = {
+				id = hungaryfix.17
+
+			}
+		} 
+
+	}
+
+	option = { 
+		name = hungaryfix.15.b
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 2
+				is_ally_with = HUN
+			}
+		}
+
+		FROM = { 
+			country_event = {
+				id = hungaryfix.18
+				days = 2
+				random_days = 3
+			}
+		}
+
+	}
+}
+
+# FROM rejects to hold the convention - event for HUN
+country_event = {
+	id = hungaryfix.16
+	title = hungaryfix.16.t
+	desc = hungaryfix.16.d
+	picture = GFX_report_event_vienna_award_negotiations
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# They will regret their decision
+	option = { 
+		name = hungaryfix.13.a
+		ai_chance = {
+			factor = 80
+		}
+
+		add_war_support = 0.02
+
+		create_wargoal = {
+			type = take_claimed_state
+			target = FROM
+		}
+
+	}
+
+	# We must let this go
+	option = { 
+		name = hungaryfix.13.b
+		ai_chance = {
+			factor = 20
+		}
+
+		add_political_power = 25
+
+		add_war_support = -0.02
+		add_stability = -0.02
+
+	}
+}
+
+# HUN offers 2 offmap civilian factories
+country_event = {
+	id = hungaryfix.17
+	title = hungaryfix.17.t
+	desc = hungaryfix.17.d
+	picture = GFX_report_event_vienna_award_negotiations
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# Accept
+	option = { 
+		name = hungaryfix.17.a
+		ai_chance = {
+			factor = 70
+			modifier = {
+				factor = 2
+				is_ally_with = HUN
+			}
+		}
+		add_offsite_building = {
+			type = industrial_complex
+			level = 2
+		}
+		163 = {
+			transfer_state_to = HUN
+			add_claim_by = HUN
+			remove_claim_by = ITA
+			remove_core_of = LBV
+		}
+		FROM = { 
+			country_event = {
+				id = hungaryfix.19
+				days = 2
+				random_days = 3
+			}
+		}
+	}
+
+	# Reject
+	option = { 
+		name = hungaryfix.17.b
+		ai_chance = {
+			factor = 30
+		}
+		FROM = { 
+			country_event = {
+				id = hungaryfix.21
+				days = 2
+				random_days = 3
+			}
+		}
+	}
+}
+
+# HUN offers 2 offmap civilian factories and 12000 manpower (that is roughly the Italian pop of Zara)
+country_event = {
+	id = hungaryfix.18
+	title = hungaryfix.18.t
+	desc = hungaryfix.18.d
+	picture = GFX_report_event_vienna_award_negotiations
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# Accept
+	option = { 
+		name = hungaryfix.17.a
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 2
+				is_ally_with = HUN
+			}
+		}
+		add_offsite_building = {
+			type = industrial_complex
+			level = 2
+		}
+		163 = { add_manpower = -12000 }
+		736 = { add_manpower = 12000 }
+		163 = {
+			transfer_state_to = HUN
+			add_claim_by = HUN
+			remove_claim_by = ITA
+			remove_core_of = LBV
+		}
+		FROM = { 
+			country_event = {
+				id = hungaryfix.20
+				days = 2
+				random_days = 3
+			}
+		}
+	}
+
+	# Reject
+	option = { 
+		name = hungaryfix.17.b
+		ai_chance = {
+			factor = 20
+		}
+		FROM = { 
+			country_event = {
+				id = hungaryfix.21
+				days = 2
+				random_days = 3
+			}
+		}
+	}
+}
+
+# FROM accepts the offer of offmap factories - event for HUN
+country_event = {
+	id = hungaryfix.19
+	title = hungaryfix.19.t
+	desc = hungaryfix.19.d
+	picture = GFX_report_event_vienna_award_negotiations
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	option = { 
+		name = hungaryfix.19.a
+	}
+}
+
+# FROM accepts the offer of offmap factories + manpower - event for HUN
+country_event = {
+	id = hungaryfix.20
+	title = hungaryfix.19.t
+	desc = hungaryfix.20.d
+	picture = GFX_report_event_vienna_award_negotiations
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	option = {
+		name = hungaryfix.20.a
+		163 = { add_manpower = 10000 }
+		103 = { add_manpower = -10000 }
+	}
+}
+
+# FROM rejects the offer (either of it) - event for HUN
+country_event = {
+	id = hungaryfix.21
+	title = hungaryfix.21.t
+	desc = hungaryfix.21.d
+	picture = GFX_report_event_vienna_award_negotiations
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# They will regret their decision
+	option = { 
+		name = hungaryfix.13.a
+		ai_chance = {
+			factor = 80
+		}
+
+		add_war_support = 0.02
+
+		create_wargoal = {
+			type = take_claimed_state
+			target = FROM
+		}
+
+	}
+
+	# We must let this go
+	option = { 
+		name = hungaryfix.13.b
+		ai_chance = {
+			factor = 20
+		}
+
+		add_political_power = 25
+
+		add_war_support = -0.02
+		add_stability = -0.02
+
+	}
+}

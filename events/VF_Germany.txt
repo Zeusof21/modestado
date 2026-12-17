@@ -1,0 +1,159 @@
+﻿add_namespace = fix_GER_reichskommissariats
+add_namespace = ger_banat
+
+# The Status of Crimea - event for GER
+country_event = { 
+	id = fix_GER_reichskommissariats.1
+	title = fix_GER_reichskommissariats.1.t
+	desc = fix_GER_reichskommissariats.1.d 
+	picture = GFX_report_event_fascist_speech
+
+	is_triggered_only = yes
+
+	option = { # It should be turned into a Reichsgebieten!
+		name = fix_GER_reichskommissariats.1.a
+		ai_chance = {
+			base = 80
+		}	
+
+		add_political_power = -75
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		137 = {
+			transfer_state_to = ROOT
+			add_core_of = ROOT
+		}
+	}
+
+	option = { # It should be incorporated into Ukraine
+		name = fix_GER_reichskommissariats.1.b
+		trigger = {
+			RKU = {
+				exists = yes
+			}
+		}
+		ai_chance = {
+			base = 20
+		}
+
+		137 = {
+			if = {
+				limit = {
+					owner = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+			transfer_state_to = RKU
+			add_compliance = 45
+			add_claim_by = RKU
+		}
+
+		137 = {
+			if = {
+				limit = {
+					NOT = {
+						owner = {
+							OR = {
+								tag = ROOT
+								is_subject_of = ROOT
+							}
+						}
+					}
+				}
+			}
+			add_contested_owner = RKU
+			set_state_controller_to = RKU
+			add_compliance = 20
+			add_claim_by = RKU
+		}
+
+		hidden_effect = {
+			set_country_flag = GER_handed_over_crimea_to_rku
+		}
+	}
+}
+
+# Germany wants to establish their West Banat puppet - event for HUN or ROM
+country_event = { 
+	id = ger_banat.1
+	title = ger_banat.1.t
+	desc = ger_banat.1.d 
+	picture = GFX_report_event_fascist_speech
+
+	is_triggered_only = yes
+
+	option = { # Allow
+		name = ger_banat.1.a
+		ai_chance = {
+			base = 100
+		}
+		GER = { country_event = { id = ger_banat.2 hours = 1 } }
+	}
+
+	option = { # No
+		name = ger_banat.1.b
+		ai_chance = {
+			base = 0
+		}
+		GER = { country_event = { id = ger_banat.3 hours = 1 } }
+	}
+}
+country_event = { 
+	id = ger_banat.2
+	title = ger_banat.2.t
+	desc = ger_banat.2.d 
+	picture = GFX_report_event_fascist_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = ger_banat.2.a
+		BNT = {
+			transfer_state = 764
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			}
+		}
+		IF = {
+			limit = {
+				has_dlc = "Together for Victory"
+			}
+			GER = {
+				set_autonomy = {
+					target = BNT
+					    autonomy_state = autonomy_reichskommissariat
+					    end_wars = no
+					    end_civil_wars = no
+				}
+			}
+		}
+		IF = {
+			limit = {
+				NOT = {
+					has_dlc = "Together for Victory"
+				}
+			}
+			GER = {
+				puppet = BNT
+			}
+		}
+	}
+}
+country_event = { 
+	id = ger_banat.3
+	title = ger_banat.3.t
+	desc = ger_banat.3.d 
+	picture = GFX_report_event_fascist_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = ger_banat.3.a
+	}
+}

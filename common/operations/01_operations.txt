@@ -1,0 +1,374 @@
+
+FRA_coup_in_gabon = { ### 1/50
+	icon = GFX_operations_coup_government
+	map_icon = GFX_operations_coup_government_map
+	name = FRA_coup_in_gabon
+	desc = FRA_coup_in_gabon_desc
+	days = 30
+
+	allowed = {
+		original_tag = FRA
+	}
+
+	selection_target = {
+		targets = { FROM }
+	}
+
+	selection_target_state = {
+		state = 539
+	}
+	visible = { 
+		has_country_flag = FRA_coup_in_gabon_flag
+		FROM = {
+			controls_state = 539
+			NOT = {
+				controls_state = 772
+				controls_state = 773
+				controls_state = 660
+				controls_state = 774
+			}
+		}
+	}
+	available = {
+
+	}
+	operatives = 1
+
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+	risk_modifiers = { operation_risk }
+
+	# Integer [0-100] - Every operation has a hard requirement of network strength in the target country
+	network_strength = 50
+
+	equipment = {
+		infantry_equipment = 1500
+		support_equipment = 150
+	}
+
+	on_start = {  # SCOPE_OPERATION
+		
+	}
+	outcome_potential = {
+		every_state = {
+			limit = {
+				state = 539
+				CONTROLLER = {
+					not = { tag = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = PREV
+			}
+		}
+	}
+	risk_chance = 0.35
+	# outcome is an effect that runs when the operation has completed
+	outcome_execute = { # SCOPE_OPERATION
+		VIC = { country_event = fix_france_vichy_notification_events.5 }
+		every_state = {
+			limit = {
+				state = 539
+				CONTROLLER = {
+					not = { tag = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = PREV
+			}
+		}
+	}
+	
+	# This is where all the separate phases are defined
+	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
+	phases = { #infiltration 
+		infiltration_border = { base = 100 }
+	}
+	phases = { 
+		lar_fra_coup_pre_position_units = { base = 25 }
+	}
+	phases = { 
+		lar_fra_launch_coup = { base = 25 }
+	}
+}
+
+FRA_coup_in_st_pierre_and_miquelon = { ### 1/50
+	icon = GFX_operations_coup_government
+	map_icon = GFX_operations_coup_government_map
+	name = FRA_coup_in_st_pierre_and_miquelon
+	desc = FRA_coup_in_st_pierre_and_miquelon_desc
+	days = 90
+
+	allowed = {
+		original_tag = FRA
+	}
+
+	selection_target = {
+		targets = { FROM }
+	}
+
+	selection_target_state = {
+		state = 730
+	}
+
+	available = { 
+	}
+	visible = { 
+		has_country_flag = FRA_coup_in_st_pierre_and_miquelon_flag
+		FROM = { controls_state = 730 }
+	}
+	operatives = 1
+
+	# Integer [0-100] - Every operation has a hard requirement of network strength in the target country
+	network_strength = 50
+
+	equipment = {
+		infantry_equipment = 500
+		support_equipment = 50
+	}
+
+	on_start = {  # SCOPE_OPERATION
+		
+	}
+
+	outcome_potential = {
+		every_state = {
+			limit = {
+				state = 730
+				CONTROLLER = {
+					not = { tag = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = PREV
+			}
+		}
+	}
+
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+	risk_modifiers = { operation_risk }
+
+	risk_chance = 0.25
+	# outcome is an effect that runs when the operation has completed
+	outcome_execute = { # SCOPE_OPERATION
+		VIC = { country_event = fix_france_vichy_notification_events.6 }
+		every_state = {
+			limit = {
+				state = 730
+				CONTROLLER = {
+					not = { tag = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = PREV
+			}
+		}
+	}
+	
+	# This is where all the separate phases are defined
+	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
+	phases = { #infiltration 
+		infiltration_submarine = { base = 80 } 
+		infiltration_paradrop = { 
+			base = 20
+			modifier = {
+				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
+				factor = 0.1
+			}
+		} 
+	}
+	phases = { 
+		lar_fra_coup_pre_position_units = { base = 25 }
+	}
+	phases = { 
+		lar_fra_launch_coup = { base = 25 }
+	}
+}
+
+FRA_coup_in_guiana = { ### 1/50
+	icon = GFX_operations_coup_government
+	map_icon = GFX_operations_coup_government_map
+	name = FRA_coup_in_guiana
+	desc = FRA_coup_in_guiana_desc
+	days = 90
+
+	allowed = {
+		original_tag = FRA
+	}
+
+	selection_target = {
+		targets = { FROM }
+	}
+
+	selection_target_state = {
+		state = 310
+	}
+	visible = { 
+		has_country_flag = FRA_coup_in_guiana_flag
+		FROM = { controls_state = 310 }
+	}
+	available = {
+
+	}
+	operatives = 1
+
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+	risk_modifiers = { operation_risk }
+
+	# Integer [0-100] - Every operation has a hard requirement of network strength in the target country
+	network_strength = 50
+
+	equipment = {
+		infantry_equipment = 2000
+		support_equipment = 200
+	}
+
+	on_start = {  # SCOPE_OPERATION
+		
+	}
+	outcome_potential = {
+		every_state = {
+			limit = {
+				state = 310
+				CONTROLLER = {
+					not = { tag = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = PREV
+			}
+		}
+	}
+	risk_chance = 0.35
+	# outcome is an effect that runs when the operation has completed
+	outcome_execute = { # SCOPE_OPERATION
+		VIC = { country_event = fix_france_vichy_notification_events.7 }
+		every_state = {
+			limit = {
+				state = 310
+				CONTROLLER = {
+					not = { tag = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = PREV
+			}
+		}
+	}
+	
+	# This is where all the separate phases are defined
+	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
+	phases = { #infiltration 
+		infiltration_submarine = { base = 33 } 
+		infiltration_paradrop = { 
+			base = 33 
+			modifier = {
+				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
+				factor = 0.1
+			}
+		} 
+		infiltration_border = { base = 33 }
+	}
+	phases = { 
+		lar_fra_coup_pre_position_units = { base = 25 }
+	}
+	phases = { 
+		lar_fra_launch_coup = { base = 25 }
+	}
+}
+
+FRA_coup_in_martinique = { ### 1/50
+	icon = GFX_operations_coup_government
+	map_icon = GFX_operations_coup_government_map
+	name = FRA_coup_in_martinique
+	desc = FRA_coup_in_martinique_desc
+	days = 90
+
+	allowed = {
+		original_tag = FRA
+	}
+
+	selection_target = {
+		targets = { FROM }
+	}
+
+	selection_target_state = {
+		state = 694
+	}
+
+	available = { 
+	}
+	visible = { 
+		has_country_flag = FRA_coup_in_martinique_flag
+		FROM = { controls_state = 694 }
+	}
+	operatives = 1
+
+	# Integer [0-100] - Every operation has a hard requirement of network strength in the target country
+	network_strength = 50
+
+	equipment = {
+		infantry_equipment = 1000
+		support_equipment = 100
+	}
+
+	on_start = {  # SCOPE_OPERATION
+		
+	}
+
+	outcome_potential = {
+		every_state = {
+			limit = {
+				state = 694
+				CONTROLLER = {
+					not = { tag = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = PREV
+			}
+		}
+	}
+
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+	risk_modifiers = { operation_risk }
+
+	risk_chance = 0.25
+	# outcome is an effect that runs when the operation has completed
+	outcome_execute = { # SCOPE_OPERATION
+		VIC = { country_event = fix_france_vichy_notification_events.8 }
+		every_state = {
+			limit = {
+				state = 694
+				CONTROLLER = {
+					not = { tag = ROOT }
+				}
+			}
+			ROOT = {
+				transfer_state = PREV
+			}
+		}
+	}
+	
+	# This is where all the separate phases are defined
+	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
+	phases = { #infiltration 
+		infiltration_submarine = { base = 80 } 
+		infiltration_paradrop = { 
+			base = 20
+			modifier = {
+				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
+				factor = 0.1
+			}
+		} 
+	}
+	phases = { 
+		lar_fra_coup_pre_position_units = { base = 25 }
+	}
+	phases = { 
+		lar_fra_launch_coup = { base = 25 }
+	}
+}

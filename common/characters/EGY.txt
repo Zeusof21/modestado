@@ -1,0 +1,77 @@
+characters = {
+	EGY_fuad_i = {
+		name="Fuad I"
+		portraits={
+			civilian={
+				large=GFX_portrait_egy_faud_i
+			}
+		}
+		country_leader ={
+			ideology=despotism
+			expire="1936.4.28"
+			traits = {
+			}
+			id=-1
+		}
+	}
+	EGY_farouk_i = {
+		name="Farouk I"
+		portraits={
+			civilian={
+				large="gfx/leaders/EGY/portrait_EGY_King_Farouk.dds"
+			}
+		}
+		country_leader ={
+			ideology=despotism
+			expire="1965.1.1"
+			traits = {
+			}
+			id=-1
+		}
+	}
+	EGY_muhammad_naguib = {
+		name="Muhammad Naguib"
+		portraits={
+			civilian={
+				large=GFX_portrait_Muhammad_Naguib
+			}
+		}
+		country_leader ={
+			ideology=liberalism
+			expire="1965.1.1"
+			traits = {
+			}
+			id=-1
+		}
+	}
+	EGY_ahmed_husayn = {
+		name="Ahmed Husayn"
+		portraits={
+			civilian={
+				large=GFX_portrait_Ahmed_Husayn
+			}
+		}
+		country_leader ={
+			ideology=fascism_ideology
+			expire="1965.1.1"
+			traits = {
+			}
+			id=-1
+		}
+	}
+	EGY_hosni_al_arabi = {
+		name="Hosni al-Arabi"
+		portraits={
+			civilian={
+				large=GFX_portrait_Hosni_al_Arabi
+			}
+		}
+		country_leader ={
+			ideology=leninism
+			expire="1965.1.1"
+			traits = {
+			}
+			id=-1
+		}
+	}
+}

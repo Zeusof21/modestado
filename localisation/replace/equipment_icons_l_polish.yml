@@ -1,0 +1,115 @@
+﻿l_polish:
+ infantry_equipment: "£crunch_infantry_equipment_texticon Wyposażenie piechoty"
+ infantry_equipment_short: "£crunch_infantry_equipment_texticon Wypos. piech."
+
+ support_equipment_short: "£crunch_support_equipment_texticon Wypos. wsparcia"
+ support_equipment: "£crunch_support_equipment_texticon Wyposażenie wsparcia"
+
+ artillery_equipment: "£crunch_artillery_texticon Artyleria"
+ artillery_equipment_short: "£crunch_artillery_texticon Artyleria"
+
+ rocket_artillery_equipment: "£crunch_rocketartillery_texticon Artyleria rakietowa"
+ rocket_artillery_equipment_short: "£crunch_rocketartillery_texticon Art. rakietowa"
+ 
+ super_heavy_artillery_equipment: "£crunch_superheavyartillery_texticon Superciężka haubica"
+ super_heavy_artillery_equipment_short: "£crunch_superheavyartillery_texticon S. cięż. haubica"
+
+ self_propelled_super_heavy_artillery_equipment: "£crunch_selfpropelledsuperheavyartillery_texticon Samobieżna superciężka haubica"
+ self_propelled_super_heavy_artillery_equipment_short: "£crunch_selfpropelledsuperheavyartillery_texticon Sam. S. cięż. haubica"
+
+ anti_air_equipment: "£crunch_antiair_texticon Przeciwlotnicze"
+ anti_air_equipment_short: "£crunch_antiair_texticon Przeciwlotnicze"
+ 
+ anti_tank_equipment: "£crunch_antitank_texticon Przeciwpancerne"
+ anti_tank_equipment_short: "£crunch_antitank_texticon Przeciwpancerne"
+ 
+ light_tank_flame_chassis: "£crunch_flametank_texticon Lekki czołg z miotaczem ognia"
+ medium_tank_flame_chassis: "£crunch_flametank_texticon Średni czołg z miotaczem ognia"
+ heavy_tank_flame_chassis: "£crunch_flametank_texticon Ciężki czołg z miotaczem ognia"
+ 
+ medium_tank_chassis: "£crunch_mediumtank_texticon Średni czołg"
+ light_tank_chassis: "£crunch_lighttank_texticon Lekki czołg"
+ heavy_tank_chassis: "£crunch_heavytank_texticon Ciężki czołg"
+ modern_tank_chassis: "£crunch_moderntank_texticon Nowoczesny czołg"
+
+ medium_tank_destroyer_chassis: "£crunch_mediumtank_texticon Średni niszczyciel czołgów"
+ light_tank_destroyer_chassis: "£crunch_lighttank_texticon Lekki niszczyciel czołgów"
+ heavy_tank_destroyer_chassis: "£crunch_heavytank_texticon Ciężki niszczyciel czołgów"
+ 
+ medium_tank_aa_chassis: "£crunch_mediumtank_texticon Średni przeciwlotniczy pojazd pancerny"
+ light_tank_aa_chassis: "£crunch_lighttank_texticon Lekki przeciwlotniczy pojazd pancerny"
+ heavy_tank_aa_chassis: "£crunch_heavytank_texticon Ciężki przeciwlotniczy pojazd pancerny"
+ 
+ medium_tank_artillery_chassis: "£crunch_mediumtank_texticon Średnia artyleria samobieżna"
+ light_tank_artillery_chassis: "£crunch_lighttank_texticon Lekka artyleria samobieżna"
+ heavy_tank_artillery_chassis: "£crunch_heavytank_texticon Ciężka artyleria samobieżna"
+ 
+ 
+
+ armor: "£crunch_armortechnology_texticon Technologia pancerna"
+ 
+ super_heavy_tank_chassis: "£crunch_superheavytank_texticon Superciężki czołg"
+ super_heavy_tank_destroyer_chassis: "£crunch_superheavytank_texticon Superciężki niszczyciel czołgów"
+ 
+ land_cruiser_chassis: "£crunch_superheavytank_texticon Krążownik lądowy"
+ 
+ mio_cat_eq_all_heavy_tank: "Całe £crunch_heavyarmortechnology_texticon wyposażenie ciężkich czołgów"
+ mio_cat_eq_all_medium_tank: "Całe £crunch_mediumarmortechnology_texticon wyposażenie średnich czołgów"
+ mio_cat_eq_all_light_tank: "Całe £crunch_lightarmortechnology_texticon wyposażenie lekkich czołgów"
+ 
+
+ motorized_equipment: "£crunch_motorized_texticon Ciężarówka"
+
+ mechanized_equipment_short: "£crunch_mechanized_texticon Zmechanizowane"
+ 
+ armored_car_equipment: "£crunch_armoredcar_texticon Samochód pancerny"
+ 
+ amphibious_mechanized_equipment: "£crunch_amphibiousmech_texticon Pojazdy amfibijne"
+ amphibious_mechanized_equipment_short: "£crunch_amphibiousmech_texticon Pojazdy amfibijne"
+ 
+ amphibious_tank_chassis: "£crunch_amphibioustank_texticon Czołg pływający"
+ amphibious_tank_equipment_short: "£crunch_amphibioustank_texticon Czołg pływający"
+ 
+ light_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Lekkie czołgi pływające"
+ light_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon L. czołgi pływające"
+ medium_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Średnie czołgi pływające"
+ medium_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon Ś. czołgi pływające"
+ heavy_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Ciężkie czołgi pływające"
+ heavy_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon C. czołgi pływające"
+ 
+ land_cruiser_equipment: "Krążownik lądowy"
+ land_cruiser_equipment_desc: "$land_cruiser_chassis_desc$"
+ land_cruiser_equipment_1: "Krążownik lądowy"
+ land_cruiser_equipment_1_short: "Krążownik lądowy"
+ 
+#################################################### BUILDINGS
+ 
+ arms_factory: "£crunch_mil_factory_texticon Fabryka wojskowa"
+ arms_factory_plural: "£crunch_mil_factory_texticon Fabryki wojskowe"
+ 
+ industrial_complex: "£crunch_civ_factory_texticon Fabryka cywilna"
+ industrial_complex_plural: "£crunch_civ_factory_texticon Fabryki cywilne"
+ 
+ dockyard: "£crunch_dockyard_texticon Stocznia"
+ dockyard_plural: "£crunch_dockyard_texticon Stocznie"
+ 
+ infrastructure: "£crunch_infrastructure_texticon Infrastruktura"
+ infrastructure_plural: "£crunch_infrastructure_texticon Infrastruktura"
+ 
+ air_base: "£crunch_airbase_texticon Baza lotnicza"
+ air_base_plural: "£crunch_airbase_texticon Bazy lotnicze"
+ 
+ naval_base: "£crunch_naval_base_texticon Baza morska"
+ naval_base_plural: "£crunch_naval_base_texticon Bazy morskie"
+ 
+ synthetic_refinery: "£crunch_refinery_texticon Rafineria"
+ synthetic_refinery_plural: "£crunch_refinery_texticon Rafinerie"
+ 
+ fuel_silo: "£crunch_silo_texticon Silos paliwowy"
+ fuel_silo_plural: "£crunch_silo_texticon Silosy paliwowe"
+
+ rail_way: "£crunch_railways_texticon Koleje"
+ 
+ EFFECT_ADD_EXTRA_STATE_SHARED_BUILDING_SLOTS: "Dodaj $COUNT|G$ £crunch_buildingslot_texticon miejsc na budynki."
+ EFFECT_REMOVE_EXTRA_STATE_SHARED_BUILDING_SLOTS: "Usuń $COUNT|R$ £crunch_buildingslot_texticon miejsc na budynki."
+```

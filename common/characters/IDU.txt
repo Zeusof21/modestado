@@ -1,0 +1,22 @@
+characters={
+	IDU_sadri_maksudi_arsal ={
+		name = "Sadri Maksudi Arsal"
+		portraits={
+			civilian={
+				large = "gfx/leaders/IDU/portrait_IDU_Sadri_Maksudi_Arsal.png"
+			}
+		}
+		country_leader={
+			ideology=oligarchism
+			traits = { }
+			expire="1957.2.20.1"
+			id=-1
+		}
+		country_leader={
+			ideology=conservatism
+			traits = { }
+			expire="1957.2.20.1"
+			id=-1
+		}
+	}
+}

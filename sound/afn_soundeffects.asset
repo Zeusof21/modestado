@@ -1,0 +1,19 @@
+sound = {
+	name = formable_complete_wav
+	file = "formable_complete.wav"
+}
+
+category = {
+	name = "AFN_UI"
+	soundeffects = {
+		formable_complete
+	}
+}
+
+soundeffect = {
+	name = formable_complete
+	sounds = {
+		sound = formable_complete_wav
+	}
+	volume = 1
+}

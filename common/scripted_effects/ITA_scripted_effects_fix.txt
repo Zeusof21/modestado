@@ -1,0 +1,583 @@
+ITA_start_civil_war_effect_alt = { #Italy is losing against Germany allied with the British (Stresa Front)
+
+	#log = "CIVIL WAR EFFECT"
+
+	#KILL BoP to prevent endless CW insde CW inside CW etc etc tack
+	ITA_bop_remove_bop_effect = yes
+
+	# Launch The Civil War
+	start_civil_war = {
+		ideology = fascism #SPLITTING TAG
+		ruling_party = neutrality #ORIGINAL TAG
+		capital = var:ROOT.ITA_cw_rsi_capital
+		states = all
+		states_filter = {
+			has_state_flag = ITA_cw_state_split
+		}
+
+		keep_all_characters = yes
+
+		size = 0.35
+	}
+
+	set_country_flag = ITA_rds_cw_flag #SET AS RDS ALIAS
+	set_cosmetic_tag = ITA_rds
+
+	random_other_country = {
+		limit = {
+			original_tag = ITA
+			has_war_with = ROOT
+		}
+		set_country_flag = ITA_rsi_cw_flag #SET AS RSI ALIAS
+		set_cosmetic_tag = ITA_rsi
+
+		#SET VARIABLES
+		set_variable = { ITA_rsi_overlord = ROOT.ITA_rsi_overlord }
+
+	}
+
+	#STATES
+	every_core_state = { #Transfer ownership of assigned states so that there's no weird transfers when puppetting (trust me there's weird stuff going on)
+		limit = {
+			has_state_flag = ITA_cw_state_split
+			NOT = { is_owned_by = RSI }
+			NOT = { is_owned_by = RDS }
+		}
+		controller = {
+			country_event = { id = itcw.7 hours = 6 random_hours = 3 }
+		}
+		set_state_owner_to = RSI
+	}
+
+	#CHARACTERS
+	every_character = {
+		limit = {
+			NOT = {
+				OR = {
+					has_character_flag = ITA_cw_character_monarchist_side_flag
+					has_unit_leader_flag = ITA_cw_unit_leader_monarchist_side_flag
+					has_character_flag = ITA_cw_character_antifascist_side_flag
+					has_unit_leader_flag = ITA_cw_unit_leader_antifascist_side_flag
+				}
+			}
+		}
+		set_nationality = RSI
+	}
+
+	# SET UP COUNTRY LEADERS
+	if = {
+		limit = {
+			has_character = ITA_ferruccio_parri
+		}
+		promote_character = ITA_ferruccio_parri
+	}
+
+	if = {
+		limit = {
+			has_character = ITA_palmiro_togliatti
+		}
+		promote_character = ITA_palmiro_togliatti
+	}
+
+	if = {
+		limit = {
+			has_character = ITA_vittorio_emanuele_iii
+		}
+		promote_character = ITA_vittorio_emanuele_iii
+	}
+	else_if = {
+		limit = {
+			has_character = ITA_prince_umberto
+		}
+		promote_character = ITA_prince_umberto
+	}
+
+	ITA_benito_mussolini = {
+		set_nationality = RSI
+	}
+
+	#RSI
+	random_other_country = {
+		limit = {
+			original_tag = ITA
+			has_war_with = ROOT
+			#ROOT = { check_variable = { ITA_cw_rds_capital = PREV } }
+		}
+		# SET UP COUNTRY LEADERS
+		retire_country_leader = yes
+
+		if = {
+			limit = {
+				has_character = ITA_benito_mussolini
+			}
+			promote_character = ITA_benito_mussolini
+		}
+	}
+
+	#PUPPETS
+	if = {
+		limit = {
+			any_other_country = {
+				has_country_flag = ITA_rds_overlord_flag
+			}
+		}
+		var:RDS.ITA_rds_overlord = {
+			puppet = {
+				target = RDS
+				end_civil_wars = no
+				end_wars = no
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			any_other_country = {
+				has_country_flag = ITA_rsi_overlord_flag
+			}
+		}
+		var:RDS.ITA_rsi_overlord = {
+			puppet = {
+				target = RSI
+				end_civil_wars = no
+				end_wars = no
+			}
+		}
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	set_popularities = {
+		neutrality = 55
+		communism = 10
+		democratic = 25
+		fascism = 10
+	}
+
+	#FOCUS TREE for RDS (us)
+
+	load_focus_tree = {
+		tree = italian_focus
+		keep_completed = yes
+	}
+
+	if = { #MUSSOLINI BRANCH
+		limit = {
+			has_completed_focus = ITA_culto_del_duce
+		}
+		uncomplete_national_focus = {
+			focus = ITA_culto_del_duce
+			uncomplete_children = yes
+		}
+	}
+	if = { #Going COMMIE or DEMOCRATIC
+		limit = {
+			OR = {
+				has_global_flag = ITA_communist_cw_flag
+				has_global_flag = ITA_democratic_cw_flag
+			}
+		}
+		if = { #ALT-FASCIST/MONARCHIST BRANCH
+			limit = {
+				has_completed_focus = ITA_convene_the_grand_council
+			}
+			uncomplete_national_focus = {
+				focus = ITA_convene_the_grand_council
+				uncomplete_children = yes
+			}
+		}
+		if = { #FASCIST FOREIGN AFFAIRS BRANCH
+			limit = {
+				has_completed_focus = ITA_foreign_affairs
+			}
+			uncomplete_national_focus = {
+				focus = ITA_foreign_affairs
+				uncomplete_children = yes
+			}
+		}
+		if = { #ETH-ITA war focus
+			limit = {
+				has_completed_focus = ITA_struggle_in_ethiopia
+			}
+			uncomplete_national_focus = {
+				focus = ITA_struggle_in_ethiopia
+			}
+			unlock_national_focus = ITA_the_abyssinian_fiasco
+		}
+
+		#COMPLETE FOCUS
+		unlock_national_focus = ITA_unite_the_opposition
+		unlock_national_focus = ITA_defy_the_duce
+	}
+	else = { #Going MONARCHIST
+		if = { #BALBO BRANCH
+			limit = {
+				has_completed_focus = ITA_italo_balbo_focus
+			}
+			uncomplete_national_focus = {
+				focus = ITA_italo_balbo_focus
+				uncomplete_children = yes
+			}
+		}
+		else_if = { #GRANDI BRANCH
+			limit = {
+				has_completed_focus = ITA_dino_grandi_focus
+			}
+			uncomplete_national_focus = {
+				focus = ITA_dino_grandi_focus
+				uncomplete_children = yes
+			}
+		}
+		if = { #PACT OF STEEL BRANCH
+			limit = {
+				has_completed_focus = ITA_pact_of_steel
+			}
+			uncomplete_national_focus = {
+				focus = ITA_pact_of_steel
+				uncomplete_children = yes
+			}
+		}
+		if = { #ETH-ITA war focus
+			limit = {
+				has_completed_focus = ITA_the_abyssinian_fiasco
+			}
+			uncomplete_national_focus = {
+				focus = ITA_the_abyssinian_fiasco
+			}
+			unlock_national_focus = ITA_struggle_in_ethiopia
+		}
+		#COMPLETE FOCUS
+		if = {
+			limit = {
+				NOT = { has_completed_focus = ITA_triumph_in_africa_bba }
+			}
+			unlock_national_focus = ITA_undermine_the_duce
+			unlock_national_focus = ITA_conspiracies_in_the_shadows
+		}
+		unlock_national_focus = ITA_convene_the_grand_council
+		unlock_national_focus = ITA_depose_mussolini
+		unlock_national_focus = ITA_monarchia_d_italia
+	}
+
+	ITA_manage_national_spirits_in_civil_war = yes
+
+	#FOCUS TREE for RSI
+	random_other_country = {
+		limit = {
+			original_tag = ITA
+			has_war_with = ROOT
+		}
+
+		load_focus_tree = {
+			tree = italian_focus
+			keep_completed = yes
+		}
+	}
+
+	#FIRST FOCUS FROM CW BRANCH are completed via event after changing tag so that player will always get the appropriate popup for the focus completion
+
+	#CLEAR GLOBAL FLAG
+	if = {
+		limit = {
+			has_global_flag = ITA_communist_cw_flag
+		}
+		clr_global_flag = ITA_communist_cw_flag
+	}
+	else_if = {
+		limit = {
+			has_global_flag = ITA_democratic_cw_flag
+		}
+		clr_global_flag = ITA_democratic_cw_flag
+	}
+
+	hidden_effect = { # Test for nightlies
+		set_global_flag = ITA_antifascist_civil_war_triggered_flag
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+ITA_cw_manage_states_split_effect_alt = {
+	#log = "MANAGE STATES EFFECT"
+
+	set_variable = { ITA_cw_rsi_capital = 0 }
+
+	#NORTHEAST GETS PRIORITIZED, THEN NORTHWEST, CENTRE, SOUTH
+	if = { #NORTH EASTERN SPLIT
+		limit = {
+			any_owned_state = {
+				ITA_is_north_eastern_state_for_cw = yes
+				NOT = { is_controlled_by = ROOT }
+			}
+		}
+		every_owned_state = {
+			limit = {
+				ITA_is_north_eastern_state_for_cw = yes
+			}
+			set_state_flag = ITA_cw_state_split
+			if = {
+				limit = {
+					state = 1095 #TRIESTE
+				}
+				ROOT = { set_variable = { ITA_cw_rsi_capital = PREV } }
+			}
+		}
+	}
+	else_if = { #NORTH WESTERN SPLIT
+		limit = {
+			any_owned_state = {
+				ITA_is_north_western_state_for_cw = yes
+				NOT = { is_controlled_by = ROOT }
+			}
+		}
+		every_owned_state = {
+			limit = {
+				ITA_is_north_western_state_for_cw = yes
+			}
+			set_state_flag = ITA_cw_state_split
+			if = {
+				limit = {
+					state = 158 #PIEMONTE
+				}
+				ROOT = { set_variable = { ITA_cw_rsi_capital = PREV } }
+			}
+		}
+	}
+	else_if = { #CENTRE SPLIT
+		limit = {
+			any_owned_state = {
+				ITA_is_centre_state_for_cw = yes
+				NOT = { is_controlled_by = ROOT }
+			}
+		}
+		every_owned_state = {
+			limit = {
+				ITA_is_centre_state_for_cw = yes
+			}
+			set_state_flag = ITA_cw_state_split
+			if = {
+				limit = {
+					state = 2 #LATIUM (Rome)
+				}
+				ROOT = { set_variable = { ITA_cw_rsi_capital = PREV } }
+			}
+		}
+	}
+	else_if = { #SOUTHERN SPLIT
+		limit = {
+			any_owned_state = {
+				ITA_is_southern_state_for_cw = yes
+				NOT = { is_controlled_by = ROOT }
+			}
+		}
+		every_owned_state = {
+			limit = {
+				ITA_is_southern_state_for_cw = yes
+			}
+			set_state_flag = ITA_cw_state_split
+			if = {
+				limit = {
+					state = 849 #PUGLIA (Brindisi - Although Taranto)
+				}
+				ROOT = { set_variable = { ITA_cw_rsi_capital = PREV } }
+			}
+		}
+	}
+	else = { #FALLBACK
+		if = { #Set a random core state occupied by enemies
+			limit = {
+				any_owned_state = {
+					is_core_of = ROOT
+					NOT = { is_controlled_by = ROOT }
+				}
+			}
+			random_owned_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = { is_controlled_by = ROOT }
+				}
+				set_state_flag = ITA_cw_state_split
+			}
+		}
+		else = { #Fallback of the fallback, just pick a random state in the South
+			random_owned_state = {
+				limit = {
+					ITA_is_southern_state_for_cw = yes
+				}
+				set_state_flag = ITA_cw_state_split
+			}
+		}
+	}
+
+	#Set fallback capital
+	if = {
+		limit = {
+			check_variable = { ITA_cw_rsi_capital = 0 }
+		}
+		random_owned_state = {
+			limit = {
+				has_state_flag = ITA_cw_state_split
+			}
+			ROOT = { set_variable = { ITA_cw_rsi_capital = PREV } }
+		}
+	}
+}
+
+ITA_cw_set_sides_and_overlords_alt = {
+
+	#RDS OVERLORD
+	if = { #FACTION LEADER IF AVAILABLE
+		limit = {
+			any_allied_country = {
+				is_faction_leader = yes
+			}
+		}
+		random_other_country = {
+			limit = {
+				is_in_faction_with = ROOT
+				is_faction_leader = yes
+			}
+			ITA_set_RDS_overlord_effect = yes
+		}
+	}
+	else_if = { #MAJOR ALLY
+		limit = {
+			any_allied_country = {
+				is_major = yes
+			}
+		}
+		random_other_country = {
+			limit = {
+				is_in_faction_with = ROOT
+				is_major = yes
+			}
+			ITA_set_RDS_overlord_effect = yes
+		}
+	}
+
+	#RSI OVERLORD
+	if = { #PLAYER FACTION LEADER
+		limit = {
+			any_enemy_country = {
+				is_faction_leader = yes
+				is_ai = no
+				ROOT = {
+					any_core_state = {
+						is_controlled_by = PREV.PREV
+					}
+				}
+			}
+		}
+		random_enemy_country = {
+			limit = {
+				is_faction_leader = yes
+				is_ai = no
+				ROOT = {
+					any_core_state = {
+						is_controlled_by = PREV.PREV
+					}
+				}
+			}
+			set_country_flag = ITA_rsi_overlord_flag
+			ROOT = {
+				set_variable = { ITA_rsi_overlord = PREV } # This gets transferred to the actual RSI when spawned, tack
+			}
+		}
+		#log = "Going for player faction leader"
+	}
+	else_if = { #PLAYER OCCUPYING
+		limit = {
+			any_enemy_country = {
+				is_ai = no
+				ROOT = {
+					any_core_state = {
+						is_controlled_by = PREV.PREV
+					}
+				}
+			}
+		}
+		random_enemy_country = {
+			limit = {
+				is_ai = no
+				ROOT = {
+					any_core_state = {
+						is_controlled_by = PREV.PREV
+					}
+				}
+			}
+			set_country_flag = ITA_rsi_overlord_flag
+			ROOT = {
+				set_variable = { ITA_rsi_overlord = PREV }
+			}
+		}
+		#log = "Going for player occupying"
+	}
+	else_if = { #AI FACTION LEADER
+		limit = {
+			any_enemy_country = {
+				is_faction_leader = yes
+				OR = {
+					ROOT = {
+						any_core_state = {
+							is_controlled_by = PREV.PREV
+						}
+					}
+					any_allied_country = {
+						ROOT = {
+							any_core_state = {
+								is_controlled_by = PREV.PREV
+							}
+						}
+					}
+				}
+			}
+		}
+		random_enemy_country = {
+			limit = {
+				is_faction_leader = yes
+				OR = {
+					ROOT = {
+						any_core_state = {
+							is_controlled_by = PREV.PREV
+						}
+					}
+					any_allied_country = {
+						ROOT = {
+							any_core_state = {
+								is_controlled_by = PREV.PREV
+							}
+						}
+					}
+				}
+			}
+			set_country_flag = ITA_rsi_overlord_flag
+			ROOT = {
+				set_variable = { ITA_rsi_overlord = PREV }
+			}
+		}
+		#log = "Going for AI faction leader"
+	}
+	else_if = { #AI OCCUPIER
+		limit = {
+			any_enemy_country = {
+				ROOT = {
+					any_core_state = {
+						is_controlled_by = PREV.PREV
+					}
+				}
+			}
+		}
+		random_enemy_country = {
+			limit = {
+				ROOT = {
+					any_core_state = {
+						is_controlled_by = PREV.PREV
+					}
+				}
+			}
+			ITA_set_rsi_overlord_effect = yes
+		}
+		#log = "Going for AI occupier"
+	}
+}

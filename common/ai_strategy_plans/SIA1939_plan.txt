@@ -1,0 +1,56 @@
+SIA_historical_1939plan = {
+	name = "Siam Historical plan 1939 (legacy)"
+	desc = "Fascist Siam Route 1939"
+	
+	allowed = {
+		tag = SIA
+		NOT = { has_dlc = "Thunder at Our Gates" }
+	}
+	enable = {
+		has_start_date > 1939.01.01
+		is_historical_focus_on = yes
+	}
+	abort = {
+		always = no
+	}
+
+	ai_national_focuses = {
+		nationalism_focus
+		militarism
+		construction_effort_2
+		production_effort_2
+		infrastructure_effort
+		doctrine_effort
+		production_effort_3
+		equipment_effort_2
+		infrastructure_effort_2
+		extra_tech_slot
+	}
+	focus_factors = {
+	
+	}
+
+	research = {
+	
+	}
+
+	ideas = {
+	
+	}
+	traits = {
+	
+	}
+
+	ai_strategy = {
+	
+	}
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

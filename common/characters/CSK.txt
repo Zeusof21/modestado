@@ -1,0 +1,92 @@
+characters = {
+
+	CSK_sergey_pavlov={
+		name="Sergey Pavlov"
+		portraits={
+			civilian={
+				large = "gfx/leaders/CSK/portrait_CSK_Sergey_Pavlov.png"
+			}
+		}
+		country_leader={
+			ideology=fascism_ideology
+			expire="1944.6.17"
+			id=-1
+			traits = { cossack_ataman } 
+		}
+		country_leader={
+			ideology= despotism
+			expire="1944.6.17"
+			id=-1
+			traits = { cossack_ataman } 
+		}
+		corps_commander={
+			traits = { air_commander cavalry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id=-1
+		}
+	}
+
+	CSK_timofey_domanov={
+		name="Timofey Domanov"
+		portraits={
+			civilian={
+				large = "gfx/leaders/CSK/portrait_CSK_Timofey_Domanov.png"
+			}
+		}
+		country_leader={
+			ideology=fascism_ideology
+			expire="1965.1.1"
+			id=-1
+			traits = { cossack_ataman } 
+		}
+		corps_commander={
+			traits = { cavalry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id=-1
+		}
+	}
+
+	CSK_nikolai_nazarenko={
+		name="Nikolai Nazarenko"
+		portraits={
+			civilian={
+				large = "gfx/leaders/CSK/portrait_CSK_Nikolai_Nazarenko.dds"
+			}
+		}
+		country_leader={
+			ideology=fascism_ideology
+			expire="1992.11.20"
+			id=-1
+			traits = { cossack_ataman } 
+		}
+		country_leader={
+			ideology= despotism
+			expire="1992.11.20"
+			id=-1
+			traits = { cossack_ataman } 
+		}
+		country_leader={
+			ideology=conservatism
+			expire="1992.11.20"
+			id=-1
+			traits = { cossack_ataman } 
+		}
+		corps_commander={
+			traits = { cavalry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id=-1
+		}
+	}
+}

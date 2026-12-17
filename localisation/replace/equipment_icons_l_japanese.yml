@@ -1,0 +1,115 @@
+﻿l_japanese:
+ infantry_equipment: "£crunch_infantry_equipment_texticon 歩兵装備"
+ infantry_equipment_short: "£crunch_infantry_equipment_texticon 歩兵装備"
+
+ support_equipment_short: "£crunch_support_equipment_texticon 支援装備"
+ support_equipment: "£crunch_support_equipment_texticon 支援装備"
+
+ artillery_equipment: "£crunch_artillery_texticon 砲兵"
+ artillery_equipment_short: "£crunch_artillery_texticon 砲兵"
+
+ rocket_artillery_equipment: "£crunch_rocketartillery_texticon ロケット砲"
+ rocket_artillery_equipment_short: "£crunch_rocketartillery_texticon ロケット砲"
+ 
+ super_heavy_artillery_equipment: "£crunch_superheavyartillery_texticon 超重榴弾砲"
+ super_heavy_artillery_equipment_short: "£crunch_superheavyartillery_texticon 超重榴弾砲"
+
+ self_propelled_super_heavy_artillery_equipment: "£crunch_selfpropelledsuperheavyartillery_texticon 自走式超重榴弾砲"
+ self_propelled_super_heavy_artillery_equipment_short: "£crunch_selfpropelledsuperheavyartillery_texticon 自走式超重榴弾砲"
+
+ anti_air_equipment: "£crunch_antiair_texticon 対空砲"
+ anti_air_equipment_short: "£crunch_antiair_texticon 対空砲"
+ 
+ anti_tank_equipment: "£crunch_antitank_texticon 対戦車砲"
+ anti_tank_equipment_short: "£crunch_antitank_texticon 対戦車砲"
+ 
+ light_tank_flame_chassis: "£crunch_flametank_texticon 軽火炎放射戦車"
+ medium_tank_flame_chassis: "£crunch_flametank_texticon 中型火炎放射戦車"
+ heavy_tank_flame_chassis: "£crunch_flametank_texticon 重火炎放射戦車"
+ 
+ medium_tank_chassis: "£crunch_mediumtank_texticon 中戦車"
+ light_tank_chassis: "£crunch_lighttank_texticon 軽戦車"
+ heavy_tank_chassis: "£crunch_heavytank_texticon 重戦車"
+ modern_tank_chassis: "£crunch_moderntank_texticon 現代型戦車"
+
+ medium_tank_destroyer_chassis: "£crunch_mediumtank_texticon 中型駆逐戦車"
+ light_tank_destroyer_chassis: "£crunch_lighttank_texticon 軽駆逐戦車"
+ heavy_tank_destroyer_chassis: "£crunch_heavytank_texticon 重駆逐戦車"
+ 
+ medium_tank_aa_chassis: "£crunch_mediumtank_texticon 中型対空戦車"
+ light_tank_aa_chassis: "£crunch_lighttank_texticon 軽対空戦車"
+ heavy_tank_aa_chassis: "£crunch_heavytank_texticon 重対空戦車"
+ 
+ medium_tank_artillery_chassis: "£crunch_mediumtank_texticon 中型自走砲"
+ light_tank_artillery_chassis: "£crunch_lighttank_texticon 軽自走砲"
+ heavy_tank_artillery_chassis: "£crunch_heavytank_texticon 重自走砲"
+ 
+ 
+ 
+ armor: "£crunch_armortechnology_texticon 装甲技術"
+ 
+ super_heavy_tank_chassis: "£crunch_superheavytank_texticon 超重戦車"
+ super_heavy_tank_destroyer_chassis: "£crunch_superheavytank_texticon 超重駆逐戦車"
+ 
+ land_cruiser_chassis: "£crunch_superheavytank_texticon 陸上巡洋艦"
+ 
+ mio_cat_eq_all_heavy_tank: "全£crunch_heavyarmortechnology_texticon 重戦車装備"
+ mio_cat_eq_all_medium_tank: "全£crunch_mediumarmortechnology_texticon 中戦車装備"
+ mio_cat_eq_all_light_tank: "全£crunch_lightarmortechnology_texticon 軽戦車装備"
+ 
+ 
+ motorized_equipment: "£crunch_motorized_texticon トラック"
+
+ mechanized_equipment_short: "£crunch_mechanized_texticon 機械化"
+ 
+ armored_car_equipment: "£crunch_armoredcar_texticon 装甲車"
+ 
+ amphibious_mechanized_equipment: "£crunch_amphibiousmech_texticon 水陸両用車"
+ amphibious_mechanized_equipment_short: "£crunch_amphibiousmech_texticon 水陸両用車"
+ 
+ amphibious_tank_chassis: "£crunch_amphibioustank_texticon 水陸両用戦車"
+ amphibious_tank_equipment_short: "£crunch_amphibioustank_texticon 水陸両用戦車"
+ 
+ light_tank_amphibious_chassis: "£crunch_amphibioustank_texticon 軽水陸両用戦車"
+ light_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon 軽水陸両用戦車"
+ medium_tank_amphibious_chassis: "£crunch_amphibioustank_texticon 中水陸両用戦車"
+ medium_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon 中水陸両用戦車"
+ heavy_tank_amphibious_chassis: "£crunch_amphibioustank_texticon 重水陸両用戦車"
+ heavy_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon 重水陸両用戦車"
+ 
+ land_cruiser_equipment: "陸上巡洋艦"
+ land_cruiser_equipment_desc: "$land_cruiser_chassis_desc$"
+ land_cruiser_equipment_1: "陸上巡洋艦"
+ land_cruiser_equipment_1_short: "陸上巡洋艦"
+ 
+#################################################### BUILDINGS
+ 
+ arms_factory: "£crunch_mil_factory_texticon 軍需工場"
+ arms_factory_plural: "£crunch_mil_factory_texticon 軍需工場"
+ 
+ industrial_complex: "£crunch_civ_factory_texticon 民需工場"
+ industrial_complex_plural: "£crunch_civ_factory_texticon 民需工場"
+ 
+ dockyard: "£crunch_dockyard_texticon 海軍造船所"
+ dockyard_plural: "£crunch_dockyard_texticon 海軍造船所"
+ 
+ infrastructure: "£crunch_infrastructure_texticon インフラ"
+ infrastructure_plural: "£crunch_infrastructure_texticon インフラ"
+ 
+ air_base: "£crunch_airbase_texticon 空軍基地"
+ air_base_plural: "£crunch_airbase_texticon 空軍基地"
+ 
+ naval_base: "£crunch_naval_base_texticon 海軍基地"
+ naval_base_plural: "£crunch_naval_base_texticon 海軍基地"
+ 
+ synthetic_refinery: "£crunch_refinery_texticon 精製所"
+ synthetic_refinery_plural: "£crunch_refinery_texticon 精製所"
+ 
+ fuel_silo: "£crunch_silo_texticon 燃料貯蔵庫"
+ fuel_silo_plural: "£crunch_silo_texticon 燃料貯蔵庫"
+
+ rail_way: "£crunch_railways_texticon 鉄道"
+ 
+ EFFECT_ADD_EXTRA_STATE_SHARED_BUILDING_SLOTS: "$COUNT|G$ £crunch_buildingslot_texticon 建設スロットを追加"
+ EFFECT_REMOVE_EXTRA_STATE_SHARED_BUILDING_SLOTS: "$COUNT|R$ £crunch_buildingslot_texticon 建設スロットを削除"
+```

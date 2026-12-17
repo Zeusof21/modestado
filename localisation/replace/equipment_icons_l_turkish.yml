@@ -1,0 +1,115 @@
+﻿l_turkish:
+ infantry_equipment: "£crunch_infantry_equipment_texticon Piyade Teçhizatı"
+ infantry_equipment_short: "£crunch_infantry_equipment_texticon Piyade Teçh."
+
+ support_equipment_short: "£crunch_support_equipment_texticon Destek Teçh."
+ support_equipment: "£crunch_support_equipment_texticon Destek Teçhizatı"
+
+ artillery_equipment: "£crunch_artillery_texticon Topçu"
+ artillery_equipment_short: "£crunch_artillery_texticon Topçu"
+
+ rocket_artillery_equipment: "£crunch_rocketartillery_texticon Roket Topçusu"
+ rocket_artillery_equipment_short: "£crunch_rocketartillery_texticon Roket Topçusu"
+ 
+ super_heavy_artillery_equipment: "£crunch_superheavyartillery_texticon Süper Ağır Obüs"
+ super_heavy_artillery_equipment_short: "£crunch_superheavyartillery_texticon SA. Obüs"
+
+ self_propelled_super_heavy_artillery_equipment: "£crunch_selfpropelledsuperheavyartillery_texticon Kundağı Motorlu Süper Ağır Obüs"
+ self_propelled_super_heavy_artillery_equipment_short: "£crunch_selfpropelledsuperheavyartillery_texticon KM. SA. Obüs"
+
+ anti_air_equipment: "£crunch_antiair_texticon Uçaksavar"
+ anti_air_equipment_short: "£crunch_antiair_texticon Uçaksavar"
+ 
+ anti_tank_equipment: "£crunch_antitank_texticon Tanksavar"
+ anti_tank_equipment_short: "£crunch_antitank_texticon Tanksavar"
+ 
+ light_tank_flame_chassis: "£crunch_flametank_texticon Hafif Alev Tankı"
+ medium_tank_flame_chassis: "£crunch_flametank_texticon Orta Alev Tankı"
+ heavy_tank_flame_chassis: "£crunch_flametank_texticon Ağır Alev Tankı"
+ 
+ medium_tank_chassis: "£crunch_mediumtank_texticon Orta Tank"
+ light_tank_chassis: "£crunch_lighttank_texticon Hafif Tank"
+ heavy_tank_chassis: "£crunch_heavytank_texticon Ağır Tank"
+ modern_tank_chassis: "£crunch_moderntank_texticon Modern Tank"
+
+ medium_tank_destroyer_chassis: "£crunch_mediumtank_texticon Orta Tank Avcısı"
+ light_tank_destroyer_chassis: "£crunch_lighttank_texticon Hafif Tank Avcısı"
+ heavy_tank_destroyer_chassis: "£crunch_heavytank_texticon Ağır Tank Avcısı"
+ 
+ medium_tank_aa_chassis: "£crunch_mediumtank_texticon Orta Zırhlı Uçaksavar"
+ light_tank_aa_chassis: "£crunch_lighttank_texticon Hafif Zırhlı Uçaksavar"
+ heavy_tank_aa_chassis: "£crunch_heavytank_texticon Ağır Zırhlı Uçaksavar"
+ 
+ medium_tank_artillery_chassis: "£crunch_mediumtank_texticon Orta KMT"
+ light_tank_artillery_chassis: "£crunch_lighttank_texticon Hafif KMT"
+ heavy_tank_artillery_chassis: "£crunch_heavytank_texticon Ağır KMT"
+ 
+ 
+
+ armor: "£crunch_armortechnology_texticon Zırh Teknolojisi"
+ 
+ super_heavy_tank_chassis: "£crunch_superheavytank_texticon Süper Ağır Tank"
+ super_heavy_tank_destroyer_chassis: "£crunch_superheavytank_texticon Süper Ağır Tank Avcısı"
+ 
+ land_cruiser_chassis: "£crunch_superheavytank_texticon Kara Kruvazörü"
+ 
+ mio_cat_eq_all_heavy_tank: "Tüm £crunch_heavyarmortechnology_texticon Ağır Tank Teçhizatı"
+ mio_cat_eq_all_medium_tank: "Tüm £crunch_mediumarmortechnology_texticon Orta Tank Teçhizatı"
+ mio_cat_eq_all_light_tank: "Tüm £crunch_lightarmortechnology_texticon Hafif Tank Teçhizatı"
+ 
+
+ motorized_equipment: "£crunch_motorized_texticon Kamyon"
+
+ mechanized_equipment_short: "£crunch_mechanized_texticon Mekanize"
+ 
+ armored_car_equipment: "£crunch_armoredcar_texticon Zırhlı Araç"
+ 
+ amphibious_mechanized_equipment: "£crunch_amphibiousmech_texticon Amfibi Araçlar"
+ amphibious_mechanized_equipment_short: "£crunch_amphibiousmech_texticon Amfibi Araçlar"
+ 
+ amphibious_tank_chassis: "£crunch_amphibioustank_texticon Amfibi Tank"
+ amphibious_tank_equipment_short: "£crunch_amphibioustank_texticon Amfibi Tank"
+ 
+ light_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Hafif Amfibi Tanklar"
+ light_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon H. Amfibi Tanklar"
+ medium_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Orta Amfibi Tanklar"
+ medium_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon O. Amfibi Tanklar"
+ heavy_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Ağır Amfibi Tanklar"
+ heavy_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon A. Amfibi Tanklar"
+ 
+ land_cruiser_equipment: "Kara Kruvazörü"
+ land_cruiser_equipment_desc: "$land_cruiser_chassis_desc$"
+ land_cruiser_equipment_1: "Kara Kruvazörü"
+ land_cruiser_equipment_1_short: "Kara Kruvazörü"
+ 
+#################################################### BUILDINGS
+ 
+ arms_factory: "£crunch_mil_factory_texticon Askeri Fabrika"
+ arms_factory_plural: "£crunch_mil_factory_texticon Askeri Fabrikalar"
+ 
+ industrial_complex: "£crunch_civ_factory_texticon Sivil Fabrika"
+ industrial_complex_plural: "£crunch_civ_factory_texticon Sivil Fabrikalar"
+ 
+ dockyard: "£crunch_dockyard_texticon Tersane"
+ dockyard_plural: "£crunch_dockyard_texticon Tersaneler"
+ 
+ infrastructure: "£crunch_infrastructure_texticon Altyapı"
+ infrastructure_plural: "£crunch_infrastructure_texticon Altyapı"
+ 
+ air_base: "£crunch_airbase_texticon Hava Üssü"
+ air_base_plural: "£crunch_airbase_texticon Hava Üsleri"
+ 
+ naval_base: "£crunch_naval_base_texticon Deniz Üssü"
+ naval_base_plural: "£crunch_naval_base_texticon Deniz Üsleri"
+ 
+ synthetic_refinery: "£crunch_refinery_texticon Rafineri"
+ synthetic_refinery_plural: "£crunch_refinery_texticon Rafineriler"
+ 
+ fuel_silo: "£crunch_silo_texticon Yakıt Silosu"
+ fuel_silo_plural: "£crunch_silo_texticon Yakıt Siloları"
+
+ rail_way: "£crunch_railways_texticon Demiryolları"
+ 
+ EFFECT_ADD_EXTRA_STATE_SHARED_BUILDING_SLOTS: "$COUNT|G$ £crunch_buildingslot_texticon İnşaat Yuvası Ekle."
+ EFFECT_REMOVE_EXTRA_STATE_SHARED_BUILDING_SLOTS: "$COUNT|R$ £crunch_buildingslot_texticon İnşaat Yuvası Kaldır."
+```

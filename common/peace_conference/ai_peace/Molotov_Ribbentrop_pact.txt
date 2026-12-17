@@ -1,0 +1,524 @@
+# Soviet-German peace fix if an early peace conference occurs after the M-R pact made (and it is honored) but before Barbarossa
+
+peace_ai_desires = {
+    # Soviets wants to annex their claims and not set up puppets
+    sov_claims_take = {
+        peace_action_type = take_states
+        enable = {
+            tag = SOV
+            FROM = { tag = ROOT }
+            FROM.FROM.FROM = {
+                OR = {
+                	is_claimed_by = SOV
+                	is_core_of = SOV
+                }
+            }
+        }
+        ai_desire = 1250
+    }
+    sov_claims_nopuppet = {
+        peace_action_type = { puppet liberate force_government }
+        enable = {
+            tag = SOV
+            FROM = { tag = ROOT }
+            FROM.FROM.FROM = {
+                OR = {
+                	is_claimed_by = SOV
+                	is_core_of = SOV
+                }
+            }
+        }
+        ai_desire = -2000
+    }
+# Don't contest the german sphere
+	sov_mr_sweden = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	SWE = { has_war_with = GER }
+                	SWE = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+                		OR = {
+    				# state-specific, because shouldn't apply if Sweden goes for greater Sweden and has cores on Finland
+ 					state = 38
+ 					state = 124
+ 					state = 138
+ 					state = 139
+ 					state = 140
+ 					state = 141
+ 					state = 666
+ 					state = 913
+ 					state = 915
+ 					state = 916
+ 					state = 917
+ 					state = 918
+ 					state = 919
+ 				}
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_denmark = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	DEN = { has_war_with = GER }
+                	DEN = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = DEN
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_norway = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	NOR = { has_war_with = GER }
+                	NOR = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = NOR
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_island = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	ICE = { has_war_with = GER }
+                	ICE = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = ICE
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_yugoslavia = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	YUG = { has_war_with = GER }
+                	YUG = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = YUG
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_albania = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	ALB = { has_war_with = GER }
+                	ALB = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = ALB
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_greece = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	GRE = { has_war_with = GER }
+                	GRE = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = GRE
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_bulgaria = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	BUL = { has_war_with = GER }
+                	BUL = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = BUL
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_hungary = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	HUN = { has_war_with = GER }
+                	HUN = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = HUN
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_czechoslovakia = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	CZE = { has_war_with = GER }
+                	CZE = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = CZE
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_romania = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	ROM = { has_war_with = GER }
+                	ROM = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+                		OR = {
+    				# Romania, except Bessarabia and North Bukovina
+ 					state = 46
+ 					state = 76
+ 					state = 77
+ 					state = 79
+ 					state = 81
+ 					state = 82
+ 					state = 83
+ 					state = 84
+ 					state = 146
+ 					state = 147
+ 					state = 971
+ 				}
+			}
+		}
+		ai_desire = -250
+	}
+	sov_mr_poland = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				GER = { has_war_with = SOV }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	POL = { has_war_with = GER }
+                	POL = { has_war_with = SOV }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+                		OR = {
+    				# Western Poland
+ 					state = 10
+ 					state = 85
+ 					state = 86
+ 					state = 87
+ 					state = 88
+ 					state = 90
+ 					state = 92
+ 					state = 98
+ 					state = 762
+ 					state = 807
+ 				}
+			}
+		}
+		ai_desire = -250
+	}
+# Don't contest the soviet sphere
+	ger_mr_finland = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				SOV = { has_war_with = GER }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	FIN = { has_war_with = SOV }
+                	FIN = { has_war_with = GER }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+                		OR = {
+    				# state-specific, because shouldn't apply if Finland goes for greater Finland and has cores on Norway and Sweden
+ 					state = 111
+ 					state = 145
+ 					state = 146
+ 					state = 147
+ 					state = 148
+ 					state = 149
+ 					state = 150
+ 					state = 722
+ 					state = 926
+ 					state = 927
+ 					state = 928
+ 					state = 929
+ 					state = 930
+ 				}
+			}
+		}
+		ai_desire = -250
+	}
+	ger_mr_estonia = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				SOV = { has_war_with = GER }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	EST = { has_war_with = SOV }
+                	EST = { has_war_with = GER }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = EST
+			}
+		}
+		ai_desire = -250
+	}
+	ger_mr_latvia = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				SOV = { has_war_with = GER }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	LAT = { has_war_with = SOV }
+                	LAT = { has_war_with = GER }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				is_core_of = LAT
+			}
+		}
+		ai_desire = -250
+	}
+	ger_mr_lithuania = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				SOV = { has_war_with = GER }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	LIT = { has_war_with = SOV }
+                	LIT = { has_war_with = GER }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+				AND = {
+					is_core_of = LIT
+					NOT = {
+ 						state = 188 # Memelland is German
+					}
+				}
+			}
+		}
+		ai_desire = -250
+	}
+	ger_mr_poland = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				SOV = { has_war_with = GER }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	POL = { has_war_with = SOV }
+                	POL = { has_war_with = GER }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+                		OR = {
+    				# Eastern Poland
+ 					state = 89
+ 					state = 91
+ 					state = 93
+ 					state = 94
+ 					state = 95
+ 					state = 96
+ 					state = 97
+ 					state = 784
+ 				}
+			}
+		}
+		ai_desire = -250
+	}
+	ger_mr_romania = {
+		peace_action_type = { puppet take_states liberate force_government }
+		enable = {
+			NOT = {
+				SOV = { has_war_with = GER }
+				date > 1943.01.01
+				AND = {
+					has_global_flag = germany_capitulated
+					has_global_flag = germany_peaced_out
+				}
+			}
+			has_global_flag = sov_yes_pact
+                	ROM = { has_war_with = SOV }
+                	ROM = { has_war_with = GER }
+			ROOT = {
+				original_tag = SOV
+			}
+			FROM.FROM.FROM = {
+                		OR = {
+    				# Bessarabia and North Bukovina
+ 					state = 78
+ 					state = 80
+ 					state = 766
+ 				}
+			}
+		}
+		ai_desire = -250
+	}
+}

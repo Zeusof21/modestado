@@ -1,0 +1,1156 @@
+GER_fate_of_yugoslavia_cat = {
+	GER_establish_the_government_of_national_salvation = {
+		priority = 98
+
+		icon = ger_reichskommissariats
+
+		ai_will_do = {
+			base = 50
+		}
+
+		allowed = {
+			original_tag = GER
+		}
+
+		available = {
+			SER = {
+				exists = no
+			}
+			107 = {
+				is_controlled_by = GER
+			}
+		}
+
+		visible = {
+			GER = {
+				has_government = fascism
+			}
+			107 = {
+				is_controlled_by = GER
+			}
+			NOT = {
+				has_country_flag = GER_established_serbia
+			}
+		}
+
+		cost = 25
+
+		complete_effect = {
+			SER = {
+				transfer_state = 107
+				transfer_state = 108
+				transfer_state = 1125
+				transfer_state = 1126
+				remove_ideas = anti_german_military
+				set_politics = {
+					ruling_party = fascism
+					elections_allowed = no
+				}
+			}
+			IF = {
+				limit = {
+					has_dlc = "Together for Victory"
+				}
+				GER = {
+					set_autonomy = {
+					    target = SER
+					    autonomy_state = autonomy_reichskommissariat
+					    end_wars = no
+					    end_civil_wars = no
+					}
+				}
+			}
+			IF = {
+				limit = {
+					NOT = {
+						has_dlc = "Together for Victory"
+					}
+				}
+				GER = {
+					puppet = SER
+				}
+			}
+			SER = {
+				division_template = {
+				    name = "Serbian Chetniks"
+				    is_locked = yes
+				    division_names_group = GER_INF_01
+				    regiments = {
+				        mountaineers = { x = 0 y = 0 }
+				        mountaineers = { x = 0 y = 1 }
+				        mountaineers = { x = 0 y = 2 }
+				        mountaineers = { x = 1 y = 0 }
+				        mountaineers = { x = 1 y = 1 }
+				        mountaineers = { x = 1 y = 2 }
+				    }
+				}
+			}
+			107 = {
+				create_unit = {
+				    division = "name = \"First Serbian Chetnik Brigade\" division_template = \"Serbian Chetniks\" start_experience_factor = 0.5 start_equipment_factor = 1.0 start_manpower_factor = 1.0"
+				    owner = SER
+				}
+
+				create_unit = {
+				    division = "name = \"Second Serbian Chetnik Brigade\" division_template = \"Serbian Chetniks\" start_experience_factor = 0.5 start_equipment_factor = 1.0 start_manpower_factor = 1.0"
+				    owner = SER
+				}
+
+				create_unit = {
+				    division = "name = \"Third Serbian Chetnik Brigade\" division_template = \"Serbian Chetniks\" start_experience_factor = 0.5 start_equipment_factor = 1.0 start_manpower_factor = 1.0"
+				    owner = SER
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = GER_established_serbia
+			}
+		}
+	}
+	GER_establish_the_government_of_banat = {
+		priority = 97
+
+		icon = ger_reichskommissariats
+
+		ai_will_do = {
+			base = 99
+		}
+
+		allowed = {
+			original_tag = GER
+		}
+
+		available = {
+			OR = {
+				AND = {
+					764 = { is_controlled_by = ROOT }
+					OR = {
+						107 = { is_controlled_by = ROOT }
+						AND = {
+							107 = { is_controlled_by = SER }
+							SER = { is_puppet_of = ROOT }
+						}
+					}
+				}
+				AND = {
+					764 = { is_controlled_by = HUN }
+					HUN = { is_in_faction_with = ROOT }
+					OR = {
+						107 = { is_controlled_by = ROOT }
+						AND = {
+							107 = { is_controlled_by = SER }
+							SER = { is_puppet_of = ROOT }
+						}
+					}
+					NOT = {
+						AND = {
+							HUN = { has_country_flag = HUN_sent_banatian_demands } # Hungary demanded Banat
+							NOT = { YUG = { has_country_flag = HUN_refused_banatian_demands } } # And Yugoslavia didn't refuse - seems to me it sets the counry flag for YUG, though they surely intended for HUN
+						}
+					}
+				}
+				AND = {
+					764 = { is_controlled_by = ROM }
+					ROM = { is_in_faction_with = ROOT }
+					OR = {
+						107 = { is_controlled_by = ROOT }
+						AND = {
+							107 = { is_controlled_by = SER }
+							SER = { is_puppet_of = ROOT }
+						}
+					}
+				}
+			}
+		}
+
+		visible = {
+			OR = {
+				AND = {
+					has_war_with = YUG
+					YUG = {  has_capitulated = yes }
+				}
+				YUG = { exists = no }
+			}
+			GER = {
+				has_government = fascism
+			}
+			OR = {
+				AND = {
+					764 = { is_controlled_by = ROOT }
+					OR = {
+						107 = { is_controlled_by = ROOT }
+						AND = {
+							107 = { is_controlled_by = SER }
+							SER = { is_puppet_of = ROOT }
+						}
+					}
+				}
+				AND = {
+					764 = { is_controlled_by = HUN }
+					HUN = { is_in_faction_with = ROOT }
+					OR = {
+						107 = { is_controlled_by = ROOT }
+						AND = {
+							107 = { is_controlled_by = SER }
+							SER = { is_puppet_of = ROOT }
+						}
+					}
+					NOT = {
+						AND = {
+							HUN = { has_country_flag = HUN_sent_banatian_demands } # Hungary demanded Banat
+							NOT = { YUG = { has_country_flag = HUN_refused_banatian_demands } } # And Yugoslavia didn't refuse - seems to me it sets the counry flag for YUG, though they surely intended for HUN
+						}
+					}
+				}
+				AND = {
+					764 = { is_controlled_by = ROM }
+					ROM = { is_in_faction_with = ROOT }
+					OR = {
+						107 = { is_controlled_by = ROOT }
+						AND = {
+							107 = { is_controlled_by = SER }
+							SER = { is_puppet_of = ROOT }
+						}
+					}
+				}
+			}
+			NOT = {
+				has_country_flag = GER_established_banat
+			}
+		}
+
+		cost = 25
+
+		complete_effect = {
+			IF = {
+				limit = {
+					764 = { is_controlled_by = ROOT }
+				}
+				BNT = {
+					transfer_state = 764
+					set_politics = {
+						ruling_party = fascism
+						elections_allowed = no
+					}
+				}
+				IF = {
+					limit = {
+						has_dlc = "Together for Victory"
+					}
+					GER = {
+						set_autonomy = {
+							target = BNT
+					    		autonomy_state = autonomy_reichskommissariat
+					    		end_wars = no
+					    		end_civil_wars = no
+						}
+					}
+				}
+				IF = {
+					limit = {
+						NOT = {
+							has_dlc = "Together for Victory"
+						}
+					}
+					GER = {
+						puppet = BNT
+					}
+				}
+				hidden_effect = {
+					set_country_flag = GER_established_banat
+				}
+			}
+			IF = {
+				limit = {
+					764 = { is_controlled_by = HUN }
+				}
+				HUN = { country_event = { id = ger_banat.1 hours = 1 } }
+				hidden_effect = {
+					set_country_flag = GER_established_banat # even if they refuse, the flag should be set to stop Germany to make the demand again
+				}
+			}
+			IF = {
+				limit = {
+					764 = { is_controlled_by = ROM }
+				}
+				ROM = { country_event = { id = ger_banat.1 hours = 1 } }
+				hidden_effect = {
+					set_country_flag = GER_established_banat # even if they refuse, the flag should be set to stop Germany to make the demand again
+				}
+			}
+		}
+	}
+}
+
+# REICHSKOMMISARIATS+ 
+GER_reichskommissariats = {
+
+	GER_east_to_jap = {
+
+		icon = ger_reichskommissariats
+
+		priority = 95
+
+		visible = {
+			SOV = {
+				exists = no
+			}
+			OR = {
+				owns_state = 555
+				owns_state = 537
+				owns_state = 655
+				owns_state = 408
+				owns_state = 409
+				owns_state = 560
+				owns_state = 657
+				owns_state = 561
+				owns_state = 562
+				owns_state = 874
+				owns_state = 637
+				owns_state = 822
+				owns_state = 875
+				owns_state = 563
+				owns_state = 564
+				owns_state = 565
+				owns_state = 566
+				owns_state = 567
+				owns_state = 568
+				owns_state = 574
+				owns_state = 644
+				owns_state = 876
+				owns_state = 877
+				owns_state = 575
+				owns_state = 576
+				owns_state = 878
+				owns_state = 516
+				owns_state = 329
+				owns_state = 330
+				owns_state = 817
+				owns_state = 818
+				owns_state = 819
+				owns_state = 820
+				owns_state = 287
+				owns_state = 617
+				owns_state = 618
+				owns_state = 619
+				owns_state = 759
+				owns_state = 760
+			}
+		}
+
+		fire_only_once = yes
+
+		available = {
+			is_subject = no
+			NOT = { has_war_with = JAP }
+			OR = {
+				has_guaranteed = JAP # means the tripartite pact was signed
+				JAP = { is_in_faction_with = ROOT }
+			}
+			JAP = {
+                		NOT = { has_government = communism }
+                		NOT = { has_government = democratic }
+			}
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 555
+				state = 537
+				state = 655
+				state = 408
+				state = 409
+				state = 560
+				state = 657
+				state = 561
+				state = 562
+				state = 874
+				state = 637
+				state = 822
+				state = 875
+				state = 563
+				state = 564
+				state = 565
+				state = 566
+				state = 567
+				state = 568
+				state = 574
+				state = 644
+				state = 876
+				state = 877
+				state = 575
+				state = 576
+				state = 878
+				state = 516
+				state = 329
+				state = 330
+				state = 817
+				state = 818
+				state = 819
+				state = 820
+				state = 287
+				state = 617
+				state = 618
+				state = 619
+				state = 759
+				state = 760
+			}
+		}
+
+		cost = 10
+
+		ai_will_do = { base = 90 }
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			555 = {
+				IF = {
+					limit = {
+						OWNER = { original_tag = GER }
+					}
+				}
+				transfer_state_to = JAP add_compliance = 25
+			}
+
+			555 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 100 } }
+			537 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 100 } }
+			655 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 100 } }
+			408 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 50 } }
+			409 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 50 } }
+			560 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			657 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			561 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			562 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			874 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			637 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			822 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			875 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			563 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			564 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			565 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			566 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			567 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			568 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			574 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			644 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			876 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			877 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			575 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			576 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			878 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			516 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			329 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			330 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			817 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			818 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			819 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			820 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			287 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			617 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			618 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			619 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			759 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+			760 = { IF = { limit = { OWNER = { original_tag = GER } } transfer_state_to = JAP add_compliance = 25 } }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP = { country_event = { id = JAP_fix.1 hours = 0 } }
+		}
+	}
+
+	# Expand Ostland Eastwards
+	GER_expand_ostland_adminsitrative_area_east = {
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		priority = 95
+
+		fire_only_once = yes
+
+		visible = {
+			has_completed_focus = GER_uplift_the_rosenberg_office
+			RKO = {
+				exists = yes
+			}
+			NOT = {
+				has_country_flag = GER_expanded_eastwards_rko
+			}
+		}
+
+		available = {
+			is_subject = no
+			OR = {
+				has_completed_focus = GER_heed_von_neuraths_concerns
+				has_completed_focus = GER_reorganize_the_wehrmacht
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				195 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				207 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				208 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				209 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				210 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				241 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				242 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				243 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				263 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 195 # Leningrad
+				state = 207 # Vitebsk
+				state = 208
+				state = 209
+				state = 210
+				state = 241 # Gomel
+				state = 242
+				state = 243
+				state = 263
+			}
+		}
+
+		cost = 10
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				SOV = { has_capitulated = yes }
+			}
+			modifier = {
+				add = 20
+				SOV = { exists = no }
+			
+			}
+			modifier = {
+				add = 9
+				RKO = { exists = yes }
+			}
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = GER_rko_expanding_effect_tt
+				
+			hidden_effect = {
+				every_state = {
+					limit = {
+						GER_is_RKO_state_exp = yes
+						OR = {
+							is_owned_by = ROOT
+							owner = { is_subject_of = ROOT }
+						}
+					}
+					transfer_state_to = RKO
+					add_compliance = 20
+				}
+				every_state = {	
+					limit = {
+						GER_is_RKO_state_exp = yes
+						NOT = {
+							OR = {
+								is_owned_by = ROOT
+								any_country = {
+									is_subject_of = ROOT
+									owns_state = PREV
+								}
+							}
+						}
+					}
+					add_contested_owner = RKO
+					set_state_controller_to = RKO
+					add_claim_by = RKO
+					add_compliance = 20
+				}
+			}	
+
+			hidden_effect = {
+				set_country_flag = GER_expanded_eastwards_rko
+			}
+		}
+	}
+
+	# Expand the Ukraine Area Eastwards
+	GER_expand_ukraine_adminsitrative_area_east = {
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		priority = 95
+
+		fire_only_once = yes
+
+		visible = {
+			has_completed_focus = GER_uplift_the_rosenberg_office
+			RKU = {
+				exists = yes
+			}
+			NOT = {
+				has_country_flag = GER_expanded_eastwards_rku
+			}
+		}
+
+		available = {
+			is_subject = no
+			OR = {
+				has_completed_focus = GER_heed_von_neuraths_concerns
+				has_completed_focus = GER_reorganize_the_wehrmacht
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				193 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				217 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				218 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				220 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				221 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				222 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				224 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				225 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				227 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				228 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				239 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				240 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				245 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				257 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				258 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				260 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				265 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 193
+				state = 217 # Stalingrad
+				state = 218 # Rostov
+				state = 220
+				state = 221
+				state = 222
+				state = 224
+				state = 225
+				state = 227
+				state = 228
+				state = 239
+				state = 240
+				state = 245
+				state = 257
+				state = 258
+				state = 260
+				state = 265
+			}
+		}
+
+		cost = 10
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				SOV = { has_capitulated = yes }
+			}
+			modifier = {
+				add = 20
+				SOV = { exists = no }
+			
+			}
+			modifier = {
+				add = 9
+				RKU = { exists = yes }
+			}
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = GER_rku_eastern_expanding_effect_tt
+				
+			hidden_effect = {
+				every_state = {
+					limit = {
+						GER_is_RKU_state_exp = yes
+						OR = {
+							is_owned_by = ROOT
+							owner = { is_subject_of = ROOT }
+						}
+					}
+					transfer_state_to = RKU
+					add_compliance = 20
+				}
+				every_state = {	
+					limit = {
+						GER_is_RKU_state_exp = yes
+						NOT = {
+							OR = {
+								is_owned_by = ROOT
+								any_country = {
+									is_subject_of = ROOT
+									owns_state = PREV
+								}
+							}
+						}
+					}
+					add_contested_owner = RKU
+					set_state_controller_to = RKU
+					add_claim_by = RKU
+					add_compliance = 20
+				}
+			}	
+
+			hidden_effect = {
+				set_country_flag = GER_expanded_eastwards_rku
+			}
+		}
+	}
+
+	# What to do with Crimea
+	GER_the_fate_of_crimea = {
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		priority = 91
+
+		fire_only_once = yes
+
+		visible = {
+			has_completed_focus = GER_uplift_the_rosenberg_office
+			137 = { is_owned_by = ROOT }
+			NOT = { has_country_flag = GER_decided_on_crimea_status }
+		}
+
+		available = {
+			137 = { is_owned_by = ROOT }
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 137
+			}
+		}
+
+		cost = 15
+
+		ai_will_do = {
+			base = 25
+		}
+
+		complete_effect = {
+
+			country_event = {
+				id = fix_GER_reichskommissariats.1
+				hours = 0
+			}	
+
+			hidden_effect = {
+				set_country_flag = GER_decided_on_crimea_status
+			}
+			
+		}
+	}
+
+	# Expand the Kaukasus Area Southwards
+	GER_expand_kaukasien_adminsitrative_area_south = {
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		priority = 94
+
+		fire_only_once = yes
+
+		visible = {
+			has_completed_focus = GER_uplift_the_rosenberg_office
+			RKK = {
+				exists = yes
+			}
+			NOT = {
+				has_country_flag = GER_expanded_southwards_rkk
+			}
+		}
+
+		available = {
+			is_subject = no
+			OR = {
+				has_completed_focus = GER_heed_von_neuraths_concerns
+				has_completed_focus = GER_reorganize_the_wehrmacht
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				231 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				230 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				229 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				826 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 231
+				state = 230
+				state = 229
+				state = 826
+			}
+		}
+
+		cost = 10
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				SOV = { has_capitulated = yes }
+			}
+			modifier = {
+				add = 30
+				SOV = { exists = no }
+			
+			}
+			modifier = {
+				add = 9
+				RKU = { exists = yes }
+			}
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = GER_rkk_expanding_effect_tt
+
+			234 = {
+				clr_state_flag = GER_RK_capital_state_trasferred_RKK_flag
+				IF = {
+					limit = {
+						OWNER = {
+							NOT = {
+								original_tag = GER
+							}
+						}
+					}
+					OWNER = {
+						clr_country_flag = GER_RK_capital_state_trasferred_RKK_victim_flag
+						clr_country_flag = GER_reichskommissariats_puppet_flag
+					}
+				}
+				transfer_state_to = OWNER
+			}
+			231 = {
+				IF = {
+					limit = {
+						OWNER = {
+							NOT = {
+								original_tag = GER
+							}
+						}
+					}
+					OWNER = {
+						set_country_flag = GER_RK_capital_state_trasferred_RKK_victim_flag
+						set_country_flag = GER_reichskommissariats_puppet_flag
+					}
+				}
+				transfer_state_to = RKK
+				set_state_flag = GER_RK_capital_state_trasferred_RKK_flag
+				add_compliance = 25
+			}
+
+			RKK = { set_capital = { state = 231 } }
+
+			hidden_effect = {
+				every_state = {
+					limit = {
+						GER_is_RKK_state_exp = yes
+						OR = {
+							is_owned_by = ROOT
+							owner = { is_subject_of = ROOT }
+						}
+					}
+					transfer_state_to = RKK
+					add_compliance = 20
+				}
+				every_state = {	
+					limit = {
+						GER_is_RKK_state_exp = yes
+						NOT = {
+							OR = {
+								is_owned_by = ROOT
+								any_country = {
+									is_subject_of = ROOT
+									owns_state = PREV
+								}
+							}
+						}
+					}
+					add_contested_owner = RKK
+					set_state_controller_to = RKK
+					add_claim_by = RKK
+					add_compliance = 20
+				}
+			}	
+
+			hidden_effect = {
+				set_country_flag = GER_expanded_southwards_rkk
+			}
+		}
+	}
+
+	# Expand the Kaukasus Area in Turkey
+	GER_expand_kaukasien_adminsitrative_area_tur = {
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		priority = 93
+
+		fire_only_once = yes
+
+		visible = {
+			has_completed_focus = GER_uplift_the_rosenberg_office
+			RKK = {
+				exists = yes
+			}
+			NOT = {
+				has_country_flag = GER_expanded_tur_rkk
+			}
+		}
+
+		available = {
+			is_subject = no
+			OR = {
+				has_completed_focus = GER_heed_von_neuraths_concerns
+				has_completed_focus = GER_reorganize_the_wehrmacht
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				354 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				800 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 354
+				state = 800
+			}
+		}
+
+		cost = 10
+
+		ai_will_do = {
+			base = 9
+			modifier = {
+				add = 1
+				TUR = { has_capitulated = yes }
+			}
+			modifier = {
+				add = 20
+				TUR = { exists = no }
+			
+			}
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = GER_rkk_expanding_effect_tur_tt
+
+			hidden_effect = {
+				every_state = {
+					limit = {
+						GER_is_RKK_state_exp_tur = yes
+						OR = {
+							is_owned_by = ROOT
+							owner = { is_subject_of = ROOT }
+						}
+					}
+					transfer_state_to = RKK
+					add_compliance = 20
+				}
+				every_state = {	
+					limit = {
+						GER_is_RKK_state_exp_tur = yes
+						NOT = {
+							OR = {
+								is_owned_by = ROOT
+								any_country = {
+									is_subject_of = ROOT
+									owns_state = PREV
+								}
+							}
+						}
+					}
+					add_contested_owner = RKK
+					set_state_controller_to = RKK
+					add_claim_by = RKK
+					add_compliance = 20
+				}
+			}	
+
+			hidden_effect = {
+				set_country_flag = GER_expanded_tur_rkk
+			}
+		}
+	}
+
+	# Expand the Kaukasus Area in Persia
+	GER_expand_kaukasien_adminsitrative_area_per = {
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		priority = 93
+
+		fire_only_once = yes
+
+		visible = {
+			has_completed_focus = GER_uplift_the_rosenberg_office
+			RKK = {
+				exists = yes
+			}
+			NOT = {
+				has_country_flag = GER_expanded_per_rkk
+			}
+		}
+
+		available = {
+			is_subject = no
+			OR = {
+				has_completed_focus = GER_heed_von_neuraths_concerns
+				has_completed_focus = GER_reorganize_the_wehrmacht
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				419 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1000 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				420 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 419
+				state = 1000
+				state = 420
+			}
+		}
+
+		cost = 10
+
+		ai_will_do = {
+			base = 9
+			modifier = {
+				add = 1
+				PER = { has_capitulated = yes }
+			}
+			modifier = {
+				add = 20
+				PER = { exists = no }
+			
+			}
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = GER_rkk_expanding_effect_per_tt
+
+			hidden_effect = {
+				every_state = {
+					limit = {
+						GER_is_RKK_state_exp_per = yes
+						OR = {
+							is_owned_by = ROOT
+							owner = { is_subject_of = ROOT }
+						}
+					}
+					transfer_state_to = RKK
+					add_compliance = 20
+				}
+				every_state = {	
+					limit = {
+						GER_is_RKK_state_exp_per = yes
+						NOT = {
+							OR = {
+								is_owned_by = ROOT
+								any_country = {
+									is_subject_of = ROOT
+									owns_state = PREV
+								}
+							}
+						}
+					}
+					add_contested_owner = RKK
+					set_state_controller_to = RKK
+					add_claim_by = RKK
+					add_compliance = 20
+				}
+			}	
+
+			hidden_effect = {
+				set_country_flag = GER_expanded_per_rkk
+			}
+		}
+	}
+}

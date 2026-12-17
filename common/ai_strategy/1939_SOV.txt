@@ -1,0 +1,28 @@
+
+##### POLITICAL #####
+SOV_1939_dont_be_so_mean_stalin = {
+	allowed = {
+		has_start_date > 1939.01.01
+		tag = SOV
+	}
+	enable = {
+		NOT = { has_global_flag = improvedaimod_active }
+		has_completed_focus = SOV_secure_leningrad
+		country_exists = FIN
+		owns_state = 146
+		NOT = { owns_state = 147 }
+	}
+	abort = {
+		OR = {
+			has_war_with = FIN
+			owns_state = 147
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "FIN"
+		value = 50	#not too much
+	}
+	
+}

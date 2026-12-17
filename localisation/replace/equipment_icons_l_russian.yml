@@ -1,0 +1,114 @@
+﻿l_russian:
+ infantry_equipment: "£crunch_infantry_equipment_texticon Пехотное снаряжение"
+ infantry_equipment_short: "£crunch_infantry_equipment_texticon Пехотное снар."
+
+ support_equipment_short: "£crunch_support_equipment_texticon Оснащ. поддержки"
+ support_equipment: "£crunch_support_equipment_texticon Оснащение поддержки"
+
+ artillery_equipment: "£crunch_artillery_texticon Артиллерия"
+ artillery_equipment_short: "£crunch_artillery_texticon Артиллерия"
+
+ rocket_artillery_equipment: "£crunch_rocketartillery_texticon Реактивная артиллерия"
+ rocket_artillery_equipment_short: "£crunch_rocketartillery_texticon Реакт. арт."
+ 
+ super_heavy_artillery_equipment: "£crunch_superheavyartillery_texticon Сверхтяжёлая гаубица"
+ super_heavy_artillery_equipment_short: "£crunch_superheavyartillery_texticon СТ. гаубица"
+
+ self_propelled_super_heavy_artillery_equipment: "£crunch_selfpropelledsuperheavyartillery_texticon Самоходная сверхтяжёлая гаубица"
+ self_propelled_super_heavy_artillery_equipment_short: "£crunch_selfpropelledsuperheavyartillery_texticon САУ СТ. гаубица"
+
+ anti_air_equipment: "£crunch_antiair_texticon ПВО"
+ anti_air_equipment_short: "£crunch_antiair_texticon ПВО"
+ 
+ anti_tank_equipment: "£crunch_antitank_texticon Противотанковое"
+ anti_tank_equipment_short: "£crunch_antitank_texticon Противотанковое"
+ 
+ light_tank_flame_chassis: "£crunch_flametank_texticon Лёгкий огнемётный танк"
+ medium_tank_flame_chassis: "£crunch_flametank_texticon Средний огнемётный танк"
+ heavy_tank_flame_chassis: "£crunch_flametank_texticon Тяжёлый огнемётный танк"
+ 
+ medium_tank_chassis: "£crunch_mediumtank_texticon Средний танк"
+ light_tank_chassis: "£crunch_lighttank_texticon Лёгкий танк"
+ heavy_tank_chassis: "£crunch_heavytank_texticon Тяжёлый танк"
+ modern_tank_chassis: "£crunch_moderntank_texticon Современный танк"
+
+ medium_tank_destroyer_chassis: "£crunch_mediumtank_texticon Средний истребитель танков"
+ light_tank_destroyer_chassis: "£crunch_lighttank_texticon Лёгкий истребитель танков"
+ heavy_tank_destroyer_chassis: "£crunch_heavytank_texticon Тяжёлый истребитель танков"
+ 
+ medium_tank_aa_chassis: "£crunch_mediumtank_texticon Средняя бронетанковая ПВО"
+ light_tank_aa_chassis: "£crunch_lighttank_texticon Лёгкая бронетанковая ПВО"
+ heavy_tank_aa_chassis: "£crunch_heavytank_texticon Тяжёлая бронетанковая ПВО"
+ 
+ medium_tank_artillery_chassis: "£crunch_mediumtank_texticon Средняя самоходная артиллерия"
+ light_tank_artillery_chassis: "£crunch_lighttank_texticon Лёгкая самоходная артиллерия"
+ heavy_tank_artillery_chassis: "£crunch_heavytank_texticon Тяжёлая самоходная артиллерия"
+ 
+ 
+
+ armor: "£crunch_armortechnology_texticon Технология бронетехники"
+ 
+ super_heavy_tank_chassis: "£crunch_superheavytank_texticon Сверхтяжёлый танк"
+ super_heavy_tank_destroyer_chassis: "£crunch_superheavytank_texticon Сверхтяжёлый истребитель танков"
+ 
+ land_cruiser_chassis: "£crunch_superheavytank_texticon Наземный крейсер"
+ 
+ mio_cat_eq_all_heavy_tank: "Всё £crunch_heavyarmortechnology_texticon оснащение тяжёлых танков"
+ mio_cat_eq_all_medium_tank: "Всё £crunch_mediumarmortechnology_texticon оснащение средних танков"
+ mio_cat_eq_all_light_tank: "Всё £crunch_lightarmortechnology_texticon оснащение лёгких танков"
+ 
+
+ motorized_equipment: "£crunch_motorized_texticon Грузовик"
+
+ mechanized_equipment_short: "£crunch_mechanized_texticon Механизированное"
+ 
+ armored_car_equipment: "£crunch_armoredcar_texticon Бронеавтомобиль"
+ 
+ amphibious_mechanized_equipment: "£crunch_amphibiousmech_texticon Амтраки"
+ amphibious_mechanized_equipment_short: "£crunch_amphibiousmech_texticon Амтраки"
+ 
+ amphibious_tank_chassis: "£crunch_amphibioustank_texticon Плавающий танк"
+ amphibious_tank_equipment_short: "£crunch_amphibioustank_texticon Плавающий танк"
+ 
+ light_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Лёгкие плавающие танки"
+ light_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon Л. плавающие танки"
+ medium_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Средние плавающие танки"
+ medium_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon С. плавающие танки"
+ heavy_tank_amphibious_chassis: "£crunch_amphibioustank_texticon Тяжёлые плавающие танки"
+ heavy_tank_amphibious_chassis_short: "£crunch_amphibioustank_texticon Т. плавающие танки"
+ 
+ land_cruiser_equipment: "Наземный крейсер"
+ land_cruiser_equipment_desc: "$land_cruiser_chassis_desc$"
+ land_cruiser_equipment_1: "Наземный крейсер"
+ land_cruiser_equipment_1_short: "Наземный крейсер"
+ 
+#################################################### BUILDINGS
+ 
+ arms_factory: "£crunch_mil_factory_texticon Военный завод"
+ arms_factory_plural: "£crunch_mil_factory_texticon Военные заводы"
+ 
+ industrial_complex: "£crunch_civ_factory_texticon Гражданская фабрика"
+ industrial_complex_plural: "£crunch_civ_factory_texticon Гражданские фабрики"
+ 
+ dockyard: "£crunch_dockyard_texticon Верфь"
+ dockyard_plural: "£crunch_dockyard_texticon Верфи"
+ 
+ infrastructure: "£crunch_infrastructure_texticon Инфраструктура"
+ infrastructure_plural: "£crunch_infrastructure_texticon Инфраструктура"
+ 
+ air_base: "£crunch_airbase_texticon Авиабаза"
+ air_base_plural: "£crunch_airbase_texticon Авиабазы"
+ 
+ naval_base: "£crunch_naval_base_texticon Военно-морская база"
+ naval_base_plural: "£crunch_naval_base_texticon Военно-морские базы"
+ 
+ synthetic_refinery: "£crunch_refinery_texticon Нефтеперерабатывающий завод"
+ synthetic_refinery_plural: "£crunch_refinery_texticon Нефтеперерабатывающие заводы"
+ 
+ fuel_silo: "£crunch_silo_texticon Топливное хранилище"
+ fuel_silo_plural: "£crunch_silo_texticon Топливные хранилища"
+
+ rail_way: "£crunch_railways_texticon Железные дороги"
+ 
+ EFFECT_ADD_EXTRA_STATE_SHARED_BUILDING_SLOTS: "Добавить $COUNT|G$ £crunch_buildingslot_texticon ячеек для строительства."
+ EFFECT_REMOVE_EXTRA_STATE_SHARED_BUILDING_SLOTS: "Удалить $COUNT|R$ £crunch_buildingslot_texticon ячеек для строительства."

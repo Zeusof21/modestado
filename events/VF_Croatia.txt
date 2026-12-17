@@ -1,0 +1,29 @@
+add_namespace = croatia
+
+# Handing Medimurje to Hungary
+country_event = {
+	id = croatia.1
+	title = croatia.1.t
+	desc = croatia.1.d
+	picture = GFX_report_event_yugoslavian_split
+
+	fire_only_once = yes
+
+	trigger = {
+		TAG = CRO
+           	is_in_faction_with = HUN
+		1100 = { is_owned_by = ROOT }
+		NOT = {
+			date > 1943.01.01
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = croatia.1.a
+		HUN = { transfer_state = 1100 }
+	}
+}

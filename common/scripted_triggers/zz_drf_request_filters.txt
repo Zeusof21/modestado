@@ -1,0 +1,215 @@
+# These late-loaded helpers run in the diplomatic action initiator's country scope.
+# FROM is the recipient/target country.
+
+drf_military_access_request_allowed = {
+	NOT = {
+		AND = {
+			is_ai = yes
+			FROM = {
+				is_ai = no
+				has_country_flag = drf_block_military_access_requests
+			}
+		}
+	}
+}
+
+drf_docking_rights_request_allowed = {
+	NOT = {
+		AND = {
+			is_ai = yes
+			FROM = {
+				is_ai = no
+				has_country_flag = drf_block_docking_rights_requests
+			}
+		}
+	}
+}
+
+drf_air_base_access_request_allowed = {
+	NOT = {
+		AND = {
+			is_ai = yes
+			FROM = {
+				is_ai = no
+				has_country_flag = drf_block_air_base_access_requests
+			}
+		}
+	}
+}
+
+drf_non_aggression_pact_request_allowed = {
+	NOT = {
+		AND = {
+			is_ai = yes
+			FROM = {
+				is_ai = no
+				has_country_flag = drf_block_non_aggression_pact_requests
+			}
+		}
+	}
+}
+
+# Military access: retain the vanilla/RT56 allow_access game-rule checks and
+# add the recipient-controlled AI request filter.
+DIPLOMACY_MILACC_ENABLE_TRIGGER = {
+	drf_military_access_request_allowed = yes
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = FREE
+			}
+		}
+		always = yes
+	}
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = SAME_IDEOLOGY
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = RULE_ALLOW_MILITARY_ACCESS_SAME_IDEOLOGY_TT
+			has_government = FROM
+		}
+	}
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = BLOCKED
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = RULE_ALLOW_MILITARY_ACCESS_BLOCKED_TT
+			always = no
+		}
+	}
+}
+
+DIPLOMACY_OFFER_MILACC_ENABLE_TRIGGER = {
+	drf_military_access_request_allowed = yes
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = FREE
+			}
+		}
+		always = yes
+	}
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = SAME_IDEOLOGY
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = RULE_ALLOW_MILITARY_ACCESS_SAME_IDEOLOGY_TT
+			has_government = FROM
+		}
+	}
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = BLOCKED
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = RULE_ALLOW_MILITARY_ACCESS_BLOCKED_TT
+			always = no
+		}
+	}
+}
+
+# Docking rights: retain the same access game-rule behavior.
+DIPLOMACY_DOCKING_RIGHTS_ENABLE_TRIGGER = {
+	drf_docking_rights_request_allowed = yes
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = FREE
+			}
+		}
+		always = yes
+	}
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = SAME_IDEOLOGY
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = RULE_ALLOW_MILITARY_ACCESS_SAME_IDEOLOGY_TT
+			has_government = FROM
+		}
+	}
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = BLOCKED
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = RULE_ALLOW_MILITARY_ACCESS_BLOCKED_TT
+			always = no
+		}
+	}
+}
+
+DIPLOMACY_OFFER_DOCKING_RIGHTS_ENABLE_TRIGGER = {
+	drf_docking_rights_request_allowed = yes
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = FREE
+			}
+		}
+		always = yes
+	}
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = SAME_IDEOLOGY
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = RULE_ALLOW_MILITARY_ACCESS_SAME_IDEOLOGY_TT
+			has_government = FROM
+		}
+	}
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_access
+				option = BLOCKED
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = RULE_ALLOW_MILITARY_ACCESS_BLOCKED_TT
+			always = no
+		}
+	}
+}
+
+# These hooks are not defined by vanilla/RT56, but are native diplomatic
+# action enable hooks used by the engine. Base hard-coded legality still applies.
+DIPLOMACY_AIR_BASE_ACCESS_ENABLE_TRIGGER = {
+	drf_air_base_access_request_allowed = yes
+}
+
+DIPLOMACY_OFFER_AIR_BASE_ACCESS_ENABLE_TRIGGER = {
+	drf_air_base_access_request_allowed = yes
+}
+
+DIPLOMACY_NONAGGRESSIONPACT_ENABLE_TRIGGER = {
+	drf_non_aggression_pact_request_allowed = yes
+}

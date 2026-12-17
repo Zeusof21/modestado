@@ -1,0 +1,109 @@
+﻿add_namespace = fix_south_africa
+country_event = {
+	id = fix_south_africa.1
+	title = fix_south_africa.1.t	# Freedom for BST
+	desc = fix_south_africa.1.d
+	picture = GFX_report_event_african_soldiers
+	
+	is_triggered_only = yes
+	
+	option = { #puppet new state
+		name = tfv_south_africa.64.a
+		ai_chance = {
+			base = 100
+		}
+		BST = { 
+			if = {
+				limit = { 
+					SAF = { 
+						controls_state = 1092
+					} 
+				}
+				transfer_state = 1092
+			}
+		}
+		SAF = { puppet = BST }
+	}
+
+	option = { #full freedom
+		name = tfv_south_africa.64.b
+		ai_chance = {
+			base = 0
+		}
+		BST = {
+			if = {
+				limit = {
+					SAF = {
+						controls_state = 1092
+					}
+				}
+				transfer_state = 1092
+			}
+			hidden_effect = {
+				set_politics = {
+					ruling_party = communism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = communism
+					popularity = 0.75
+				}
+			}
+		}			
+		SAF = { add_to_faction = BST }		
+	}
+}
+country_event = {
+	id = fix_south_africa.2
+	title = fix_south_africa.2.t	# Freedom for SWA
+	desc = fix_south_africa.2.d
+	picture = GFX_report_event_african_soldiers
+	
+	is_triggered_only = yes
+	
+	option = { #puppet new state
+		name = tfv_south_africa.64.a
+		ai_chance = {
+			base = 100
+		}
+		SWA = { 
+			if = {
+				limit = { 
+					SAF = { 
+						controls_state = 1093
+					} 
+				}
+				transfer_state = 1093
+			}
+		}
+		SAF = { puppet = SWA }
+	}
+
+	option = { #full freedom
+		name = tfv_south_africa.64.b
+		ai_chance = {
+			base = 0
+		}
+		SWA = {
+			if = {
+				limit = {
+					SAF = {
+						controls_state = 1093
+					}
+				}
+				transfer_state = 1093
+			}
+			hidden_effect = {
+				set_politics = {
+					ruling_party = communism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = communism
+					popularity = 0.75
+				}
+			}
+		}			
+		SAF = { add_to_faction = SWA }		
+	}
+}

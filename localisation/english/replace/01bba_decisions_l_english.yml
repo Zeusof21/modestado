@@ -1,0 +1,2 @@
+﻿l_english:
+ SWI_promoting_to_president_TT: "\n§Y[PREV.GetName]§! Will be removed as a political advisor and elected as President of [SWI.GetNameDef]. Once a new president is elected in a year, §R[?SWI.temp_character_president.GetSheHe] will not be available as a Political Advisor or Confederation President again.§!"

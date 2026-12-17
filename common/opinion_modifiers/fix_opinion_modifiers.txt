@@ -1,0 +1,10 @@
+opinion_modifiers = {
+	
+	fix_traitor = {
+		value = -50
+	}
+
+	partitioned_soviets_together = {
+		value = 25
+	}
+}
