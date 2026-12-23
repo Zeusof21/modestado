@@ -1,0 +1,2 @@
+NDefines.NTechnology.MAX_TECH_SHARING_BONUS = 1.0
+NDefines.NTechnology.BASE_YEAR_AHEAD_PENALTY_FACTOR = 1.7

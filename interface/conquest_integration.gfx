@@ -1,6 +1,0 @@
-spriteTypes = {
-	spriteType = {
-		name = "GFX_idea_ci_seized_industry"
-		texturefile = "gfx/interface/ideas/ci_seized_industry.dds"
-	}
-}

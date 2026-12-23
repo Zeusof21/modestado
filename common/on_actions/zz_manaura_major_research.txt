@@ -1,0 +1,28 @@
+# Manaura: +1 research slot for every major power (once per country)
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				limit = {
+					is_major = yes
+					NOT = { has_country_flag = manaura_major_research_slot }
+				}
+				add_research_slot = 1
+				set_country_flag = manaura_major_research_slot
+			}
+		}
+	}
+	# countries that become major later in the game also get it
+	on_monthly = {
+		effect = {
+			if = {
+				limit = {
+					is_major = yes
+					NOT = { has_country_flag = manaura_major_research_slot }
+				}
+				add_research_slot = 1
+				set_country_flag = manaura_major_research_slot
+			}
+		}
+	}
+}
