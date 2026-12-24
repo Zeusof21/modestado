@@ -220,7 +220,6 @@
  ship_hull_submarine: "$EQUIPMENT_SUBMARINE$"
  ship_hull_cruiser_submarine: "£submarine_ship_equipment_texticon  Croiseur sous-marin"
  ship_hull_midget_submarine: "£submarine_ship_equipment_texticon  Sous-marin de poche"
- ship_hull_fleet_submarine: "£submarine_ship_equipment_texticon  Sous-marin de flotte"
  ship_hull_nuclear_submarine: "£submarine_ship_equipment_texticon  Sous-marin nucléaire"
  ship_hull_carrier_submarine: "£carrier_equipment_texticon  Porte-avions sous-marin"
  fleet_submarines: "£submarine_ship_equipment_texticon  Sous-marin de flotte"

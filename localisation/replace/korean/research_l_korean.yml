@@ -12,7 +12,6 @@
  synth_resources: "£synthetic_resources_texticon  합성 자원"
  cat_production: "£production_category_texticon  생산"
  
- industry_research: "£industry_research_texticon  산업 연구 속도"
  construction_tech_research: "£construction_research_texticon  건설 기술 연구 속도"
  excavation_tech_research: "£excavation_research_texticon  채굴 기술 연구 속도"
  cat_production_research: "£production_research_texticon  생산 기술 연구 속도"
@@ -40,9 +39,6 @@
  cas_bomber_research: "£air_research_texticon  근접항공지원기 연구 속도"
  tactical_bomber_research: "£air_research_texticon  전술폭격기 연구 속도"
  actical_bomber_research: "£air_research_texticon  Tactical Bomber Research Speed"
- sp_air_intercontinental_bomber_speed_factor: "£air_research_texticon  대륙간 폭격기 연구 속도"
- sp_air_mothership_aircraft_speed_factor: "£air_research_texticon  공중항모 연구 속도"
- sp_air_parasite_aircraft_speed_factor: "£air_research_texticon  기생항공기 연구 속도"
  
  ship_modules_tech_research: "£navy_research_texticon  선박 부품 연구 속도"
  dd_tech_research: "£navy_research_texticon  구축함 연구 속도"
@@ -52,7 +48,6 @@
  ca_tech_research: "£navy_research_texticon  중순양함 연구 속도"
  cv_tech_research: "£navy_research_texticon  항공모함 연구 속도"
  naval_minelaying_research: "£navy_research_texticon  기뢰 부설 연구"
- sp_naval_fleet_submarine_speed_factor: "£navy_research_texticon  함대 잠수함 연구 속도"
  
  nuclear_research: "£nuclear_research_texticon  핵 연구 속도"
  sp_commercial_nuclear_reactor_speed_factor: "£nuclear_research_texticon  민간 원자로 연구 속도"
@@ -60,8 +55,6 @@
  sp_nuclear_engines_speed_factor: "£nuclear_research_texticon  원자력 엔진 연구 속도"
  sp_nuclear_reactor_speed_factor: "£nuclear_research_texticon  원자로 연구 속도"
  sp_nuclear_warheads_speed_factor: "£nuclear_research_texticon  핵탄두 연구 속도"
- sp_naval_nuclear_missile_submarine_speed_factor: "£navy_research_texticon  핵미사일 잠수함 연구 속도"
- sp_naval_nuclear_submarine_speed_factor: "£navy_research_texticon  원자력 잠수함 연구 속도"
  sp_thermo_nuclear_bomb_speed_factor: "£nuclear_research_texticon  열핵폭탄 연구 속도"
   
  sp_air_helicopter_speed_factor: "£air_research_texticon  헬리콥터 연구 속도"

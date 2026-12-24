@@ -1,0 +1,20 @@
+﻿
+units = {
+
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Manchukuo Imperial Navy"			
+		naval_base = 11764
+		task_force = {			
+			name = "Sungari Fleet"			
+			location = 11764
+			ship = { name = "Hai Wei" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = MAN version_name = "Momo Class" } } }
+		}				
+	}
+} 
+
+
+
+#########################
+## STARTING PRODUCTION ##
+#########################

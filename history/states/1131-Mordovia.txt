@@ -1,0 +1,24 @@
+
+state={
+	id=1131
+	name="STATE_1131"
+	manpower = 776800
+
+	state_category = rural
+
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = IDU
+		add_core_of = MRD
+		victory_points = { 345 1 }
+		buildings = { infrastructure = 2 }
+	}
+
+	provinces={
+		345 376 3197 6343 9276 9344 9407 11262 11324 11394 
+	}
+	buildings_max_level_factor=1.000
+
+	local_supplies=0.0 
+}

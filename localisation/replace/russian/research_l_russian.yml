@@ -12,7 +12,6 @@
  synth_resources: "£synthetic_resources_texticon  Синтетические ресурсы"
  cat_production: "£production_category_texticon  Производство"
  
- industry_research: "£industry_research_texticon  Темпы исследований в промышленности"
  construction_tech_research: "£construction_research_texticon  Темпы исследований в технологии строительства"
  excavation_tech_research: "£excavation_research_texticon  Темпы исследований раскопок"
  cat_production_research: "£production_research_texticon  Темпы исследований в технологии производства"
@@ -40,9 +39,6 @@
  cas_bomber_research: "£air_research_texticon  Темпы исследований штурмовиков"
  tactical_bomber_research: "£air_research_texticon  Темпы исследований тактических бомбардировщиков"
  actical_bomber_research: "£air_research_texticon  Tactical Bomber Research Speed"
- sp_air_intercontinental_bomber_speed_factor: "£air_research_texticon  Темпы исследований межконтинентальных бомбардировщиков"
- sp_air_mothership_aircraft_speed_factor: "£air_research_texticon  Темпы исследований самолетов-маток"
- sp_air_parasite_aircraft_speed_factor: "£air_research_texticon  Темпы исследований самолетов-«паразитов»"
  
  ship_modules_tech_research: "£navy_research_texticon  Темпы исследований корабельных модулей"
  dd_tech_research: "£navy_research_texticon  Темпы исследований эсминцев"
@@ -52,7 +48,6 @@
  ca_tech_research: "£navy_research_texticon  Темпы исследований тяжелых крейсеров"
  cv_tech_research: "£navy_research_texticon  Темпы исследований авианосцев"
  naval_minelaying_research: "£navy_research_texticon  Исследование постановки мин"
- sp_naval_fleet_submarine_speed_factor: "£navy_research_texticon  Темпы исследований эскадренных подводных лодок"
  
  nuclear_research: "£nuclear_research_texticon  Темпы ядерных исследований"
  sp_commercial_nuclear_reactor_speed_factor: "£nuclear_research_texticon  Темпы исследований коммерческих ядерных реакторов"
@@ -60,8 +55,6 @@
  sp_nuclear_engines_speed_factor: "£nuclear_research_texticon  Темпы исследований ядерных двигателей"
  sp_nuclear_reactor_speed_factor: "£nuclear_research_texticon  Темпы исследований ядерных реакторов"
  sp_nuclear_warheads_speed_factor: "£nuclear_research_texticon  Темпы исследований ядерных боеголовок"
- sp_naval_nuclear_missile_submarine_speed_factor: "£navy_research_texticon  Темпы исследований подлодок с ядерными ракетами"
- sp_naval_nuclear_submarine_speed_factor: "£navy_research_texticon  Темпы исследований атомных подводных лодок"
  sp_thermo_nuclear_bomb_speed_factor: "£nuclear_research_texticon  Темпы исследований термоядерных бомб"
   
  sp_air_helicopter_speed_factor: "£air_research_texticon  Темпы исследований вертолетов"

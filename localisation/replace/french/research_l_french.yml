@@ -12,7 +12,6 @@
  synth_resources: "£synthetic_resources_texticon  Ressources synthétiques"
  cat_production: "£production_category_texticon  Production"
  
- industry_research: "£industry_research_texticon  Vit. de recherche industrielle "
  construction_tech_research: "£construction_research_texticon  Vit. de rech. sur les techno. de construction"
  excavation_tech_research: "£excavation_research_texticon  Vit. de rech. sur les techno. d'excavation"
  cat_production_research: "£production_research_texticon  Vit. de rech. sur les techno. de production"
@@ -40,9 +39,6 @@
  cas_bomber_research: "£air_research_texticon  Vit. de recherche sur l'AAR "
  tactical_bomber_research: "£air_research_texticon  Vit. de recherche sur les bomb. tactiques "
  actical_bomber_research: "£air_research_texticon  Tactical Bomber Research Speed"
- sp_air_intercontinental_bomber_speed_factor: "£air_research_texticon  Vit. de recherche sur les bombardiers intercontinentaux"
- sp_air_mothership_aircraft_speed_factor: "£air_research_texticon  Vit. de recherche sur les vaisseaux mères"
- sp_air_parasite_aircraft_speed_factor: "£air_research_texticon  Vit. de recherche sur les aéronefs parasites"
  
  ship_modules_tech_research: "£navy_research_texticon  Vit. de rech. sur les composants des navires "
  dd_tech_research: "£navy_research_texticon  Vit. de rech. sur les destroyers "
@@ -52,7 +48,6 @@
  ca_tech_research: "£navy_research_texticon  Vit. de rech. sur les croiseurs lourds "
  cv_tech_research: "£navy_research_texticon  Vit. de rech. sur les porte-avions "
  naval_minelaying_research: "£navy_research_texticon  Détection de mines"
- sp_naval_fleet_submarine_speed_factor: "£navy_research_texticon  Vit. de recherche sur les sous-marins de flotte"
  
  nuclear_research: "£nuclear_research_texticon  Vit. de recherche nucléaire "
  sp_commercial_nuclear_reactor_speed_factor: "£nuclear_research_texticon  Vit. de recherche sur les réacteurs nucléaires commerciaux"
@@ -60,8 +55,6 @@
  sp_nuclear_engines_speed_factor: "£nuclear_research_texticon  Vit. de recherche sur les moteurs nucléaires"
  sp_nuclear_reactor_speed_factor: "£nuclear_research_texticon  Vit. de recherche sur les réacteurs nucléaires"
  sp_nuclear_warheads_speed_factor: "£nuclear_research_texticon  Vit. de recherche sur les ogives nucléaires"
- sp_naval_nuclear_missile_submarine_speed_factor: "£navy_research_texticon  Vit. de recherche sur les sous-marins lance-missiles nucléaires"
- sp_naval_nuclear_submarine_speed_factor: "£navy_research_texticon  Vit. de recherche sur les sous-marins nucléaires"
  sp_thermo_nuclear_bomb_speed_factor: "£nuclear_research_texticon  Vit. de recherche sur les bombes thermonucléaires"
   
  sp_air_helicopter_speed_factor: "£air_research_texticon  Vit. de recherche sur les hélicoptères"

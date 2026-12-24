@@ -53,7 +53,6 @@
  SOV_an_adaptable_army_ns_tt: "$SOV_modify_the_red_army_ns_intro$ \n£winter_attrition_modifier_texticon  冬季损耗：§G-10.0%§! \n£heat_attrition_modifier_texticon  炎热损耗：§G-10.0%§! \n£cold_acclimatization_modifier_texticon  寒冷适应度增长率：§G+15.0%§! \n£hot_acclimatization_modifier_texticon  炎热适应度增长率：§G+15.0%§! \n£terrain_experience_modifier_texticon  地形特征经验增益：§G+15.0%§! \n\n"
  SOV_organization_of_the_partisans_ns_tt: "$SOV_modify_the_red_army_ns_intro$ \n£operative_slot_modifier_texticon  特工位：§G+1§!\n\n"
  SOV_barrier_troops_ns_tt: "$SOV_modify_the_red_army_ns_intro$ \n£recovery_rate_modifier_texticon  陆军组织度恢复：§G+10.00%§!\n\n"
- SOV_experts_in_camouflage_ns_tt: "$SOV_modify_the_red_army_ns_intro$ \n£entrenchment_speed_modifier_texticon  堑壕速度：§G+5.0%§!\n£entrenchment_modifier_texticon  堑壕上限：§G+5.0§!\n£anti_air_attack_modifier_texticon  承受密接支援伤害减免：§G+5.0%§!\n\n"
  SOV_keep_commissars_organization_ns_tt: "$SOV_modify_the_red_army_ns_intro$ \n£organization_modifier_texticon  陆军师组织度：§G+5.0%§!\n£recovery_rate_modifier_texticon  陆军师组织度恢复率：§R-10.0%§!\n£command_power_modifier_texticon  最大指挥点数提高：§G+50§!\n\n"
  SOV_swap_to_political_advisors_ns_tt: "$SOV_modify_the_red_army_ns_intro$ \n£organization_modifier_texticon  陆军师组织度：§R-5.0%§!\n£recovery_rate_modifier_texticon  陆军师组织度恢复率：§G+10.0%§!\n£command_power_modifier_texticon  每日指挥点数增长乘数：§G+10%§!\n\n"
  SOV_the_glory_of_the_red_army_ns_tt: "$SOV_modify_the_red_army_ns_intro$ \n£special_forces_unit_cap_texticon  特种部队容量上限乘数：§G+10.0%§!\n£land_doctrine_cost_modifier_texticon  陆军学说花费：§G-10.00%§!\n\n"

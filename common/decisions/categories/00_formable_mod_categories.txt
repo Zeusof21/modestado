@@ -1,8 +1,9 @@
 formable_nations_mod_category = {
 	icon = formable_nations_abyssinia
 	priority = 5
-	
-	formable_abyssinia_category = {
+}
+
+formable_abyssinia_category = {
 	visible = {
 		NOT = { has_global_flag = rt56rp_formables_disabled_gflag }
 		has_country_flag = display_formable_requirements_cflag
@@ -84,4 +85,3 @@ formable_nations_mod_category = {
             }
        }
    }
-}

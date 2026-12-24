@@ -12,7 +12,6 @@
  synth_resources: "£synthetic_resources_texticon  Synthetic Resources"
  cat_production: "£production_category_texticon  Production"
  
- industry_research: "£industry_research_texticon  Industrial Research Speed"
  construction_tech_research: "£construction_research_texticon  Construction Technology Research Speed"
  excavation_tech_research: "£excavation_research_texticon  Excavation Technology Research Speed"
  cat_production_research: "£production_research_texticon  Production Technology Research Speed"
@@ -40,9 +39,6 @@
  cas_bomber_research: "£air_research_texticon  CAS Research Speed"
  tactical_bomber_research: "£air_research_texticon  Tactical Bomber Research Speed"
  actical_bomber_research: "£air_research_texticon  Tactical Bomber Research Speed"
- sp_air_intercontinental_bomber_speed_factor: "£air_research_texticon  Intercontinental Bomber Research Speed"
- sp_air_mothership_aircraft_speed_factor: "£air_research_texticon  Mothership Aircraft Research Speed"
- sp_air_parasite_aircraft_speed_factor: "£air_research_texticon  Parasite Aircraft Research Speed"
  
  ship_modules_tech_research: "£navy_research_texticon  Ship Modules Research Speed"
  dd_tech_research: "£navy_research_texticon  Destroyer Research Speed"
@@ -52,7 +48,6 @@
  ca_tech_research: "£navy_research_texticon  Heavy Cruiser Research Speed"
  cv_tech_research: "£navy_research_texticon  Aircraft Carrier Research Speed"
  naval_minelaying_research: "£navy_research_texticon  Minelaying Research"
- sp_naval_fleet_submarine_speed_factor: "£research_speed_texticon  Fleet Submarine Research Speed"
  
  nuclear_research: "£nuclear_research_texticon  Nuclear Research Speed"
   sp_commercial_nuclear_reactor_speed_factor: "£nuclear_research_texticon  Commercial Nuclear Reactor Research Speed"
@@ -60,8 +55,6 @@
   sp_nuclear_engines_speed_factor: "£nuclear_research_texticon  Nuclear Engines Research Speed"
   sp_nuclear_reactor_speed_factor: "£nuclear_research_texticon  Nuclear Reactor Research Speed"
   sp_nuclear_warheads_speed_factor: "£nuclear_research_texticon  Nuclear Warheads Research Speed"
-  sp_naval_nuclear_missile_submarine_speed_factor: "£nuclear_research_texticon  Nuclear Missile Submarine Research Speed"
-  sp_naval_nuclear_submarine_speed_factor: "£nuclear_research_texticon  Nuclear Submarine Research Speed"
   sp_thermo_nuclear_bomb_speed_factor: "£nuclear_research_texticon  Thermo Nuclear Bomb Research Speed"
   
  sp_air_helicopter_speed_factor: "£air_research_texticon  Helicopter Research Speed"

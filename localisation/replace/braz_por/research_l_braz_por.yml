@@ -12,7 +12,6 @@
  synth_resources: "£synthetic_resources_texticon  Recursos sintéticos"
  cat_production: "£production_category_texticon  Produção"
  
- industry_research: "£industry_research_texticon  Velocidade de pesquisa industrial"
  construction_tech_research: "£construction_research_texticon  Velocidade de pesquisa de tecnologia de construção"
  excavation_tech_research: "£excavation_research_texticon  Velocidade de pesquisa para tecnologia de escavação"
  cat_production_research: "£production_research_texticon  Velocidade de pesquisa de tecnologia de produção"
@@ -40,9 +39,6 @@
  cas_bomber_research: "£air_research_texticon  Velocidade de pesquisa CAS"
  tactical_bomber_research: "£air_research_texticon  Velocidade de pesquisa de bombardeiro tático"
  actical_bomber_research: "£air_research_texticon  Tactical Bomber Research Speed"
- sp_air_intercontinental_bomber_speed_factor: "£air_research_texticon  Velocidade de pesquisa de bombardeiro intercontinental"
- sp_air_mothership_aircraft_speed_factor: "£air_research_texticon  Velocidade de pesquisa de nave mãe"
- sp_air_parasite_aircraft_speed_factor: "£air_research_texticon  Velocidade de pesquisa de aeronave parasita"
  
  ship_modules_tech_research: "£navy_research_texticon  Velocidade de pesquisa de módulos para navios"
  dd_tech_research: "£navy_research_texticon  Velocidade de pesquisa de contratorpedeiro"
@@ -52,7 +48,6 @@
  ca_tech_research: "£navy_research_texticon  Velocidade de pesquisa de cruzeiros pesados"
  cv_tech_research: "£navy_research_texticon  Velocidade de pesquisa de porta-aviões"
  naval_minelaying_research: "£navy_research_texticon  Pesquisa de minagem"
- sp_naval_fleet_submarine_speed_factor: "£navy_research_texticon  Velocidade de pesquisa de submarino de frota"
  
  nuclear_research: "£nuclear_research_texticon  Velocidade de pesquisa nuclear"
  sp_commercial_nuclear_reactor_speed_factor: "£nuclear_research_texticon  Velocidade de pesquisa de reator nuclear comercial"
@@ -60,8 +55,6 @@
  sp_nuclear_engines_speed_factor: "£nuclear_research_texticon  Velocidade de pesquisa de motor nuclear"
  sp_nuclear_reactor_speed_factor: "£nuclear_research_texticon  Velocidade de pesquisa de reator nuclear"
  sp_nuclear_warheads_speed_factor: "£nuclear_research_texticon  Velocidade de pesquisa de ogiva nuclear"
- sp_naval_nuclear_missile_submarine_speed_factor: "£navy_research_texticon  Velocidade de pesquisa de submarino de mísseis nucleares"
- sp_naval_nuclear_submarine_speed_factor: "£navy_research_texticon  Velocidade de pesquisa de submarino nuclear"
  sp_thermo_nuclear_bomb_speed_factor: "£nuclear_research_texticon  Velocidade de pesquisa de bomba termonuclear"
   
  sp_air_helicopter_speed_factor: "£air_research_texticon  Velocidade de pesquisa de helicóptero"

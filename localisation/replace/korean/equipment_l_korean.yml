@@ -220,7 +220,6 @@
  ship_hull_submarine: "$EQUIPMENT_SUBMARINE$"
  ship_hull_cruiser_submarine: "£submarine_ship_equipment_texticon  순양잠수함"
  ship_hull_midget_submarine: "£submarine_ship_equipment_texticon  잠수정"
- ship_hull_fleet_submarine: "£submarine_ship_equipment_texticon  함대 잠수함"
  ship_hull_nuclear_submarine: "£submarine_ship_equipment_texticon  원자력 잠수함"
  ship_hull_carrier_submarine: "£carrier_equipment_texticon  잠수함 항공모함"
  fleet_submarines: "£submarine_ship_equipment_texticon  함대 잠수함"

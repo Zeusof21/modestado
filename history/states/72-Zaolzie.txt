@@ -1,0 +1,35 @@
+state={
+	id=72
+	name="STATE_72"
+	manpower = 152000
+	
+	resources = {
+		coal = 7 # initial distribution / 60 total
+	}
+
+	state_category = rural
+	
+	history={
+		owner = CZE
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		add_core_of = CZE
+		add_core_of = SIL
+		add_core_of = MRV
+
+		1939.3.14 = {
+			owner = POL
+			controller = POL
+			remove_claim_by = POL
+			add_core_of = POL
+		}
+	}
+
+	provinces={
+		9551 9567 
+	}
+
+	local_supplies=1.0 
+}

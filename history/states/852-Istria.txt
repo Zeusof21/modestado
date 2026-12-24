@@ -1,0 +1,33 @@
+
+state={
+	id=852
+	name="STATE_852" # Istria
+	manpower=114533
+
+	state_category = town 
+
+	resources = {
+		coal = 2 #initial distribution
+	}
+
+	history={
+		owner = ITA
+		add_core_of = ITA
+		add_core_of = YUG
+		add_core_of = CRO
+		add_core_of = LBV
+		victory_points = { 11735 1 } #Pola
+		buildings = {
+			infrastructure = 3
+			11735 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		11735
+	}
+
+	local_supplies = 0.0 
+}

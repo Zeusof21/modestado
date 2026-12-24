@@ -220,7 +220,6 @@
  ship_hull_submarine: "$EQUIPMENT_SUBMARINE$"
  ship_hull_cruiser_submarine: "£submarine_ship_equipment_texticon  巡洋潜艇"
  ship_hull_midget_submarine: "£submarine_ship_equipment_texticon  袖珍潜艇"
- ship_hull_fleet_submarine: "£submarine_ship_equipment_texticon  舰队潜艇"
  ship_hull_nuclear_submarine: "£submarine_ship_equipment_texticon  核潜艇"
  ship_hull_carrier_submarine: "£carrier_equipment_texticon  潜水航母"
  fleet_submarines: "£submarine_ship_equipment_texticon  舰队潜艇"

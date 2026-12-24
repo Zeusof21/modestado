@@ -1,0 +1,8 @@
+spriteTypes = {
+	#duplicate, but needed for non-dlc owners
+
+	spriteType = {
+		name = "GFX_portrait_RUT_augustin_voloshyn"
+		texturefile = "gfx/leaders/RUT/portrait_RUT_augustin_voloshyn.dds"
+	}
+}
