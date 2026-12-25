@@ -2077,7 +2077,7 @@ country_event = {
 			create_wargoal = {
 				type = take_state_focus
 				target = CZE
-				generator = { 664 1132 }
+				generator = { 664 }
 			}
 			country_event = DOD_romania.115
 		}
@@ -2085,7 +2085,7 @@ country_event = {
 			create_wargoal = {
 				type = take_state_focus
 				target = CZE
-				generator = { 70 71 73 1133 }
+				generator = { 70 71 72 73 }
 			}
 			country_event = DOD_romania.115
 		}

@@ -18986,7 +18986,7 @@ GER_realpolitik_cat = {
 				create_wargoal = {
 					type = take_claimed_state
 					target = BEL
-					generator = { 1082 980 34 }
+					generator = { 980 34 }
 				}	
 			}
 

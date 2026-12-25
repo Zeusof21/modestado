@@ -2570,7 +2570,7 @@ CZE_a_divided_nation_category = {
 		}
 
 		state_target = yes
-		targets = { 74 1135 69 972 1134 }
+		targets = { 74 69 972 }
 		target_trigger = {
 	        FROM = {
 	           	is_fully_controlled_by = ROOT
@@ -3088,7 +3088,7 @@ CZE_a_divided_nation_category = {
 		cost = CZE_divided_nation_25_default
 
 		state_target = yes
-		targets = { 70 71 1133 }
+		targets = { 70 71 }
 		target_trigger = {
 	        FROM = {
 	           	is_fully_controlled_by = ROOT
@@ -3221,7 +3221,7 @@ CZE_a_divided_nation_category = {
 		custom_cost_text = decision_cost_CP_25_pp_25
 
 		state_target = yes
-		targets = { 664 1132 }
+		targets = { 664 }
 		target_trigger = {
 	        FROM = {
 	           	is_fully_controlled_by = ROOT
@@ -3570,7 +3570,7 @@ CZE_crisis_in_the_sudentenland = {
 		custom_cost_text = decision_cost_CP_25_pp_25
 	
 		state_target = yes
-		targets = { 69 972 1134 74 1135 }
+		targets = { 69 972 74 }
 		target_trigger = {
 			FROM = {
 				has_dynamic_modifier = { 

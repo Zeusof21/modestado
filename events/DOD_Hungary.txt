@@ -3542,7 +3542,7 @@ country_event = {
 		create_wargoal = {
 			type = take_state_focus
 			target = FROM
-			generator = { 664 1132 }
+			generator = { 664 }
 		}
 
 		hidden_effect = {
@@ -5379,14 +5379,14 @@ country_event = {
 			create_wargoal = {
 				type = take_state_focus
 				target = CZE
-				generator = { 664 1132 }
+				generator = { 664 }
 			}
 		}
 		FROM = {
 			create_wargoal = {
 				type = take_state_focus
 				target = CZE
-				generator = { 70 71 73 1133 }
+				generator = { 70 71 72 73 }
 			}
 			
 		}

@@ -24773,7 +24773,7 @@ focus_tree = {
 				create_wargoal = {
 					type = take_claimed_state
 					target = CZE
-					generator = { 69 972 1134 9 75 74 1135 72 } 
+					generator = { 69 972 9 75 74 72 } 
 				}
 			}
 

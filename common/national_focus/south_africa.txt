@@ -1753,7 +1753,7 @@
 				type = take_state_focus
 				target = ENG
 				expire = 0
-				generator = { 546 547 548 542 545 1094 }
+				generator = { 546 547 548 542 545 }
 			}
 			
 		}

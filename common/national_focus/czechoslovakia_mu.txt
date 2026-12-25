@@ -18804,34 +18804,6 @@ focus_tree = {
 				}
 			}
 			random_owned_controlled_state = {
-				prioritize = { 1135 }
-				limit = {
-					free_building_slots = {
-						building = anti_air_building
-						size > 0
-					}
-					OR = {
-						is_in_home_area = yes
-						NOT = {
-							owner = {
-								any_owned_state = {
-									free_building_slots = {
-										building = anti_air_building
-										size > 0
-									}
-									is_in_home_area = yes
-								}
-							}
-						}
-					}
-				}
-				add_building_construction = {
-					type = anti_air_building
-					level = 1
-					instant_build = yes
-				}
-			}
-			random_owned_controlled_state = {
 				prioritize = { 69 }
 				limit = {
 					free_building_slots = {
@@ -18861,34 +18833,6 @@ focus_tree = {
 			}
 			random_owned_controlled_state = {
 				prioritize = { 972 }
-				limit = {
-					free_building_slots = {
-						building = anti_air_building
-						size > 0
-					}
-					OR = {
-						is_in_home_area = yes
-						NOT = {
-							owner = {
-								any_owned_state = {
-									free_building_slots = {
-										building = anti_air_building
-										size > 0
-									}
-									is_in_home_area = yes
-								}
-							}
-						}
-					}
-				}
-				add_building_construction = {
-					type = anti_air_building
-					level = 1
-					instant_build = yes
-				}
-			}
-			random_owned_controlled_state = {
-				prioritize = { 1134 }
 				limit = {
 					free_building_slots = {
 						building = anti_air_building

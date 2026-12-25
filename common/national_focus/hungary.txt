@@ -2192,15 +2192,6 @@ focus_tree = {
 						}
 					}
 				}
-				create_wargoal = {
-					type = take_state_focus
-					target = YUG
-					expire = 0
-					generator = { 45 764 1099 1100 }
-				}
-			}
-			else = {
-				YUG = { country_event = DOD_hungary.90 }
 			}
 			hidden_effect = {
 				news_event = { id = news.306 }

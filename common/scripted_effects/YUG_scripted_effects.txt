@@ -31,10 +31,10 @@ YUG_start_peters_coup = {
 		limit = {
 			has_completed_focus = YUG_dissolve_serbia
 		}
-		start_civil_war = { ideology = democratic size = 0.6 capital = 108 states = { 108 803 1127 } }
+		start_civil_war = { ideology = democratic size = 0.6 capital = 108 states = { 108 803 } }
 	}
 	else = {
-		start_civil_war = { ideology = democratic size = 0.6 capital = 108 states = { 108 803 1127 802 1121 1128 106 970 105 1118 1119 1120 1122 970 } }
+		start_civil_war = { ideology = democratic size = 0.6 capital = 108 states = { 108 803 802 106 105 970 } }
 	}
 	random_country_with_original_tag = {
 		original_tag_to_check = YUG

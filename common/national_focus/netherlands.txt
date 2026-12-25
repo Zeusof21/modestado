@@ -5797,7 +5797,7 @@ focus_tree = {
 
 			create_wargoal = {
 			    type = take_state_focus
-			    generator = { 308 691 687 1091 274 422 1092 1093 }
+			    generator = { 308 691 687 274 422 }
 			    expire = 0
 			    target = ENG
 			}

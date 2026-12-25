@@ -3629,7 +3629,7 @@ country_event = {
 				ideology = communism
 				size = 0.2
 				capital = 108
-				states = { 108 106 802 1121 1128 803 1127 }
+				states = { 108 106 802 803 }
 			}
 			YUG = {
 				declare_war_on = {
