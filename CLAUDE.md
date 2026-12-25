@@ -4,6 +4,12 @@ Hearts of Iron IV mod "Modestado" (local folder `mod-estado-top`, game version *
 It is a trimmed overlay of a larger mod (mostly derived from the workshop mod **Mod Manaura**, id `3826483252`),
 so it overrides vanilla files by **same filename** and relies on files that live only in the mod.
 
+**Manaura is a previous mod by the same author and a friend**, which they later replaced with this lighter
+"Modestado" mod; code is reused from it. Because Manaura has a different map (provinces up to `15633`,
+states up to `1819`, and Russian oblasts in state ids `1105`–`1127`), **do not copy Manaura blocks that
+reference map ids without remapping them to this mod's map first** (this mod's states `1082`–`1135` are
+Balkan/other states, not Manaura's Russian ones).
+
 ## Paths
 
 - Repo / mod folder: `C:/Users/Zeis/Documents/Paradox Interactive/Hearts of Iron IV/mod/mod-estado-top`
