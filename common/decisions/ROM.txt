@@ -5180,6 +5180,876 @@ ROM_dividing_yugo = {
 		}
 
 	}
+
+	ROM_claim_zara = {
+
+		#ROM
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_4
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_ROM value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ROM
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_3
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_ROM value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ROM
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_2
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_ROM value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ROM
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_1
+			trigger = {
+				163 = {
+					NOT = {
+						has_state_flag = strongest_claimant_GER
+						has_state_flag = strongest_claimant_ROM
+						has_state_flag = strongest_claimant_ITA
+						has_state_flag = strongest_claimant_HUN
+						has_state_flag = strongest_claimant_BUL
+						has_state_flag = strongest_claimant_AUS
+					}
+				}
+			}
+		}
+
+		#ITA
+		icon = {
+			key = GFX_decision_ITA_claim_yugo_4
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_ITA value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ITA
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ITA_claim_yugo_3
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_ITA value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ITA
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ITA_claim_yugo_2
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_ITA value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ITA
+				}
+			}
+		}
+
+		#HUN
+		icon = {
+			key = GFX_decision_HUN_claim_yugo_4
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_HUN value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_HUN
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_HUN_claim_yugo_3
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_HUN value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_HUN
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_HUN_claim_yugo_2
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_HUN value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_HUN
+				}
+			}
+		}
+
+		#GER
+		icon = {
+			key = GFX_decision_GER_claim_yugo_4
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_GER value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_GER
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_GER_claim_yugo_3
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_GER value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_GER
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_GER_claim_yugo_2
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_GER value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_GER
+				}
+			}
+		}
+
+		#BUL
+		icon = {
+			key = GFX_decision_BUL_claim_yugo_4
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_BUL value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_BUL
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_BUL_claim_yugo_3
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_BUL value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_BUL
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_BUL_claim_yugo_2
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_BUL value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_BUL
+				}
+			}
+		}
+
+		#AUS
+		icon = {
+			key = GFX_decision_AUS_claim_yugo_4
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_AUS value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_AUS
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_AUS_claim_yugo_3
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_AUS value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_AUS
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_AUS_claim_yugo_2
+			trigger = {
+				163 = {
+					163 = { check_variable = {  var = claim_strength_AUS value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_AUS
+				}
+			}
+		}
+
+		allowed = {
+		}
+
+		available = {
+			163 = {
+				has_anyone_else_claimed_ROM = yes
+			}
+			OR = {
+				GER = {
+					has_country_flag = invited_to_split_yugo
+				}
+				ITA = {
+					has_country_flag = invited_to_split_yugo
+				}
+				HUN = {
+					has_country_flag = invited_to_split_yugo
+				}
+				BUL = {
+					has_country_flag = invited_to_split_yugo
+				}
+				AUS = {
+					has_country_flag = invited_to_split_yugo
+				}
+			}
+		}
+		
+		visible = {
+			has_country_flag = invited_to_split_yugo
+			hidden_trigger = {
+				NOT = { has_country_flag = claiming_a_yugoslav_state_flag }
+			}
+			163 = {
+				owner = {
+					OR = {
+						tag = YUG
+						is_subject_of = YUG
+					}
+				}
+			}
+		}
+		
+		highlight_states = {
+			highlight_states_trigger = { state = 163 }
+		}
+
+		on_map_mode = map_only
+
+		cost = 20
+		
+		fire_only_once = no
+		days_remove = 7
+		
+		remove_effect = {
+			163 = {
+				custom_effect_tooltip = romania_total_claims_tt
+				calculate_claimant_effect = yes
+			}
+			hidden_effect = { clr_country_flag = claiming_a_yugoslav_state_flag }
+		}
+
+		complete_effect = {
+			hidden_effect = { set_country_flag = claiming_a_yugoslav_state_flag }
+		}
+
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				NOT = {
+					163 = {
+						any_neighbor_state = {
+							OR = {
+								AND = {
+									owner = {
+										OR = {
+											tag = YUG
+											is_subject_of = YUG
+										}
+									}
+									OR = {
+										is_claimed_by = ROOT
+										is_core_of = ROOT
+										has_state_flag = strongest_claimant_@ROOT
+									}
+								}
+								is_owned_by = ROOT
+							}
+						}
+					}
+				}
+				factor = 0
+			}
+			modifier = {
+				original_tag = ITA
+				factor = 100
+			}
+		}
+
+	}
+
+	ROM_claim_litorale = {
+
+		#ROM
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_4
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_ROM value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ROM
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_3
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_ROM value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ROM
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_2
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_ROM value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ROM
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_1
+			trigger = {
+				736 = {
+					NOT = {
+						has_state_flag = strongest_claimant_GER
+						has_state_flag = strongest_claimant_ROM
+						has_state_flag = strongest_claimant_ITA
+						has_state_flag = strongest_claimant_HUN
+						has_state_flag = strongest_claimant_BUL
+						has_state_flag = strongest_claimant_AUS
+					}
+				}
+			}
+		}
+
+		#ITA
+		icon = {
+			key = GFX_decision_ITA_claim_yugo_4
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_ITA value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ITA
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ITA_claim_yugo_3
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_ITA value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ITA
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ITA_claim_yugo_2
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_ITA value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ITA
+				}
+			}
+		}
+
+		#HUN
+		icon = {
+			key = GFX_decision_HUN_claim_yugo_4
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_HUN value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_HUN
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_HUN_claim_yugo_3
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_HUN value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_HUN
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_HUN_claim_yugo_2
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_HUN value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_HUN
+				}
+			}
+		}
+
+		#GER
+		icon = {
+			key = GFX_decision_GER_claim_yugo_4
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_GER value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_GER
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_GER_claim_yugo_3
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_GER value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_GER
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_GER_claim_yugo_2
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_GER value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_GER
+				}
+			}
+		}
+
+		#BUL
+		icon = {
+			key = GFX_decision_BUL_claim_yugo_4
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_BUL value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_BUL
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_BUL_claim_yugo_3
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_BUL value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_BUL
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_BUL_claim_yugo_2
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_BUL value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_BUL
+				}
+			}
+		}
+
+		#AUS
+		icon = {
+			key = GFX_decision_AUS_claim_yugo_4
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_AUS value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_AUS
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_AUS_claim_yugo_3
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_AUS value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_AUS
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_AUS_claim_yugo_2
+			trigger = {
+				736 = {
+					736 = { check_variable = {  var = claim_strength_AUS value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_AUS
+				}
+			}
+		}
+
+		allowed = {
+		}
+
+		available = {
+			736 = {
+				has_anyone_else_claimed_ROM = yes
+			}
+			OR = {
+				GER = {
+					has_country_flag = invited_to_split_yugo
+				}
+				ITA = {
+					has_country_flag = invited_to_split_yugo
+				}
+				HUN = {
+					has_country_flag = invited_to_split_yugo
+				}
+				BUL = {
+					has_country_flag = invited_to_split_yugo
+				}
+				AUS = {
+					has_country_flag = invited_to_split_yugo
+				}
+			}
+		}
+		
+		visible = {
+			has_country_flag = invited_to_split_yugo
+			hidden_trigger = {
+				NOT = { has_country_flag = claiming_a_yugoslav_state_flag }
+			}
+			736 = {
+				owner = {
+					OR = {
+						tag = YUG
+						is_subject_of = YUG
+					}
+				}
+			}
+		}
+		
+		highlight_states = {
+			highlight_states_trigger = { state = 736 }
+		}
+
+		on_map_mode = map_only
+
+		cost = 20
+		
+		fire_only_once = no
+		days_remove = 7
+		
+		remove_effect = {
+			736 = {
+				custom_effect_tooltip = romania_total_claims_tt
+				calculate_claimant_effect = yes
+			}
+			hidden_effect = { clr_country_flag = claiming_a_yugoslav_state_flag }
+		}
+
+		complete_effect = {
+			hidden_effect = { set_country_flag = claiming_a_yugoslav_state_flag }
+		}
+
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				NOT = {
+					736 = {
+						any_neighbor_state = {
+							OR = {
+								AND = {
+									owner = {
+										OR = {
+											tag = YUG
+											is_subject_of = YUG
+										}
+									}
+									OR = {
+										is_claimed_by = ROOT
+										is_core_of = ROOT
+										has_state_flag = strongest_claimant_@ROOT
+									}
+								}
+								is_owned_by = ROOT
+							}
+						}
+					}
+				}
+				factor = 0
+			}
+			modifier = {
+				original_tag = ITA
+				factor = 100
+			}
+		}
+
+	}
+
+	ROM_claim_istria = {
+
+		#ROM
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_4
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_ROM value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ROM
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_3
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_ROM value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ROM
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_2
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_ROM value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ROM
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ROM_claim_yugo_1
+			trigger = {
+				852 = {
+					NOT = {
+						has_state_flag = strongest_claimant_GER
+						has_state_flag = strongest_claimant_ROM
+						has_state_flag = strongest_claimant_ITA
+						has_state_flag = strongest_claimant_HUN
+						has_state_flag = strongest_claimant_BUL
+						has_state_flag = strongest_claimant_AUS
+					}
+				}
+			}
+		}
+
+		#ITA
+		icon = {
+			key = GFX_decision_ITA_claim_yugo_4
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_ITA value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ITA
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ITA_claim_yugo_3
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_ITA value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ITA
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_ITA_claim_yugo_2
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_ITA value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_ITA
+				}
+			}
+		}
+
+		#HUN
+		icon = {
+			key = GFX_decision_HUN_claim_yugo_4
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_HUN value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_HUN
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_HUN_claim_yugo_3
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_HUN value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_HUN
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_HUN_claim_yugo_2
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_HUN value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_HUN
+				}
+			}
+		}
+
+		#GER
+		icon = {
+			key = GFX_decision_GER_claim_yugo_4
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_GER value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_GER
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_GER_claim_yugo_3
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_GER value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_GER
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_GER_claim_yugo_2
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_GER value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_GER
+				}
+			}
+		}
+
+		#BUL
+		icon = {
+			key = GFX_decision_BUL_claim_yugo_4
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_BUL value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_BUL
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_BUL_claim_yugo_3
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_BUL value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_BUL
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_BUL_claim_yugo_2
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_BUL value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_BUL
+				}
+			}
+		}
+
+		#AUS
+		icon = {
+			key = GFX_decision_AUS_claim_yugo_4
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_AUS value = 3 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_AUS
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_AUS_claim_yugo_3
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_AUS value = 2 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_AUS
+				}
+			}
+		}
+		icon = {
+			key = GFX_decision_AUS_claim_yugo_2
+			trigger = {
+				852 = {
+					852 = { check_variable = {  var = claim_strength_AUS value = 1 compare = greater_than_or_equals } }
+					has_state_flag = strongest_claimant_AUS
+				}
+			}
+		}
+
+		allowed = {
+		}
+
+		available = {
+			852 = {
+				has_anyone_else_claimed_ROM = yes
+			}
+			OR = {
+				GER = {
+					has_country_flag = invited_to_split_yugo
+				}
+				ITA = {
+					has_country_flag = invited_to_split_yugo
+				}
+				HUN = {
+					has_country_flag = invited_to_split_yugo
+				}
+				BUL = {
+					has_country_flag = invited_to_split_yugo
+				}
+				AUS = {
+					has_country_flag = invited_to_split_yugo
+				}
+			}
+		}
+		
+		visible = {
+			has_country_flag = invited_to_split_yugo
+			hidden_trigger = {
+				NOT = { has_country_flag = claiming_a_yugoslav_state_flag }
+			}
+			852 = {
+				owner = {
+					OR = {
+						tag = YUG
+						is_subject_of = YUG
+					}
+				}
+			}
+		}
+		
+		highlight_states = {
+			highlight_states_trigger = { state = 852 }
+		}
+
+		on_map_mode = map_only
+
+		cost = 20
+		
+		fire_only_once = no
+		days_remove = 7
+		
+		remove_effect = {
+			852 = {
+				custom_effect_tooltip = romania_total_claims_tt
+				calculate_claimant_effect = yes
+			}
+			hidden_effect = { clr_country_flag = claiming_a_yugoslav_state_flag }
+		}
+
+		complete_effect = {
+			hidden_effect = { set_country_flag = claiming_a_yugoslav_state_flag }
+		}
+
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				NOT = {
+					852 = {
+						any_neighbor_state = {
+							OR = {
+								AND = {
+									owner = {
+										OR = {
+											tag = YUG
+											is_subject_of = YUG
+										}
+									}
+									OR = {
+										is_claimed_by = ROOT
+										is_core_of = ROOT
+										has_state_flag = strongest_claimant_@ROOT
+									}
+								}
+								is_owned_by = ROOT
+							}
+						}
+					}
+				}
+				factor = 0
+			}
+			modifier = {
+				original_tag = ITA
+				factor = 100
+			}
+		}
+
+	}
 }
 
 political_actions = {

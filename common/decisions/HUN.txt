@@ -2706,6 +2706,264 @@ HUN_territorial_revision_category = {
 
 	}
 
+	HUN_reintigrate_zara = {
+
+		priority = 4
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 100
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 163
+			}
+		}
+
+		allowed = {  
+			original_tag = HUN
+		}
+
+		visible = { 
+			original_tag = HUN
+			OR = {
+				has_completed_focus = wuw_HUN_reaffirm_territorial_claims
+				has_completed_focus = wuw_HUN_undoing_the_yugoslav_mistake
+			}
+			NOT = { has_country_flag = HUN_reintigrated_zara_flag }
+			163 = {
+				NOT = {
+					is_core_of = ROOT
+				}
+			}
+		} 
+
+		available = {
+			OR = {
+				has_completed_focus = wuw_HUN_reaffirm_territorial_claims
+				has_completed_focus = wuw_HUN_undoing_the_yugoslav_mistake
+			}
+			controls_state = 163
+		}
+
+		days_remove = 25
+
+		cost = 25
+
+		complete_effect = {
+		}
+
+		modifier = {
+			political_power_factor = -0.15
+		}
+
+		remove_effect = {
+			
+			IF = {
+				limit = {
+					163 = {
+						is_claimed_by = ROOT
+					}
+				}
+				163 = {
+					remove_claim_by = ROOT
+				}
+			}
+
+			IF = {
+				limit = {
+					163 = {
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+				}
+				163 = {
+					add_core_of = ROOT
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = HUN_reintigrated_zara_flag 
+			}
+		}
+
+	}
+
+	HUN_reintigrate_bosnia = {
+
+		priority = 3
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 100
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 104
+			}
+		}
+
+		allowed = {  
+			original_tag = HUN
+		}
+
+		visible = { 
+			original_tag = HUN
+			OR = {
+				has_completed_focus = wuw_HUN_reaffirm_territorial_claims
+				has_completed_focus = wuw_HUN_undoing_the_yugoslav_mistake
+			}
+			NOT = { has_country_flag = HUN_reintigrated_bosnia_flag }
+			104 = {
+				NOT = {
+					is_core_of = ROOT
+				}
+			}
+		} 
+
+		available = {
+			OR = {
+				has_completed_focus = wuw_HUN_reaffirm_territorial_claims
+				has_completed_focus = wuw_HUN_undoing_the_yugoslav_mistake
+			}
+			controls_state = 104
+		}
+
+		days_remove = 35 
+
+		cost = 50
+
+		complete_effect = {
+		}
+
+		modifier = {
+			political_power_factor = -0.2
+		}
+
+		remove_effect = {
+			
+			IF = {
+				limit = {
+					104 = {
+						is_claimed_by = ROOT
+					}
+				}
+				104 = {
+					remove_claim_by = ROOT
+				}
+			}
+
+			IF = {
+				limit = {
+					104 = {
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+				}
+				104 = {
+					add_core_of = ROOT
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = HUN_reintigrated_bosnia_flag 
+			}
+		}
+
+	}
+
+	HUN_reintigrate_herzegovina = {
+
+		priority = 3
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 100
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 804
+			}
+		}
+
+		allowed = {  
+			original_tag = HUN
+		}
+
+		visible = { 
+			original_tag = HUN
+			OR = {
+				has_completed_focus = wuw_HUN_reaffirm_territorial_claims
+				has_completed_focus = wuw_HUN_undoing_the_yugoslav_mistake
+			}
+			NOT = { has_country_flag = HUN_reintigrated_herzegovina_flag }
+			804 = {
+				NOT = {
+					is_core_of = ROOT
+				}
+			}
+		} 
+
+		available = {
+			OR = {
+				has_completed_focus = wuw_HUN_reaffirm_territorial_claims
+				has_completed_focus = wuw_HUN_undoing_the_yugoslav_mistake
+			}
+			controls_state = 804
+		}
+
+		days_remove = 35 
+
+		cost = 50
+
+		complete_effect = {
+		}
+
+		modifier = {
+			political_power_factor = -0.2
+		}
+
+		remove_effect = {
+			
+			IF = {
+				limit = {
+					804 = {
+						is_claimed_by = ROOT
+					}
+				}
+				804 = {
+					remove_claim_by = ROOT
+				}
+			}
+
+			IF = {
+				limit = {
+					804 = {
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+				}
+				804 = {
+					add_core_of = ROOT
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = HUN_reintigrated_herzegovina_flag 
+			}
+		}
+
+	}
+
 	### DEMOCRATIC REVISION
 
 	# Organize a Referendum in Southern Slovakia
