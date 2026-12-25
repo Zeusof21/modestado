@@ -1,1 +1,1 @@
-NDefines.NProject.DEFAULT_EMPTY_REWARD_WEIGHT = 0
+NDefines.NProject.DEFAULT_EMPTY_REWARD_WEIGHT = 0   --Special projects always will give the best outcome.

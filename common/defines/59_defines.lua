@@ -16,10 +16,11 @@ NDefines.NMilitary.AIR_EQUIPMENT_RAMP_COST = 0
 NDefines.NProduction.EQUIPMENT_MODULE_ADD_XP_COST = 0.0				-- XP cost for adding a new equipment module in an empty slot when creating an equipment variant.
 NDefines.NProduction.EQUIPMENT_MODULE_REPLACE_XP_COST = 0.0				-- XP cost for replacing one equipment module with an unrelated module when creating an equipment variant.
 NDefines.NProduction.EQUIPMENT_MODULE_CONVERT_XP_COST = 0.0				-- XP cost for converting one equipment module to a related module when creating an equipment variant.
-NDefines.NProduction.EQUIPMENT_MODULE_REMOVE_XP_COST = 0.0
+NDefines.NProduction.EQUIPMENT_MODULE_REMOVE_XP_COST = 0.0              -- XP cost for removing one equipment module when creating an equipment variant.
 
 NDefines.NMilitary.UNIT_LEADER_USE_NONLINEAR_XP_GAIN = false
-NDefines.NMilitary.CORPS_COMMANDER_DIVISIONS_CAP = 40	
+NDefines.NMilitary.CORPS_COMMANDER_DIVISIONS_CAP = 40 --Both generals and field marshals can command 40 divisions.
+NDefines.NMilitary.FIELD_MARSHAL_DIVISIONS_CAP = 40 --Both generals and field marshals can command 40 divisions.
 NDefines.NMilitary.FIELD_MARSHAL_ARMIES_CAP = 0
 
 PLANNING_DECAY = 0.00 --was something 0.03 i think
