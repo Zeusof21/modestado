@@ -286,8 +286,8 @@
 
  slovenia.2.t: "The fate of Slovenia"
  slovenia.2.d: "Slovenia became independent and it is fully isolated. Their nationalism is weak and they belonged to Austria before 1918 for decades. Perhaps we should act fast and invade them before they set up an army and get stronger."
- slovenia.2.a: "Wörwarts, wörwarts! Annex them right now! (Hungary will get Prekmurje)"
- slovenia.2.b: "Annex them, but give Ljubljana to our Italian ally. (Hungary will get Prekmurje)"
+ slovenia.2.a: "Wörwarts, wörwarts! Annex them right now!"
+ slovenia.2.b: "Annex them, but give Ljubljana to our Italian ally."
  slovenia.2.c: "We shouldn't intervene."
 
  slovenia.3.t: "Germany gave us Ljubljana"
@@ -295,11 +295,11 @@
  slovenia.3.a: "A cheers to our German brothers!"
 
  slovenia.4.desc: "We decided to give up Slovania, now let's decide who we should give it."
- slovenia.4.a: "Give the north to Austria, Ljubljana to Italy, Prekmurje to Hungary."
- slovenia.4.b: "Give the north to Germany, Ljubljana to Italy, Prekmurje to Hungary."
- slovenia.4.c: "Give it to Austria, Prekmurje to Hungary."
- slovenia.4.d: "Give it to Germany, Prekmurje to Hungary."
- slovenia.4.e: "Give it to Italy, Prekmurje to Hungary."
+ slovenia.4.a: "Give the north to Austria, Ljubljana to Italy."
+ slovenia.4.b: "Give the north to Germany, Ljubljana to Italy."
+ slovenia.4.c: "Give it to Austria."
+ slovenia.4.d: "Give it to Germany."
+ slovenia.4.e: "Give it to Italy."
 
  sovbul.1.t: "Send an ultimatum to Bulgaria?"
  sovbul.1.d: "Even though Bulgaria didn't attack us, they are still in the Axis, thus posing a threath to our campaign against the Germans. We should consider an ultimatum on them, demanding them to leave the Axis and even declare a war on Germany."
