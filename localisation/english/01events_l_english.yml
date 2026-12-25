@@ -17,9 +17,6 @@
  bulgariafix.1.a: "Yes, we should leave"
  bulgariafix.1.b: "No, we will stay"
 
- croatia.1.t: "Handing Medimurje to Hungary"
- croatia.1.d: "With the Hungarian's army occupying the territory and have it's allies supporting them, we can't hold our claim at [1100.GetName] anymore."
- croatia.1.a: "We will take it back when it is the time."
 
  fix_appeal_to_overseas_territories.1.t:0 "Territory of Cameroun and Central Africa with the excepton of Gabon switches sides"
  fix_appeal_to_overseas_territories.1.d:0 "Led by administrator Félix Éboué, the colonies of central Africa have rallied to our cause, but Gabon remained under the Vichy government."
@@ -69,18 +66,8 @@
  frgerocc.2.d: "Originally there wasn't a French zone planned, and we weren't invited to Yalta, but De Gaulle demanded a French zone to be formed. The Americans and the British Agreed, Stalin too, but only with a condition that the French zone has to be formed out of the previously-agreed American and British zones."
  frgerocc.2.a: "Hooray!"
 
- ger_banat.1.t: "Germany wants to establish West Banat as their own protectorate"
- ger_banat.1.d: "The local German population agitated for the German government to establish a large German state in the Danube and Tisza valleys, expressing annoyance that the Bačka and Syrmia regions in the west were awarded to Hungary and Croatia respectively after the collapse of Yugoslavia. In spite of repeated personal appeals to Adolf Hitler, they were rebuffed in this objective. In the interest of maintaining close political ties with the Hungarian and Romanian regimes Berlin prefers to retain the Banat as a potential bargaining chip for the future.
- ger_banat.1.a: "Allow them"
- ger_banat.1.b: "Banat will remain ours /n (Germans won't be able to anything if we refuse)"
 
- ger_banat.2.t: "Our demand for a West Banat protectorate got accepted"
- ger_banat.2.d: "Our efforts were fruitful, our demand for the establishment for a West Banat protectorate got accepted".
- ger_banat.2.a: "Great!"
 
- ger_banat.3.t: "Our demand to demand a West Banat protectorate got refused"
- ger_banat.3.d: "Despite our efforts, our demand for a West Banat protectorate got refused".
- ger_banat.3.a: "Sad"
 
  gersovpeace.1.t: "Stalin disappeared when Moscow got captured, who will replace him?"
  gersovpeace.1.d: "Stalin stayed in Moscow to boost the defenders morale, but it deemed to be a mistake and he seems wasn't unable to leave the city and we lost the contact with him. Now we need to appoint a new leader. Beriya is also there."
@@ -197,9 +184,6 @@
  hungaryfix.21.t: "[FROM.GetLeader] rejected our offer"
  hungaryfix.21.d: "Though not entirely unexpected, the foolish [FROM.GetLeader] of [FROM.GetNameDef] rejected our offer. Now what should we do?"
 
- ilirebellion.1.t: "The Ili Rebellion"
- ilirebellion.1.d: "The fragile peace in Sinkiang has been shattered once again. In the Ili Valley, long-standing grievances among the Turkic peoples of the region have erupted into open revolt against the provincial authorities. Reports from Ghulja speak of armed militias seizing government buildings, while local officials flee eastward under the cover of night. The rebellion has drawn support from disaffected Uyghur, Kazakh, and other Muslim communities who accuse the Sinkiang administration of corruption, repression, and subservience to outside powers. To raise the troubles, there are rumors that the insurgents are receiving assistance from the Soviet Union, worrying the leadership about a direct intervention from the communists once again. As fighting spreads through the Ili, Tarbagatai, and Altay districts, the authority of the provincial government hangs by a thread. What began as a local uprising may soon become a struggle that determines the future of Sinkiang itself."
- ilirebellion.1.a: "We must stop the rebels at any cost."
 
  ITA_armistice_tt: "In conlusion of losing the war, the leadersip will try to sign an armistice which can result a civil war in our country if our faction leader intervenes!"
  ITA_we_will_transfer_the_following_states_alt_tt:0 "The following states will be transferred to §Y[RSI.GetFlag][RSI.GetNameDef]§!:"
@@ -295,10 +279,6 @@
  romaniafix.2.d: "Early on the morning of [GetDateText], at the Tămădău airfield a group of prominent PNȚ politicians were arrested while attempting to flee the country. It is suspected they planned to establish a government in exile and undermine the communists. They were put on trial. Soon the monarchy was abolished too."
  romaniafix.2.a: "This is high treason!"
 
- fix_south_africa.1.t:0 "Freedom for [BST.GetName]"
- fix_south_africa.1.d:0 "Having been liberated from the hold of their colonial oppressors, the people of [BST.GetName] stand ready to take charge of their own destiny. They have formed a provisional government and drafted a constitution. The only thing left is to transfer authority from our military governors to the new [BST.GetAdjective] government."
- fix_south_africa.2.t:0 "Freedom for [SWA.GetName]"
- fix_south_africa.2.d:0 "Having been liberated from the hold of their colonial oppressors, the people of [SWA.GetName] stand ready to take charge of their own destiny. They have formed a provisional government and drafted a constitution. The only thing left is to transfer authority from our military governors to the new [SWA.GetAdjective] government."
 
  slovenia.1.t: "Slovenia's de facto independence"
  slovenia.1.d: "With the loss of Croatia, we lost our contact with the Drava Banovina. We cannot do anything, but accept it's independence."
@@ -336,24 +316,16 @@
  sovbul.3.a: "Declare a war on Bulgaria"
  sovbul.3.b: "Leave them alone, for now"
 
- sovcrumble.1.t: "Turkestan declares independence"
- sovcrumble.1.d: "Following the death of Stalin, the order in our country is falling, resulted Turkestan declarated their independence."
+
+
  sovcrumble.1.a: "Damn them!"
-
- sovcrumble.2.t: "Idel-Ural declares independence"
- sovcrumble.2.d: "Following the death of Stalin, the order in our country is falling, resulted Idel-Ural declarated their independence."
-
  sovcrumble.3.t: "Yakutia declares independence"
  sovcrumble.3.d: "Following the death of Stalin, the order in our country is falling, resulted Yakutia declarated their independence."
 
  sovcrumble.4.t: "Chukotka declares independence"
  sovcrumble.4.d: "Following the death of Stalin, the order in our country is falling, resulted Chukotka declarated their independence."
 
- sovcrumble.5.t: "Kamchatka declares independence"
- sovcrumble.5.d: "Following the death of Stalin, the order in our country is falling, resulted Kamchatka declarated their independence."
 
- sovcrumble.6.t: "Tungus declares independence"
- sovcrumble.6.d: "Following the death of Stalin, the order in our country is falling, resulted Tungus declarated their independence."
 
  sovcrumble.7.t: "Buryatia declares independence"
  sovcrumble.7.d: "Following the death of Stalin, the order in our country is falling, resulted Buryatia declarated their independence."
@@ -377,8 +349,6 @@
  sovcrumble.12.d: "As the reds are losing control over the Far East, White Russian troops entering from Manchukuo occupied the Amur region declared their intent to join us."
  sovcrumble.12.a: "Great!"
 
- sovcrumble.13.t: "Siberia declares independence"
- sovcrumble.13.d: "Following the death of Stalin, and our control at the Far East vanished, the order in our country is falling, resulted Siberia declarated their independence."
 
  sovcrumble.14.t: "Tannu Tuva declares independence"
  sovcrumble.14.d: "Following the death of Stalin, the order in our country is falling, resulted Tannu Tuva declarated their independence."
@@ -431,69 +401,16 @@
  fix_GER_reichskommissariats.1.a: "It should be turned into a Reichsgebiet!"
  fix_GER_reichskommissariats.1.b: "It should be incorporated into Ukraine"
 
- yugofocus.1.t: "Offer Prekmurje to Hungary?"
- yugofocus.1.d: "Prekmurje was always a separate entity from Slovenia and it was mostly attached to us to further isolate Hungary. It's unable to fulfill its function anymore. Should will offer it to Hungary as a sign of goodwill?"
- yugofocus.1.a: "Offer it to Hungary"
- yugofocus.1.b: "No need"
 
- yugofocus.2.t: "The fate of Srem"
- yugofocus.2.d: "Srem was Croatian-Slavonian since a long time, meanwhile the population already became Serbian before that, should our borders also represent the ethnical borders?"
- yugofocus.2.a: "It should remain Croatian"
- yugofocus.2.b: "Srem is Serbian"
 
- yugofocus.3.t: "The fate of Neum"
- yugofocus.3.desc: "Neum was attached to Bosnia in 1699 as a way to separate the republics of Venice and Ragusa thuis protect Ragusa of a venetian land attack. Meanwhile the population remaine entirely Croatian, so maybe it should be attached from Bosnia."
- yugofocus.3.a: "It should remain Bosnian"
- yugofocus.3.b: "It should be attached to Croatia"
- yugofocus.3.c: "It should remain Dalmatian"
- yugofocus.3.d: "It should be attached to Bosnia"
 
- yugofocus.4.t: "The fate of Kotor"
- yugofocus.4.desc: "Kotor was Venetian since 1420 until Austria annexed it, then it was governed as a part of Dalmatia. Only the Yugoslav territorial reorganization attached it to the Zeta Banovina in 1929. The pupulation is mixed Serbian-Croatian. Who should the city belong?"
- yugofocus.4.a: "It should remain Montenegrin"
- yugofocus.4.b: "It should be attached to Croatia"
- yugofocus.4.c: "It should remain Dalmatian"
- yugofocus.4.d: "It should be attached to Montenegro"
 
- yugofocus.5.t: "Dissolving Bosnia between ourself and Croatia"
- yugofocus.5.d: "Since Bosnia has mostly Serbian and Croatian population, we can ignore the Bosniaks and other muslim minorities. All is left to draw the new borders."
- yugofocus.5.a: "Only attach to Croatia the areas where they have ethnic Majority"
- yugofocus.5.b: "Appease Croatia and attach to them all of their claims, only keep ourselves the eastern strip"
 
- yugofocus.6.t: "Dissolving Serbia"
- yugofocus.6.d: "After releasing the Yugoslavian members, only remained to dissolve what remained of Yugoslavia. Meanwhile we have areas claimed by Albania and Bulgaria. Should we offer them some areas?"
- yugofocus.6.a: "Yes"
- yugofocus.6.b: "Never!"
 
- yugofocus.7.t: "What areas should we offer?"
- yugofocus.7.d: "We can either offer the 1941 partition borders to Albania and Bulgaria or make offers separately for them"
- yugofocus.7.a: "Offer the 1941 partition borders"
- yugofocus.7.b: "Offer the 1941 partition borders, but keep the territory of Novi pazar"
- yugofocus.7.c: "Make separate offers"
 
- yugofocus.8.t: "What areas should we offer to Albania?"
- yugofocus.8.desc: "We have various options from historical, to minimal offers, or even to nothing"
- yugofocus.8.c: "Offer minimal territories"
- yugofocus.8.d: "We won't give to Albania anything"
 
- yugofocus.9.t: "What areas should we offer to Bulgaria?"
- yugofocus.9.desc: "We have can offer the historical borders, or just Macedonia or even nothing"
- yugofocus.9.b: "Offer the 1941 partition borders, but additionally West Macedonia too"
- yugofocus.9.c: "Offer only East Macedonia"
- yugofocus.9.d: "Offer only Macedonia"
- yugofocus.9.e: "We won't give to Bulgaria anything"
 
- yugofocus.10.t: "Should we release the Sandzak of Novi Pazar?"
- yugofocus.10.d: "In 1878 the pesent day novi Pazar Sandzak was formed under the influence of Austria-Hungary. Upon the annexation of Bosnia-Herzegovina the Austrian troops withdrew and in 1913 the region was split between Serbia and Montenegro, meanwhile the population largely remained muslim. Should we give them their own autonomy?"
- yugofocus.10.a: "Never!"
- yugofocus.10.b: "Of course!"
- yugofocus.10.c: "It should be attached to Bosnia"
 
- yugofocus.11.t: "Conficting claims of the member nations"
- yugofocus.11.d: "Montenegro got a large amount of lands in 1913 which were also laimed by us and by Albanians. We must solve how to divide it between us permanently."
- yugofocus.11.a: "Preserve the 1913 borders"
- yugofocus.11.b: "Detach the Albanian territories from Montenegro and compensate them with Northern Sandzak"
- yugofocus.11.c: "Give Montenegro all their claims"
 
  yugorevolt.1.t: "Yugoslav partisans capture Belgrade"
  yugorevolt.1.d: "Today the Yugoslav partisans captured Belgrade, essentially lifting the German occupation of Serbia, seizing it as a strategic holdout in the Balkans, and severing German communication lines between Greece and Hungary."
