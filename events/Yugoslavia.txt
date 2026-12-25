@@ -435,11 +435,8 @@ country_event = {
 						original_tag = SLV
 						original_tag = KOS
 						original_tag = MNT
-						original_tag = BNT
-						original_tag = DLM
-						original_tag = FIU
-						original_tag = TRS
-						original_tag = VOJ
+						original_tag = HUN
+						original_tag = ROM
 					}
 				}
 				GER = { annex_country = { target = PREV transfer_troops = no } }
@@ -546,86 +543,6 @@ country_event = {
 					limit = { YUG = { owns_state = 804 } }
 					transfer_state = 804
 				}
-				if = {
-					limit = { YUG = { owns_state = 852 } }
-					transfer_state = 852
-				}
-				if = {
-					limit = { YUG = { owns_state = 1098 } }
-					transfer_state = 1098
-				}
-				if = {
-					limit = { YUG = { owns_state = 1100 } }
-					transfer_state = 1100
-				}
-				if = {
-					limit = { YUG = { owns_state = 1101 } }
-					transfer_state = 1101
-				}
-				if = {
-					limit = { YUG = { owns_state = 1102 } }
-					transfer_state = 1102
-				}
-				if = {
-					limit = { YUG = { owns_state = 1103 } }
-					transfer_state = 1103
-				}
-				if = {
-					limit = { YUG = { owns_state = 1104 } }
-					transfer_state = 1104
-				}
-				if = {
-					limit = { YUG = { owns_state = 1105 } }
-					transfer_state = 1105
-				}
-				if = {
-					limit = { YUG = { owns_state = 1106 } }
-					transfer_state = 1106
-				}
-				if = {
-					limit = { YUG = { owns_state = 1107 } }
-					transfer_state = 1107
-				}
-				if = {
-					limit = { YUG = { owns_state = 1108 } }
-					transfer_state = 1108
-				}
-				if = {
-					limit = { YUG = { owns_state = 1109 } }
-					transfer_state = 1109
-				}
-				if = {
-					limit = { YUG = { owns_state = 1110 } }
-					transfer_state = 1110
-				}
-				if = {
-					limit = { YUG = { owns_state = 1111 } }
-					transfer_state = 1111
-				}
-				if = {
-					limit = { YUG = { owns_state = 1112 } }
-					transfer_state = 1112
-				}
-				if = {
-					limit = { YUG = { owns_state = 1113 } }
-					transfer_state = 1113
-				}
-				if = {
-					limit = { YUG = { owns_state = 1114 } }
-					transfer_state = 1114
-				}
-				if = {
-					limit = { YUG = { owns_state = 1115 } }
-					transfer_state = 1115
-				}
-				if = {
-					limit = { YUG = { owns_state = 1116 } }
-					transfer_state = 1116
-				}
-				if = {
-					limit = { YUG = { owns_state = 1117 } }
-					transfer_state = 1117
-				}
 			}
 			puppet = CRO
 			annex_country = { target = YUG transfer_troops = no }
@@ -633,35 +550,6 @@ country_event = {
 			hidden_effect = {
 				set_global_flag = GER_fate_of_yugoslavia_puppet_CRO_annex_YUG
 				news_event = { hours = 6 id = news.169 }
-				104 = { add_core_of = CRO }
-				804 = { add_core_of = CRO }
-				1114 = { add_core_of = CRO }
-				1115 = { add_core_of = CRO }
-				1116 = { add_core_of = CRO }
-				1117 = { add_core_of = CRO }
-				1108 = {
-					add_core_of = CRO
-					remove_claim_by = CRO
-					remove_core_of = MNT
-					remove_core_of = DLM
-					add_core_of = DLM
-				}
-				1110 = {
-					add_core_of = CRO
-					remove_claim_by = CRO
-					remove_core_of = DLM
-					remove_core_of = BOS
-					remove_core_of = HRZ
-					add_core_of = DLM
-				}
-				1113 = {
-					add_core_of = CRO
-					remove_claim_by = CRO
-					remove_core_of = SER
-					remove_core_of = SLA
-					remove_core_of = VOJ
-					add_core_of = SLA # to keep the original order
-				}
 			}
 			GER_yugoslavia_modify_mefo_bills_or_economy_of_conquest = yes
 			GER_seize_gold_reserves_in_europe_peacefully = yes
@@ -743,87 +631,7 @@ country_event = {
 				if = {
 					limit = { YUG = { owns_state = 804 } }
 					transfer_state = 804
-				}
-				if = {
-					limit = { YUG = { owns_state = 852 } }
-					transfer_state = 852
-				}
-				if = {
-					limit = { YUG = { owns_state = 1098 } }
-					transfer_state = 1098
-				}
-				if = {
-					limit = { YUG = { owns_state = 1100 } }
-					transfer_state = 1100
-				}
-				if = {
-					limit = { YUG = { owns_state = 1101 } }
-					transfer_state = 1101
-				}
-				if = {
-					limit = { YUG = { owns_state = 1102 } }
-					transfer_state = 1102
-				}
-				if = {
-					limit = { YUG = { owns_state = 1103 } }
-					transfer_state = 1103
-				}
-				if = {
-					limit = { YUG = { owns_state = 1104 } }
-					transfer_state = 1104
-				}
-				if = {
-					limit = { YUG = { owns_state = 1105 } }
-					transfer_state = 1105
-				}
-				if = {
-					limit = { YUG = { owns_state = 1106 } }
-					transfer_state = 1106
-				}
-				if = {
-					limit = { YUG = { owns_state = 1107 } }
-					transfer_state = 1107
-				}
-				if = {
-					limit = { YUG = { owns_state = 1108 } }
-					transfer_state = 1108
-				}
-				if = {
-					limit = { YUG = { owns_state = 1109 } }
-					transfer_state = 1109
-				}
-				if = {
-					limit = { YUG = { owns_state = 1110 } }
-					transfer_state = 1110
-				}
-				if = {
-					limit = { YUG = { owns_state = 1111 } }
-					transfer_state = 1111
-				}
-				if = {
-					limit = { YUG = { owns_state = 1112 } }
-					transfer_state = 1112
-				}
-				if = {
-					limit = { YUG = { owns_state = 1113 } }
-					transfer_state = 1113
-				}
-				if = {
-					limit = { YUG = { owns_state = 1114 } }
-					transfer_state = 1114
-				}
-				if = {
-					limit = { YUG = { owns_state = 1115 } }
-					transfer_state = 1115
-				}
-				if = {
-					limit = { YUG = { owns_state = 1116 } }
-					transfer_state = 1116
-				}
-				if = {
-					limit = { YUG = { owns_state = 1117 } }
-					transfer_state = 1117
-				}
+				}				
 			}
 			puppet = CRO
 			puppet = YUG
@@ -832,35 +640,6 @@ country_event = {
 			hidden_effect = {
 				set_global_flag = GER_fate_of_yugoslavia_puppet_CRO_YUG
 				news_event = { hours = 6 id = news.169 }
-				104 = { add_core_of = CRO }
-				804 = { add_core_of = CRO }
-				1114 = { add_core_of = CRO }
-				1115 = { add_core_of = CRO }
-				1116 = { add_core_of = CRO }
-				1117 = { add_core_of = CRO }
-				1108 = {
-					add_core_of = CRO
-					remove_claim_by = CRO
-					remove_core_of = MNT
-					remove_core_of = DLM
-					add_core_of = DLM
-				}
-				1110 = {
-					add_core_of = CRO
-					remove_claim_by = CRO
-					remove_core_of = DLM
-					remove_core_of = BOS
-					remove_core_of = HRZ
-					add_core_of = DLM
-				}
-				1113 = {
-					add_core_of = CRO
-					remove_claim_by = CRO
-					remove_core_of = SER
-					remove_core_of = SLA
-					remove_core_of = VOJ
-					add_core_of = SLA # to keep the original order
-				}
 			}
 		}
 	}

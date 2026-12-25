@@ -5737,12 +5737,6 @@ focus_tree = {
 			977 = { add_claim_by = ROOT }
 			980 = { add_claim_by = ROOT }
 			8 = { add_claim_by = ROOT }
-			IF = {
-				limit = {
-					1082 = { is_owned_by = BEL }
-				}
-				1082 = { add_claim_by = ROOT }
-			}
 
 		}
 	}
@@ -5759,15 +5753,12 @@ focus_tree = {
 			has_full_control_of_state = 308
 			has_full_control_of_state = 691
 			has_full_control_of_state = 687
-			has_full_control_of_state = 1091
 			has_full_control_of_state = 310
 			has_full_control_of_state = 274
 			has_full_control_of_state = 681
 			has_full_control_of_state = 275
 			has_full_control_of_state = 719
 			has_full_control_of_state = 422
-			has_full_control_of_state = 1092
-			has_full_control_of_state = 1093
 		}
 		prerequisite = { focus = HOL_the_united_netherlands }
 		will_lead_to_war_with = FRA
@@ -5788,15 +5779,12 @@ focus_tree = {
 			add_state_claim = 308
 			add_state_claim = 691
 			add_state_claim = 687
-			add_state_claim = 1091
 			add_state_claim = 310
 			add_state_claim = 274
 			add_state_claim = 681
 			add_state_claim = 275
 			add_state_claim = 719
 			add_state_claim = 422
-			add_state_claim = 1092
-			add_state_claim = 1093
 
 			custom_effect_tooltip = generic_skip_one_line_tt
 

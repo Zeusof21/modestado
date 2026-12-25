@@ -611,10 +611,6 @@ ITA_missiolini_occupy_albania_success_effect = {
 				add_compliance = 5
 				add_resistance = -5
 			}
-			1129 = { #NORTH ALBANIA
-				add_compliance = 5
-				add_resistance = -5
-			}
 		}
 
 		custom_effect_tooltip = ITA_missiolini_occupy_albania_subject_effects
@@ -666,18 +662,6 @@ ITA_missiolini_occupy_albania_success_effect = {
 			}
 			if = {
 				limit = {
-					1129 = {
-						is_fully_controlled_by = ROOT
-						has_resistance = yes
-					}
-				}
-				1129 = { #NORTH ALBANIA
-					add_compliance = 5
-					add_resistance = -5
-				}
-			}
-			if = {
-				limit = {
 					has_subject_autonomy_feature = yes
 					any_other_country = {
 						original_tag = ALB
@@ -714,10 +698,6 @@ ITA_missiolini_occupy_albania_success_effect = {
 				add_resistance = -5
 			}
 			934 = { #SHKÖDER
-				add_compliance = 5
-				add_resistance = -5
-			}
-			1129 = { #NORTH ALBANIA
 				add_compliance = 5
 				add_resistance = -5
 			}
@@ -766,18 +746,6 @@ ITA_missiolini_occupy_albania_success_effect = {
 					}
 				}
 				934 = { #SHKÖDER
-					add_compliance = 5
-					add_resistance = -5
-				}
-			}
-			if = {
-				limit = {
-					1129 = {
-						is_fully_controlled_by = ROOT
-						has_resistance = yes
-					}
-				}
-				1129 = { #NORTH ALBANIA
 					add_compliance = 5
 					add_resistance = -5
 				}

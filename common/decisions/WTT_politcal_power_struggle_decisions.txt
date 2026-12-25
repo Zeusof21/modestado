@@ -7782,7 +7782,7 @@ CHI_political_power_struggle = {
 			has_country_flag = wtt_political_struggle
 		}
 
-		targets = { GXC YUN SHX XSM SIK GDC XIC SND KHM NXM GSM SIC HBC XIK }
+		targets = { GXC YUN SHX XSM SIK GDC XIC SND KHM NXM GSM SIC HBC }
 		targets_dynamic = yes
 
 		target_trigger = {

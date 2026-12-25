@@ -190,11 +190,11 @@ units= {
 	### SUBMARINE FORCE ###
 	fleet = {
 		name = "Submarine Base Force"			
-		naval_base = 13414 # Guantanamo Bay
+		naval_base = 1562 # San Diego
 		task_force = {				
 			name = "Submarine Base Force"			
-			location = 13414 # Guantanamo Bay
-			ship = { name = "USS Richmond" definition = light_cruiser start_experience_factor = 0.25 equipment = { ship_hull_cruiser_1 = { amount = 1 owner = USA version_name = "Omaha Class" } } }				
+			location = 1562 # San Diego
+			ship = { name = "USS Richmond" definition = light_cruiser start_experience_factor = 0.25 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = USA version_name = "Omaha Class" } } }				
 			ship = { name = "USS Litchfield" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = USA version_name = "Clemson Class" } } }		
 		}
 		task_force = {					

@@ -57,14 +57,6 @@ country_event = {
 			}
 			IF = {
 				limit = {
-					EHB = {
-						is_subject_of = ROOT
-					}
-				}
-				annex_country = { target = EHB transfer_troops = yes }
-			}
-			IF = {
-				limit = {
 					MAN = {
 						is_subject_of = ROOT
 						NOT = {

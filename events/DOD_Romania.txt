@@ -2019,11 +2019,8 @@ country_event = {
 			transfer_state = 9
 			transfer_state = 69
 			transfer_state = 972
-			transfer_state = 1134
 			transfer_state = 75
 			transfer_state = 74
-			transfer_state = 1135
-			transfer_state = 72
 		}
 		if = {
 			limit = {
@@ -2031,26 +2028,18 @@ country_event = {
 			}
 			HUN = {
 				transfer_state = 664 #might as well throw them a bone
-				transfer_state = 1132
 			}
 			else = { #Need to get rid of everything
-				SLO = {
-					transfer_state = 664
-					add_state_core = 664
-					transfer_state = 1132
-					add_state_core = 1132
-				}
+				SLO = { transfer_state = 664 }
 			}
 		}
 		SLO = {
 			transfer_state = 70
 			transfer_state = 71
 			transfer_state = 73
-			transfer_state = 1133
 			add_state_core = 70
 			add_state_core = 71
 			add_state_core = 73
-			add_state_core = 1133
 
 		}
 		ROM = {

@@ -469,18 +469,6 @@ guianas_category = {
 				969 = { add_core_of = ROOT }
 			}
 
-			# Guayana Esequiba
-			IF =  {
-				limit = {
-					NOT = {
-						1091 = {
-							is_core_of = ROOT
-						}
-					}
-				}
-				1091 = { add_core_of = ROOT }
-			}
-
 			hidden_effect = {
 				# Guianan Rainforest
 				IF =  {

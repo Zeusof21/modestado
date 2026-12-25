@@ -1863,12 +1863,6 @@
 				}
 			}
 			annex_country = { target = MEN transfer_troops = yes }
-			EHB = {
-				every_army_leader = {
-					set_nationality = MAN
-				}
-			}
-			annex_country = { target = EHB transfer_troops = yes }
 		}
 	}
 
@@ -3238,22 +3232,6 @@
 					transfer_troops = yes
 				}	
 			}
-			IF = {
-				limit = {
-					EHB = {
-						is_subject_of = ROOT
-					}
-				}
-				EHB = {
-					every_army_leader = {
-						set_nationality = ROOT
-					}
-				}
-				annex_country = {
-					target = EHB
-					transfer_troops = yes
-				}	
-			}
 			hidden_effect = {
 				614 = { add_core_of = ROOT }
 				608 = { add_core_of = ROOT }
@@ -3613,22 +3591,6 @@
 				}
 				annex_country = {
 					target = MEN
-					transfer_troops = yes
-				}	
-			}
-			IF = {
-				limit = {
-					EHB = {
-						is_subject_of = ROOT
-					}
-				}
-				EHB = {
-					every_army_leader = {
-						set_nationality = ROOT
-					}
-				}
-				annex_country = {
-					target = EHB
 					transfer_troops = yes
 				}	
 			}

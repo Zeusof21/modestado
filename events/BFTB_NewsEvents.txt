@@ -158,7 +158,6 @@ news_event = {
 					OR = {
 						106 = { has_state_flag = BUL_bulgarian_reintegration_campaign_flag }
 						803 = { has_state_flag = BUL_bulgarian_reintegration_campaign_flag }
-						1127 = { has_state_flag = BUL_bulgarian_reintegration_campaign_flag }
 					}
 				}
 				AND = {
@@ -193,7 +192,6 @@ news_event = {
 						OR = {
 							106 = { has_state_flag = BUL_bulgarian_reintegration_campaign_flag }
 							803 = { has_state_flag = BUL_bulgarian_reintegration_campaign_flag }
-							1127 = { has_state_flag = BUL_bulgarian_reintegration_campaign_flag }
 						}
 					}
 					AND = {

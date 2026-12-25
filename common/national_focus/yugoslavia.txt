@@ -521,15 +521,6 @@ focus_tree = {
 						
 					}
 				}
-				if = {
-					limit = {
-						AND = {
-							1099 = { is_owned_by = SLV }
-							SLV = { is_puppet_of = ROOT }
-						}
-					}
-					country_event = yugofocus.1
-				}
 			}
 		}
 	}
@@ -555,17 +546,6 @@ focus_tree = {
 				controls_state = 103
 				controls_state = 852
 				controls_state = 163
-				controls_state = 1098
-				controls_state = 1100
-				controls_state = 1101
-				controls_state = 1102
-				controls_state = 1103
-				controls_state = 1104
-				controls_state = 1105
-				controls_state = 1106
-				controls_state = 1107
-				controls_state = 1111
-				controls_state = 1112
 			}
 			is_subject = no
 		}
@@ -723,27 +703,6 @@ focus_tree = {
 						
 					}
 				}
-				if = {
-					limit = {
-						AND = {
-							1113 = { is_owned_by = CRO }
-							CRO = { is_puppet_of = ROOT }
-						}
-					}
-					country_event = yugofocus.2
-				}
-				if = {
-					limit = {
-						1110 = { is_owned_by = ROOT }
-					}
-					country_event = yugofocus.3
-				}
-				if = {
-					limit = {
-						1108 = { is_owned_by = ROOT }
-					}
-					country_event = yugofocus.4
-				}
 			}
 		}
 	}
@@ -765,27 +724,8 @@ focus_tree = {
 		}
 
 		available = {
-			AND = {
-			OR = {
-				controls_state = 109
-				controls_state = 103
-				controls_state = 852
-				controls_state = 1098
-				controls_state = 1100
-				controls_state = 1101
-				controls_state = 1102
-				controls_state = 1103
-				controls_state = 1104
-				controls_state = 1105
-				controls_state = 1111
-				controls_state = 1112
-			}
-			OR = {
-				controls_state = 1109
-				controls_state = 1106
-				controls_state = 163
-			}
-			}
+			controls_state = 109
+			controls_state = 103
 			is_subject = no
 		}
 
@@ -805,66 +745,9 @@ focus_tree = {
 				CRO = {
 					custom_effect_tooltip = create_two_units_tt
 				}
-				release_puppet = DLM 
-				DLM = { custom_effect_tooltip = create_one_units_tt }
 			}
-			
-			hidden_effect = {
-				if = {
-					limit = { DLM = { exists = no } }
-					release_puppet = DLM 
-					set_autonomy = { target = DLM autonomy_state = autonomy_integrated_puppet }
-					DLM = { save_event_target_as = released_nation_target }
-				}
-				else = {
-					create_dynamic_country = {
-						original_tag = DLM
-						
-						save_event_target_as = released_nation_target
-						PREV = {
-							every_owned_state = {
-								limit = { is_core_of = DLM }
-								PREV.PREV = { transfer_state = PREV }
-							}
-						}
-						PREV = {
-							puppet = PREV
-							set_autonomy = { target = PREV autonomy_state = autonomy_integrated_puppet }
-
-						}
-						set_country_flag = yug_dlamatia_flag
-					}
-				}
-				event_target:released_nation_target = {
-					division_template = {
-						name = "Yugoslavian Division"
-						priority = 1
-						division_names_group = YUG_INF_01
-						regiments = {
-							infantry = { x = 0 y = 0 }
-							infantry = { x = 0 y = 1 }
-							infantry = { x = 0 y = 2 }
-				
-							infantry = { x = 1 y = 0 }
-							infantry = { x = 1 y = 1 }
-							infantry = { x = 1 y = 2 }
-				
-							infantry = { x = 2 y = 0 }
-							infantry = { x = 2 y = 1 }
-						}
-						support = {
-							engineer = { x = 0 y = 0 }
-						}
-					}
-					random_owned_controlled_state = {
-						limit = { PREV = { has_full_control_of_state = PREV } }
-						create_unit = {
-							division = "name = \"Dalmatian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
-							owner = PREV
-						}
-					}
-				}
-			}
+			custom_effect_tooltip = release_dalmatia_tt
+			custom_effect_tooltip = release_dalmatia_units_tt
 			
 			hidden_effect = {
 				if = {
@@ -984,33 +867,6 @@ focus_tree = {
 							}
 						}
 					}
-				}
-				if = {
-					limit = {
-						AND = {
-							1113 = { is_owned_by = CRO }
-							CRO = { is_puppet_of = ROOT }
-						}
-					}
-					country_event = yugofocus.2
-				}
-				if = {
-					limit = {
-						AND = {
-							1110 = { is_owned_by = DLM }
-							DLM = { is_puppet_of = ROOT }
-						}
-					}
-					country_event = yugofocus.3
-				}
-				if = {
-					limit = {
-						AND = {
-							1108 = { is_owned_by = DLM }
-							DLM = { is_puppet_of = ROOT }
-						}
-					}
-					country_event = yugofocus.4
 				}
 			}
 		}
@@ -1259,45 +1115,6 @@ focus_tree = {
 	}
 	
 	focus = {
-		id = YUG_dissolve_bosnia
-		icon = GFX_focus_dissolve_bosnia
-		prerequisite = { focus = YUG_united_autonomous_croatia }
-		mutually_exclusive = { focus = YUG_safeguard_bosnia }
-		mutually_exclusive = { focus = YUG_divide_bosnia }
-		x = 2
-		y = 1
-		relative_position_id = YUG_devolved_croatia
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 40
-		}
-
-		available = {
-			controls_state = 104
-			controls_state = 804
-			controls_state = 1114
-			controls_state = 1115
-			controls_state = 1116
-			controls_state = 1117
-			is_subject = no
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER FOCUS_FILTER_STABILITY }
-		completion_reward = {
-			country_event = yugofocus.5
-		}
-	}
-	
-	focus = {
 		id = YUG_dissolve_serbia
 		icon = GFX_focus_YUG_dissolve_serbia
 		prerequisite = { focus = YUG_limited_self_government }
@@ -1490,18 +1307,18 @@ focus_tree = {
 						}
 					}
 					if = {
-						limit = { VOJ = { exists = no } }
-						release_puppet = VOJ 
-						set_autonomy = { target = VOJ autonomy_state = autonomy_integrated_puppet }
-						VOJ = { save_event_target_as = released_nation_target }
+						limit = { TRA = { exists = no } }
+						release_puppet = TRA 
+						set_autonomy = { target = TRA autonomy_state = autonomy_integrated_puppet }
+						TRA = { save_event_target_as = released_nation_target }
 					}
 					else = {
 						create_dynamic_country = {
-							original_tag = VOJ
+							original_tag = TRA
 							save_event_target_as = released_nation_target
 							PREV = {
 								every_owned_state = {
-									limit = { is_core_of = VOJ }
+									limit = { is_core_of = TRA }
 									PREV.PREV = { transfer_state = PREV }
 								}
 							}
@@ -1775,8 +1592,6 @@ focus_tree = {
 		available = {
 			controls_state = 109
 			controls_state = 103
-			controls_state = 1111
-			controls_state = 1112
 		}
 
 		bypass = {
@@ -1789,28 +1604,10 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
 
 		completion_reward = {
-			1115 = { add_core_of = CRO }
-			804 = { add_core_of = CRO }
-			1110 = { add_core_of = CRO }
-			1113 = { remove_core_of = CRO }
 			remove_ideas = YUG_idea_croatian_opposition
 			add_timed_idea = {
 				idea = YUG_idea_croats_suppressed
 				days = 1250
-			}
-			hidden_effect = {
-				1110 = {
-					remove_core_of = DLM
-					remove_claim_by = CRO
-					add_core_of = DLM
-				}
-				1113 = {
-					remove_core_of = SLA
-					remove_core_of = VOJ
-					add_claim_by = CRO
-					add_core_of = SLA
-					add_core_of = VOJ # to keep the original order
-				}
 			}
 		}
 	}
@@ -1893,12 +1690,6 @@ focus_tree = {
 				remove_core_of = ROOT
 			}
 			853 = {
-				remove_core_of = ROOT
-			}
-			1099 = {
-				remove_core_of = ROOT
-			}
-			1100 = {
 				remove_core_of = ROOT
 			}
 		}
@@ -2006,19 +1797,6 @@ focus_tree = {
 					}
 				}
 				transfer_state = 803
-				if = {		
-					limit = {
-						1127 = {
-							OWNER = {
-								OR = {
-									tag = ROOT
-									is_subject_of = ROOT
-								}
-							}
-						}
-					}
-				}
-				transfer_state = 1127
 			}
 			106 = {
 				remove_core_of = ROOT
@@ -2312,14 +2090,6 @@ focus_tree = {
 			163 = { remove_core_of = ROOT }
 			736 = { remove_core_of = ROOT }
 			852 = { remove_core_of = ROOT }
-			1095 = { remove_claim_by = ROOT }
-			1096 = { remove_core_of = ROOT }
-			1097 = { remove_core_of = ROOT }
-			1098 = { remove_core_of = ROOT }
-			1101 = { remove_core_of = ROOT }
-			1102 = { remove_core_of = ROOT }
-			1103 = { remove_core_of = ROOT }
-			1107 = { remove_core_of = ROOT }
 			if = {
 				limit = {
 					GER = {
@@ -2966,21 +2736,6 @@ focus_tree = {
 				109 = {
 					add_building_construction = { type = bunker province = 11594 level = 3 instant_build = yes }
 					add_building_construction = { type = bunker province = 9611 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 624 level = 3 instant_build = yes }
-				}
-				1104 = {
-					add_building_construction = { type = bunker province = 13252 level = 3 instant_build = yes }
-				}
-				1106 = {
-					add_building_construction = { type = bunker province = 3924 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 13429 level = 3 instant_build = yes }
-				}
-				1109 = {
-					add_building_construction = { type = bunker province = 984 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 3974 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 11901 level = 3 instant_build = yes }
-				}
-				1112 = {
 					add_building_construction = { type = bunker province = 3627 level = 3 instant_build = yes }
 				}
 			}
@@ -2992,68 +2747,35 @@ focus_tree = {
 					add_building_construction = { type = bunker province = 9627 level = 3 instant_build = yes }
 					add_building_construction = { type = bunker province = 6650 level = 3 instant_build = yes }
 				}
-				109 = {
-					add_building_construction = { type = bunker province = 11594 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 9611 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 624 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 11581 level = 3 instant_build = yes }
-				}
-				1104 = {
-					add_building_construction = { type = bunker province = 13252 level = 3 instant_build = yes }
-				}
-				1106 = {
-					add_building_construction = { type = bunker province = 3924 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 13429 level = 3 instant_build = yes }
-				}
-				1109 = {
+				103 = {
+					add_building_construction = { type = bunker province = 11564 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 11901 level = 3 instant_build = yes }
 					add_building_construction = { type = bunker province = 984 level = 3 instant_build = yes }
 					add_building_construction = { type = bunker province = 3974 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 11901 level = 3 instant_build = yes }
-				}
-				1111 = {
-					add_building_construction = { type = bunker province = 3592 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 3924 level = 3 instant_build = yes }
 					add_building_construction = { type = bunker province = 3601 level = 3 instant_build = yes }
 				}
-				1112 = {
+				109 = {
+					add_building_construction = { type = bunker province = 11564 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 9611 level = 3 instant_build = yes }
 					add_building_construction = { type = bunker province = 3627 level = 3 instant_build = yes }
 				}
 			}
 			else = {
 				103 = {
-					add_building_construction = { type = bunker province = 591 level = 3 instant_build = yes }
-				}
-				109 = {
-					add_building_construction = { type = bunker province = 11594 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 9611 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 624 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 11581 level = 3 instant_build = yes }
-				}
-				1104 = {
-					add_building_construction = { type = bunker province = 13252 level = 3 instant_build = yes }
-				}
-				1106 = {
-					add_building_construction = { type = bunker province = 3924 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 13429 level = 3 instant_build = yes }
-				}
-				1109 = {
+					add_building_construction = { type = bunker province = 11564 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 11901 level = 3 instant_build = yes }
 					add_building_construction = { type = bunker province = 984 level = 3 instant_build = yes }
 					add_building_construction = { type = bunker province = 3974 level = 3 instant_build = yes }
-					add_building_construction = { type = bunker province = 11901 level = 3 instant_build = yes }
-				}
-				1111 = {
-					add_building_construction = { type = bunker province = 3592 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 3924 level = 3 instant_build = yes }
 					add_building_construction = { type = bunker province = 3601 level = 3 instant_build = yes }
 				}
-				1112 = {
+				109 = {
+					add_building_construction = { type = bunker province = 11564 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 9611 level = 3 instant_build = yes }
 					add_building_construction = { type = bunker province = 3627 level = 3 instant_build = yes }
-				}
-			}
-			if = {
-				limit = {
-					controls_state = 1099
-				}
-				1099 = {
-					add_building_construction = { type = bunker province = 6672 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 11581 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 3592 level = 3 instant_build = yes }
 				}
 			}
 		}
@@ -3425,19 +3147,14 @@ focus_tree = {
 						original_tag = SER
 						original_tag = SLV
 						original_tag = CRO
-						original_tag = SLA
-						original_tag = DLM
 						original_tag = MNT
 						original_tag = KOS
 						original_tag = BOS
 						original_tag = HRZ
-						original_tag = NOV
 						original_tag = MAC
-						original_tag = BNT
-						original_tag = VOJ
+						original_tag = TRA
+						original_tag = HUN
 						original_tag = BUL
-						original_tag = FIU
-						original_tag = TRS
 					}
 					is_subject_of = ROOT
 				}
@@ -4742,7 +4459,7 @@ focus_tree = {
 							original_tag = BOS
 							original_tag = HRZ
 							original_tag = MAC
-							original_tag = BNT
+							original_tag = TRA
 							original_tag = HUN
 							original_tag = BUL
 						}
@@ -5240,28 +4957,6 @@ focus_tree = {
 					}
 				}
 				803 = {
-					add_extra_state_shared_building_slots = 1
-					add_building_construction = {
-						type = infrastructure
-						level = 1
-						instant_build = yes
-					}
-				}
-			}
-
-			if = {
-				limit = {
-					1127 = {
-						controller = {
-							OR = {
-								tag = ROOT
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				1127 = {
 					add_extra_state_shared_building_slots = 1
 					add_building_construction = {
 						type = infrastructure
@@ -6897,13 +6592,13 @@ focus_tree = {
 
 		available = {
 			OR = {
-				has_full_control_of_state = 1106
+				has_full_control_of_state = 103
 				any_other_country = {
 					OR = {
 						is_in_faction_with = ROOT
 						is_subject_of = ROOT
 					}
-					has_full_control_of_state = 1106
+					has_full_control_of_state = 103
 				}
 			}
 		}
@@ -6919,7 +6614,7 @@ focus_tree = {
 
 
 		completion_reward = {
-			1106 = {
+			103 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = dockyard
@@ -7195,14 +6890,6 @@ focus_tree = {
 
 		available = {
 			OR = {
-				has_full_control_of_state = 1104
-				any_other_country = {
-					OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-					has_full_control_of_state = 1104
-				}
 				has_full_control_of_state = 103
 				any_other_country = {
 					OR = {
@@ -7211,38 +6898,6 @@ focus_tree = {
 					}
 					has_full_control_of_state = 103
 				}
-				has_full_control_of_state = 1109
-				any_other_country = {
-					OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-					has_full_control_of_state = 1109
-				}
-				has_full_control_of_state = 1106
-				any_other_country = {
-					OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-					has_full_control_of_state = 1106
-				}
-				has_full_control_of_state = 1110
-				any_other_country = {
-					OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-					has_full_control_of_state = 1110
-				}
-				has_full_control_of_state = 1108
-				any_other_country = {
-					OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-					has_full_control_of_state = 1108
-				}
 				has_full_control_of_state = 105
 				any_other_country = {
 					OR = {
@@ -7250,14 +6905,6 @@ focus_tree = {
 						is_subject_of = ROOT
 					}
 					has_full_control_of_state = 105
-				}
-				has_full_control_of_state = 1118
-				any_other_country = {
-					OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-					has_full_control_of_state = 1118
 				}
 			}
 		}
@@ -7274,45 +6921,6 @@ focus_tree = {
 
 		completion_reward = {
 			#forts on coast and harbor
-			if = {
-				limit = { 
-					OR = {
-						has_full_control_of_state = 1107
-						any_other_country = {
-							OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-							has_full_control_of_state = 1107
-						}
-					} 
-				}
-				1107 = {
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt1
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt2
-					hidden_effect = {
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_coastal = yes
-							}
-							level = 2
-							instant_build = yes
-						}			
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_naval_base = yes
-							}
-							level = 1
-							instant_build = yes
-						}
-					}
-				}
-			}
-
 			if = {
 				limit = { 
 					OR = {
@@ -7351,163 +6959,7 @@ focus_tree = {
 					}
 				}
 			}
-
-			if = {
-				limit = { 
-					OR = {
-						has_full_control_of_state = 1109
-						any_other_country = {
-							OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-							has_full_control_of_state = 1109
-						}
-					} 
-				}
-				1109 = {
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt1
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt2
-					hidden_effect = {
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_coastal = yes
-							}
-							level = 2
-							instant_build = yes
-						}			
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_naval_base = yes
-							}
-							level = 1
-							instant_build = yes
-						}
-					}
-				}
-			}
-
-			if = {
-				limit = { 
-					OR = {
-						has_full_control_of_state = 1106
-						any_other_country = {
-							OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-							has_full_control_of_state = 1106
-						}
-					} 
-				}
-				1106 = {
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt1
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt2
-					hidden_effect = {
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_coastal = yes
-							}
-							level = 2
-							instant_build = yes
-						}			
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_naval_base = yes
-							}
-							level = 1
-							instant_build = yes
-						}
-					}
-				}
-			}
-
-			if = {
-				limit = { 
-					OR = {
-						has_full_control_of_state = 1110
-						any_other_country = {
-							OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-							has_full_control_of_state = 1110
-						}
-					} 
-				}
-				1110 = {
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt1
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt2
-					hidden_effect = {
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_coastal = yes
-							}
-							level = 2
-							instant_build = yes
-						}			
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_naval_base = yes
-							}
-							level = 1
-							instant_build = yes
-						}
-					}
-				}
-			}
-
-			if = {
-				limit = { 
-					OR = {
-						has_full_control_of_state = 1108
-						any_other_country = {
-							OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-							has_full_control_of_state = 1108
-						}
-					} 
-				}
-				1108 = {
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt1
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt2
-					hidden_effect = {
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_coastal = yes
-							}
-							level = 2
-							instant_build = yes
-						}			
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_naval_base = yes
-							}
-							level = 1
-							instant_build = yes
-						}
-					}
-				}
-			}
-
+			
 			if = {
 				limit = { 
 					OR = {
@@ -7522,45 +6974,6 @@ focus_tree = {
 					} 
 				}
 				105 = {
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt1
-					custom_effect_tooltip = YUG_coastal_defense_effect_tt2
-					hidden_effect = {
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_coastal = yes
-							}
-							level = 2
-							instant_build = yes
-						}			
-						add_building_construction = {
-							type = coastal_bunker
-							province = {
-								all_provinces = yes
-								limit_to_naval_base = yes
-							}
-							level = 1
-							instant_build = yes
-						}
-					}
-				}
-			}
-
-			if = {
-				limit = { 
-					OR = {
-						has_full_control_of_state = 1118
-						any_other_country = {
-							OR = {
-						is_in_faction_with = ROOT
-						is_subject_of = ROOT
-					}
-							has_full_control_of_state = 1118
-						}
-					} 
-				}
-				1118 = {
 					custom_effect_tooltip = YUG_coastal_defense_effect_tt1
 					custom_effect_tooltip = YUG_coastal_defense_effect_tt2
 					hidden_effect = {

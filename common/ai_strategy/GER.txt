@@ -5202,7 +5202,7 @@ GER_im_getting_stalled_out_in_war_with_CZE_try_to_break_out_in_the_south_and_go_
 
 	ai_strategy = {
      	type = front_control
-	 	state = 1134
+	 	state = 972
 	 	state = 70
      	state_trigger = {
          	is_controlled_by = CZE
@@ -5215,7 +5215,7 @@ GER_im_getting_stalled_out_in_war_with_CZE_try_to_break_out_in_the_south_and_go_
 
 	ai_strategy = { #We want to cut aross to the Brno and Bratislava supply hubs and work from there
 		type = force_concentration_target_weight
-		state = 1134 #South Sudetenland
+		state = 972 #South Sudetenland
 		state = 75 # Moravia
 		#state = 70 #Western Slovakia
 

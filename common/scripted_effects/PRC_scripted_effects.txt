@@ -560,7 +560,6 @@ PRC_add_the_internal_enemy_idea = {
 		add_ideas = PRC_the_internal_enemy_KUM
 		add_ideas = PRC_the_internal_enemy_RNG
 		add_ideas = PRC_the_internal_enemy_HBC
-		add_ideas = PRC_the_internal_enemy_XIK
 	}
 }
 
@@ -635,10 +634,6 @@ PRC_add_the_internal_enemy_idea_upgrade = {
 		swap_ideas = {
 			remove_idea = PRC_the_internal_enemy_HBC
 			add_idea = PRC_the_internal_enemy_HBC_upgraded
-		}
-		swap_ideas = {
-			remove_idea = PRC_the_internal_enemy_XIK
-			add_idea = PRC_the_internal_enemy_XIK_upgraded
 		}
 	}
 }

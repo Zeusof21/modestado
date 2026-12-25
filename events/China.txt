@@ -49,7 +49,6 @@ country_event = {
 					target = HBC
 					type = annex_everything
 				}
-				annex_country = { target = EHB transfer_troops = yes }
 			}
 		}
 

@@ -952,7 +952,6 @@
 					tag = XSM
 					tag = TIB
 					tag = PRC
-					tag = XIK
 				}
 				has_government = communism
 			}
@@ -971,7 +970,6 @@
 							tag = XSM
 							tag = TIB
 							tag = PRC
-							tag = XIK
 						}
 						has_government = communism
 					}
@@ -1082,20 +1080,6 @@
 					}
 				}
 			}
-			if = {
-				limit = {
-					XIK = {
-						has_government = communism
-					}
-				}
-				ROOT = {
-					create_wargoal = {
-						type = annex_everything
-						target = XIK
-						expire = 0
-					}
-				}
-			}
 		}
 	}
 
@@ -1153,13 +1137,6 @@
 					has_war_with = ROOT
 				}
 			}
-			XIK = {
-				OR = {
-					exists = no
-					is_subject_of = ROOT
-					has_war_with = ROOT
-				}
-			}
 		}
 
 		cancel_if_invalid = yes
@@ -1180,7 +1157,6 @@
 						tag = SHX
 						tag = XSM
 						tag = SIK
-						tag = XIK
 					}
 				}
 				country_event = { id = wtt_china.1 }

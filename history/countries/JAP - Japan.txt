@@ -631,10 +631,6 @@ set_autonomy = {
 	target = MAN
 	autonomous_state = autonomy_wtt_imperial_protectorate
 }
-set_autonomy = {
-	target = EHB
-	autonomous_state = autonomy_wtt_imperial_protectorate
-}
 
 
 # Setup Politics 

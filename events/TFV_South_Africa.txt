@@ -35,9 +35,6 @@ country_event = {
 				transfer_state = 771
 				transfer_state = 770
 				transfer_state = 981
-				transfer_state = 1092
-				transfer_state = 1093
-				transfer_state = 1094
 			}
 		}
 		hidden_effect = {
@@ -171,7 +168,6 @@ country_event = {
 				TZN = { exists = no }
 			}
 			transfer_state = 546
-			transfer_state = 1094
 		}
 		if = {
 			limit = { 
@@ -214,36 +210,6 @@ country_event = {
 				}
 			}
 			puppet = UGA
-		}
-		if = {
-			limit = { 
-				BST = { exists = no }
-			}
-			transfer_state = 1092
-		}
-		if = {
-			limit = { 
-				BST = {
-					exists = yes
-					is_subject_of = ENG
-				}
-			}
-			puppet = BST
-		}
-		if = {
-			limit = { 
-				SWA = { exists = no }
-			}
-			transfer_state = 1093
-		}
-		if = {
-			limit = { 
-				SWA = {
-					exists = yes
-					is_subject_of = ENG
-				}
-			}
-			puppet = SWA
 		}
 		hidden_effect = {
 			news_event = { id = news.260 hours = 6 }
@@ -1935,14 +1901,6 @@ country_event = {
 				}
 				transfer_state = 546
 			}
-			if = {
-				limit = { 
-					SAF = { 
-						controls_state = 1094
-					} 
-				}
-				transfer_state = 1094
-			}
 		}
 		SAF = { puppet = TZN }
 	}
@@ -1960,14 +1918,6 @@ country_event = {
 					}
 				}
 				transfer_state = 546
-			}
-			if = {
-				limit = {
-					SAF = {
-						controls_state = 1094
-					}
-				}
-				transfer_state = 1094
 			}
 			hidden_effect = {
 				set_politics = {

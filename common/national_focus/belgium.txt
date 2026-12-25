@@ -763,7 +763,6 @@ focus_tree = {
 						state = 977
 						state = 34
 						state = 980
-						state = 1082
 					}
 				}
 				add_dynamic_modifier = {
@@ -893,7 +892,7 @@ focus_tree = {
 	
 		completion_reward = {
 
-			1082 = {
+			980 = {
 				damage_building = {
 					tags = dam_building
 					damage = 1 # levels of damage
@@ -3261,7 +3260,6 @@ focus_tree = {
 					is_core_of = BEL
 					is_fully_controlled_by = BEL
 					NOT = { state = 980 }
-					NOT = { state = 1082 }
 					free_building_slots = {
 						building = industrial_complex
 						size > 1
@@ -3280,7 +3278,6 @@ focus_tree = {
 					is_core_of = BEL
 					is_fully_controlled_by = BEL
 					NOT = { state = 980 }
-					NOT = { state = 1082 }
 					free_building_slots = {
 						building = arms_factory
 						size > 1
@@ -3337,51 +3334,6 @@ focus_tree = {
 				}
 			}
 			980 = {
-				increase_state_category = yes
-			}
-			IF = {
-				limit = {
-					1082 = {
-						is_core_of = ROOT
-						is_fully_controlled_by = ROOT
-						free_building_slots = {
-							building = industrial_complex
-							size > 1
-							include_locked = yes
-						}	
-					}
-				}
-				1082 = {
-					add_extra_state_shared_building_slots = 2
-					add_building_construction = {
-						type = industrial_complex
-						level = 2
-						instant_build = yes
-					}	
-				}
-			}
-			IF = {
-				limit = {
-					1082 = {
-						is_core_of = ROOT
-						is_fully_controlled_by = ROOT
-						free_building_slots = {
-							building = arms_factory
-							size > 1
-							include_locked = yes
-						}	
-					}
-				}
-				1082 = {
-					add_extra_state_shared_building_slots = 2
-					add_building_construction = {
-						type = arms_factory
-						level = 2
-						instant_build = yes
-					}	
-				}
-			}
-			1082 = {
 				increase_state_category = yes
 			}
 		}
@@ -4753,7 +4705,7 @@ focus = {
 					}
 
 					OR = {
-						1082 = {
+						980 = {
 							free_building_slots = {
 								building = bunker
 								size > 2
@@ -4825,7 +4777,7 @@ focus = {
 						NOT = { controls_province = 6560 }
 					}
 					AND = {
-						1082 = {
+						980 = {
 							free_building_slots = {
 								building = bunker
 								size < 3
@@ -4921,17 +4873,6 @@ focus = {
 			custom_effect_tooltip = BEL_belgian_maginot_tt
 
 			hidden_effect = {
-				1082 = {
-					add_building_construction = {
-						type = bunker
-						level = 3
-						instant_build = yes
-						province = {
-							id = 3488
-						}
-					}
-				}
-
 				980 = {
 					add_building_construction = {
 						type = bunker

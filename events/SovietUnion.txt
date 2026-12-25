@@ -2484,57 +2484,6 @@ country_event = {
 			}
 			GER = { transfer_state = 72 }
 		}
-		#PODKARPATSKA RUS
-		if = {
-			limit = {
-				73 = {
-					OR = {
-						is_controlled_by = SOV
-						any_other_country = {
-							controls_state = 73
-							is_in_faction_with = SOV
-							SOV = { is_faction_leader = yes }
-						}
-					}
-				}
-			}
-			GER = { transfer_state = 73 }
-		}
-		#BEREHOVO
-		if = {
-			limit = {
-				1132 = {
-					OR = {
-						is_controlled_by = SOV
-						any_other_country = {
-							controls_state = 1132
-							is_in_faction_with = SOV
-							SOV = { is_faction_leader = yes }
-						}
-					}
-				}
-			}
-			GER = { transfer_state = 1132 }
-		}
-		#SOBRANCE
-		if = {
-			limit = {
-				1133 = {
-					OR = {
-						is_controlled_by = SOV
-						any_other_country = {
-							controls_state = 1133
-							NOT = {	#no taking Slovakia from a comintern Slovakia/Czechoslovakia
-								owns_state = 1133
-							}
-							is_in_faction_with = SOV
-							SOV = { is_faction_leader = yes }
-						}
-					}
-				}
-			}
-			GER = { transfer_state = 1133 }
-		}
 
 		GER = { country_event = soviet.61 }
 	}

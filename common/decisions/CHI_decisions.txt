@@ -2398,7 +2398,6 @@ CHI_integrate_the_warlords = {
 					tag = GSM
 					tag = KHM
 					tag = HBC
-					tag = XIK
 				}
 			}
 		}
@@ -2798,37 +2797,6 @@ CHI_integrate_the_warlords = {
 					}
 				}
 			}
-			else_if = {
-				limit = { FROM = { tag = XIK } }
-				if = {
-					limit = {
-						FROM = {
-							not = {
-								has_completed_focus = CHI_personal_leadership
-							}
-						}
-					}
-					XIK = {
-						SIC_liu_wenhui = {
-							add_corps_commander_role = {
-								traits = { }
-								attack_skill = 2
-								defense_skill = 3
-								planning_skill = 1
-								logistics_skill = 1
-								skill = 2
-								legacy_id=-1
-							}
-						}
-					}
-					
-				}
-				FROM = {
-					every_unit_leader = {
-						set_nationality = ROOT
-					}
-				}
-			}
 		}
 	}	
 
@@ -2871,7 +2839,6 @@ CHI_integrate_the_warlords = {
 					tag = GSM
 					tag = KHM
 					tag = HBC
-					tag = XIK
 				}
 			}
 		}
@@ -2939,7 +2906,6 @@ CHI_integrate_the_warlords = {
 					tag = GSM
 					tag = KHM
 					tag = HBC
-					tag = XIK
 				}
 			}
 		}
@@ -4414,15 +4380,6 @@ political_actions = {
 					character = SIC_liu_xiang
 				}	
 				factor = 20 
-			}
-
-			modifier = {
-				original_tag = XIK
-				has_country_leader = {
-					ruling_only = yes
-					character = SIC_liu_wenhui
-				}	
-				factor = 5 
 			}
 
 		}
@@ -8018,8 +7975,6 @@ CHI_integrate_the_warlords_sea_cat = {
 		custom_cost_text = decision_cost_faction_influence_15_PP_125
 
 		target_array = global.is_chinese_warlord
-		target_array = KUM #Kumul Khanate is not present at the startup, so it must be added separately
-		target_array = XIK #Xikang is not present at the startup, so it must be added separately
 
 		target_trigger = {
 			FROM = {
@@ -8266,8 +8221,6 @@ CHI_integrate_the_warlords_sea_cat = {
 		custom_cost_text = decision_cost_faction_influence_10_PP_75
 
 		target_array = global.is_chinese_warlord
-		target_array = KUM #Kumul Khanate is not present at the startup, so it must be added separately
-		target_array = XIK #Xikang is not present at the startup, so it must be added separately
 
 		target_trigger = {
 			FROM = {
@@ -11421,23 +11374,6 @@ CHI_x_y_force_cat = {
 				}
 
 				SIC = {
-					give_military_access = ROOT
-				}
-			}
-
-			if = {
-				limit = {
-					XIK = {
-						exists = yes
-						NOT = { 
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							gives_military_access_to = ROOT
-						}
-					}
-				}
-
-				XIK = {
 					give_military_access = ROOT
 				}
 			}

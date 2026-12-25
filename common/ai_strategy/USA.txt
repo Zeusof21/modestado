@@ -1294,8 +1294,7 @@ USA_home_guard_pacific = {
 		type = put_unit_buffers
 		ratio = 0.15
 		states = {
-			378 # Southern California
-			1090 # Northern California
+			378 # California
 			385 # Oregon
 			386 # Washington
 		}
@@ -1327,11 +1326,7 @@ USA_home_guard_atlantic = {
 		type = put_unit_buffers
 		ratio = 0.15
 		states = {
-			357 # Maine
-			1084 # New Hampsire
-			1086 # Massachusetts
-			1087 # Rhode Island
-			1088 # Connecticut
+			357 # New England
 			358 # New York
 			359 # New Jersey
 			361 # Maryland

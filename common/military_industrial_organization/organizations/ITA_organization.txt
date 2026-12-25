@@ -159,7 +159,7 @@ ITA_crda_organization = {
 			FROM = { NOT = { has_war_with = ITA } }
 		}
 		ELSE = { #original_tag = ITA
-			FROM = { controls_state = 1095 } #LITORALE (Trieste) 
+			FROM = { controls_state = 736 } #LITORALE (Trieste) 
 			ITA_is_northern_designer = yes
 		}
 
@@ -185,7 +185,7 @@ ITA_crda_organization = {
 			limit = {
 				FROM = { original_tag = HUN }
 			}
-			FROM = { controls_state = 1095 } #LITORALE (Trieste) 
+			FROM = { controls_state = 736 } #LITORALE (Trieste) 
 		}
 	}
 
@@ -728,7 +728,7 @@ ITA_crda_cant_organization = {
 	
 	available = {
 		FROM = {
-			controls_state = 1095 #LITORALE (Trieste)
+			controls_state = 736 #LITORALE (Trieste)
 		}
 		ITA_is_southern_designer = yes
 	}

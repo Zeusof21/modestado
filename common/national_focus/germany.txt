@@ -8936,19 +8936,6 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					1134 = {
-						controller = {
-							NOT = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				add_state_claim = 1134
-			}
-			if = {
-				limit = {
 					74 = {
 						controller = {
 							NOT = {
@@ -8959,19 +8946,6 @@ focus_tree = {
 					}
 				}
 				add_state_claim = 74
-			}
-			if = {
-				limit = {
-					1135 = {
-						controller = {
-							NOT = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				add_state_claim = 1135
 			}
 			if = {
 				limit = {
@@ -8997,9 +8971,7 @@ focus_tree = {
 							OR = {
 								state = 69
 								state = 972
-								state = 1134
 								state = 74
-								state = 1135
 							}
 						}
 						add_core_of = PREV
@@ -9982,23 +9954,7 @@ focus_tree = {
 							}
 						}
 					}
-					1134 = { #ZNOJMO
-						controller = {
-							OR = {
-								has_war_with = GER
-								tag = ROOT
-							}
-						}
-					}
 					74 = { #SOUTH SUDETENLAND
-						controller = {
-							OR = {
-								has_war_with = GER
-								tag = ROOT
-							}
-						}
-					}
-					1135 = { #SVITAVY
 						controller = {
 							OR = {
 								has_war_with = GER
@@ -10087,19 +10043,6 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					1134 = {
-						controller = {
-							NOT = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				add_state_claim = 1134
-			}
-			if = {
-				limit = {
 					74 = {
 						controller = {
 							NOT = {
@@ -10111,19 +10054,6 @@ focus_tree = {
 				}
 				add_state_claim = 74
 			}
-			if = {
-				limit = {
-					1135 = {
-						controller = {
-							NOT = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				add_state_claim = 1135
-			}
 
 			### EVENT CHAIN - MUNICH CONFERENCE (CZE is always involved) ###
 			if = {
@@ -10132,9 +10062,7 @@ focus_tree = {
 						OR = {
 							controls_state = 69
 							controls_state = 972
-							controls_state = 1134
 							controls_state = 74
-							controls_state = 1135
 						}
 					}
 				}
@@ -10183,9 +10111,7 @@ focus_tree = {
 							OR = {
 								controls_state = 69
 								controls_state = 972
-								controls_state = 1134
 								controls_state = 74
-								controls_state = 1135
 							}
 						}
 						OR = {
@@ -10266,9 +10192,7 @@ focus_tree = {
 						OR = {
 							controls_state = 69
 							controls_state = 972
-							controls_state = 1134
 							controls_state = 74
-							controls_state = 1135
 						}
 						NOT = { has_war_with = ROOT }
 					}
@@ -10279,9 +10203,7 @@ focus_tree = {
 						OR = {
 							controls_state = 69
 							controls_state = 972
-							controls_state = 1134
 							controls_state = 74
-							controls_state = 1135
 						}
 						NOT = { has_war_with = ROOT }
 					}
@@ -10326,10 +10248,6 @@ focus_tree = {
 					NOT = { CZE = { controls_state = 664 } }
 					NOT = { SLO = { controls_state = 664 is_subject_of = CZE } }
 					NOT = { owns_state = 664 }
-					NOT = { CZE = { controls_state = 1132 } }
-					NOT = { RUT = { controls_state = 1132 is_subject_of = CZE } }
-					NOT = { SLO = { controls_state = 1132 is_subject_of = CZE } }
-					NOT = { owns_state = 1132 }
 				}
 				HUN = { 
 					OR = {
@@ -10355,9 +10273,6 @@ focus_tree = {
 			OR = {
 				owns_state = 69
 				owns_state = 972
-				owns_state = 1134
-				owns_state = 74
-				owns_state = 1135
 			}
 		}
 
@@ -11419,13 +11334,6 @@ focus_tree = {
 			add_state_claim = 853
 			add_state_claim = 852
 			add_state_claim = 736
-			add_state_claim = 1095
-			add_state_claim = 1096
-			add_state_claim = 1097
-			add_state_claim = 1098
-			add_state_claim = 1101
-			add_state_claim = 1102
-			add_state_claim = 1103
 
 			custom_effect_tooltip = generic_skip_one_line_tt
 
@@ -12926,21 +12834,11 @@ focus_tree = {
 		completion_reward = {
 			add_state_core = 8
 			add_state_core = 28
-			add_state_core = 1082
 			if = {
 				limit = {
 					NOT = { owns_state = 28 }
 				}
 				transfer_state = 28
-			}
-			if = {
-				limit = {
-					AND = {
-						NOT = { owns_state = 1082 }
-						controls_state = 1082
-					}
-				}
-				transfer_state = 1082
 			}
 			# Currently these names will now instead be dynamically renamed upon becoming owned by Germany
 			#28 = { set_state_name = "Elsass-Lothringen" }
@@ -14099,57 +13997,25 @@ focus_tree = {
 							owns_state = 803
 							803 = { owner = { is_subject_of = YUG } }
 						}
-						OR = {
-							owns_state = 1127
-							1127 = { owner = { is_subject_of = YUG } }
-						}
-						OR = {
-							owns_state = 1118
-							1118 = { owner = { is_subject_of = YUG } }
+						OR = { #Herzegovina
+							owns_state = 804
+							804 = { owner = { is_subject_of = YUG } }
 						}
 						OR = { #Kosovo
 							owns_state = 802
 							802 = { owner = { is_subject_of = YUG } }
 						}
 						OR = {
-							owns_state = 1120
-							1120 = { owner = { is_subject_of = YUG } }
+							owns_state = 103
+							103 = { owner = { is_subject_of = YUG } }
 						}
 						OR = {
-							owns_state = 1121
-							1121 = { owner = { is_subject_of = YUG } }
-						}
-						OR = {
-							owns_state = 1122
-							1122 = { owner = { is_subject_of = YUG } }
-						}
-						OR = {
-							owns_state = 1124
-							1124 = { owner = { is_subject_of = YUG } }
-						}
-						OR = {
-							owns_state = 1128
-							1128 = { owner = { is_subject_of = YUG } }
+							owns_state = 105
+							105 = { owner = { is_subject_of = YUG } }
 						}
 						OR = {
 							owns_state = 970
 							970 = { owner = { is_subject_of = YUG } }
-						}
-						OR = {
-							owns_state = 1106
-							1106 = { owner = { is_subject_of = YUG } }
-						}
-						OR = {
-							owns_state = 1109
-							1109 = { owner = { is_subject_of = YUG } }
-						}
-						OR = {
-							owns_state = 1110
-							1110 = { owner = { is_subject_of = YUG } }
-						}
-						OR = {
-							owns_state = 1108
-							1108 = { owner = { is_subject_of = YUG } }
 						}
 					}
 				}
@@ -14191,10 +14057,6 @@ focus_tree = {
 							OR = {
 								45 = { is_owned_by = YUG }
 								45 = { is_owned_by = GER }
-								1099 = { is_owned_by = YUG }
-								1099 = { is_owned_by = GER }
-								1100 = { is_owned_by = YUG }
-								1100 = { is_owned_by = GER }
 							}
 						}
 						HUN = {
@@ -14207,14 +14069,10 @@ focus_tree = {
 				effect_tooltip = {
 					if = {
 						limit = {
-							OR = {
-								45 = { is_owned_by = YUG }
-								45 = { is_owned_by = GER }
-								1099 = { is_owned_by = YUG }
-								1099 = { is_owned_by = GER }
-								1100 = { is_owned_by = YUG }
-								1100 = { is_owned_by = GER }
-							}
+								OR = {
+									45 = { is_owned_by = YUG }
+									45 = { is_owned_by = GER }
+								}
 						}
 						HUN = {
 							add_opinion_modifier = { target = GER modifier = GER_first_ljubljana_award_GER }
@@ -14229,28 +14087,6 @@ focus_tree = {
 						}
 						HUN = {
 							transfer_state = 45
-						}
-					}
-					if = {
-						limit = {
-							OR = {
-								1099 = { is_owned_by = YUG }
-								1099 = { is_owned_by = GER }
-							}
-						}
-						HUN = {
-							transfer_state = 1099
-						}
-					}
-					if = {
-						limit = {
-							OR = {
-								1100 = { is_owned_by = YUG }
-								1100 = { is_owned_by = GER }
-							}
-						}
-						HUN = {
-							transfer_state = 1100
 						}
 					}
 				}
@@ -14277,8 +14113,6 @@ focus_tree = {
 								106 = { is_owned_by = GER }
 								803 = { is_owned_by = YUG }
 								803 = { is_owned_by = GER }
-								1127 = { is_owned_by = YUG }
-								1127 = { is_owned_by = GER }
 							}
 						}
 						BUL = { 
@@ -14296,8 +14130,6 @@ focus_tree = {
 								106 = { is_owned_by = GER }
 								803 = { is_owned_by = YUG }
 								803 = { is_owned_by = GER }
-								1127 = { is_owned_by = YUG }
-								1127 = { is_owned_by = GER }
 							}
 						}
 						BUL = {
@@ -14315,13 +14147,6 @@ focus_tree = {
 									803 = { is_owned_by = GER }
 								}
 								transfer_state = 803
-							}
-							if = {
-								limit = {
-									1127 = { is_owned_by = YUG }
-									1127 = { is_owned_by = GER }
-								}
-								transfer_state = 1127
 							}
 						}
 					}
@@ -14356,250 +14181,23 @@ focus_tree = {
 						add_opinion_modifier = { target = GER modifier = GER_first_ljubljana_award_GER }
 						if = {
 							limit = { has_completed_focus = ITA_balkan_ambition }
-							transfer_state = 1106
+							transfer_state = 103
 						}
 						if = {
-							limit = { has_completed_focus = ITA_balkan_ambition }
-							transfer_state = 1109
+							limit = { owns_state = 44 }
+							transfer_state = 105
 						}
 						if = {
-							limit = { has_completed_focus = ITA_balkan_ambition }
-							transfer_state = 1110
-						}
-						if = {
-							limit = { has_completed_focus = ITA_balkan_ambition }
-							transfer_state = 1108
-						}
-						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								1118 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
-							transfer_state = 1118
-						}
-						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								1120 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
-							transfer_state = 1120
-						}
-						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								1121 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
-							transfer_state = 1121
-						}
-						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								1122 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
-							transfer_state = 1122
-						}
-						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								1124 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
-							transfer_state = 1124
-						}
-						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								802 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
+							limit = { owns_state = 44 }
 							transfer_state = 802
 						}
 						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								1128 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
-							transfer_state = 1128
-						}
-						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								970 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
-							transfer_state = 970
-						}
-						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								934 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
+							limit = { owns_state = 44 }
 							transfer_state = 934
 						}
 						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								1129 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
-							transfer_state = 1129
-						}
-						if = {
-							limit = {
-								OR = {
-									owns_state = 44
-									ALB = {
-										owns_state = 44
-										is_subject_of = ITA
-									}
-								}
-								805 = {
-									OR = {
-										is_fully_controlled_by = YUG 
-										any_country = {
-											is_subject_of = YUG
-											has_full_control_of_state = PREV
-										}
-									}
-								}
-							}
-							transfer_state = 805
+							limit = { owns_state = 44 }
+							transfer_state = 970
 						}
 					}
 				}
@@ -25076,11 +24674,9 @@ focus_tree = {
 				OR = {
 					controls_state = 69
 					controls_state = 972
-					controls_state = 1134
 					controls_state = 9
 					controls_state = 75
 					controls_state = 74
-					controls_state = 1135
 					controls_state = 72
 				}
 			}
@@ -25112,11 +24708,9 @@ focus_tree = {
 					AND = {
 						NOT = { controls_state = 69 }
 						NOT = { controls_state = 972 }
-						NOT = { controls_state = 1134 }
 						NOT = { controls_state = 9 }
 						NOT = { controls_state = 75 }
 						NOT = { controls_state = 74 }
-						NOT = { controls_state = 1135 }
 						NOT = { controls_state = 72 }
 					}
 				}
@@ -25169,11 +24763,9 @@ focus_tree = {
 						OR = {
 							controls_state = 69
 							controls_state = 972
-							controls_state = 1134
 							controls_state = 9
 							controls_state = 75
 							controls_state = 74
-							controls_state = 1135
 							controls_state = 72
 						}
 					}
@@ -28532,8 +28124,6 @@ focus_tree = {
 								state = 82
 								state = 45
 								state = 975
-								state = 1132
-								state = 1133
 							}
 						}
 						transfer_state_to = HUN
@@ -28831,24 +28421,10 @@ focus_tree = {
 				AND = {
 					102 = { controller = { is_ally_with = ROOT }}
 					853 = { controller = { is_ally_with = ROOT }}
-					1109 = { controller = { is_ally_with = ROOT }}
-					1106 = { controller = { is_ally_with = ROOT }}
-					1108 = { controller = { is_ally_with = ROOT }}
+					103 = { controller = { is_ally_with = ROOT }}
 					104 = { controller = { is_ally_with = ROOT }}
 					804 = { controller = { is_ally_with = ROOT }}
-					1114 = { controller = { is_ally_with = ROOT }}
-					1115 = { controller = { is_ally_with = ROOT }}
-					1116 = { controller = { is_ally_with = ROOT }}
-					1117 = { controller = { is_ally_with = ROOT }}
 					109 = { controller = { is_ally_with = ROOT }}
-					1112 = { controller = { is_ally_with = ROOT }}
-					1113 = { controller = { is_ally_with = ROOT }}
-					1111 = { controller = { is_ally_with = ROOT }}
-					103 = { controller = { is_ally_with = ROOT }}
-					1104 = { controller = { is_ally_with = ROOT }}
-					1105 = { controller = { is_ally_with = ROOT }}
-					1099 = { controller = { is_ally_with = ROOT }}
-					1100 = { controller = { is_ally_with = ROOT }}
 					155 = { controller = { is_ally_with = ROOT }}
 					43 = { controller = { is_ally_with = ROOT }}
 					973 = { controller = { is_ally_with = ROOT }}
@@ -28904,24 +28480,10 @@ focus_tree = {
 						OR = {
 							state = 102 #N Slovenia
 							state = 853 #Ljubljana
-							state = 1109
-							state = 1106
-							state = 1108
+							state = 103 #Dalmatia
 							state = 104 #Bosnia
 							state = 804 #Herzegovina
-							state = 1114
-							state = 1115
-							state = 1116
-							state = 1117
 							state = 109 #Croatia
-							state = 1112
-							state = 1113
-							state = 1111
-							state = 103 #Dalmatia
-							state = 1104
-							state = 1105
-							state = 1099
-							state = 1100
 							state = 155 #N Transnubia
 							state = 43 #N Hungary
 							state = 973 #Bacs-Kiskun
@@ -29037,19 +28599,7 @@ focus_tree = {
 							state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
 						}
 					}
-					1135 = {
-						OR = {
-							controller = { has_war_with = ROOT }
-							state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
-						}
-					}
 					972 = {
-						OR = {
-							controller = { has_war_with = ROOT }
-							state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
-						}
-					}
-					1134 = {
 						OR = {
 							controller = { has_war_with = ROOT }
 							state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
@@ -29070,9 +28620,7 @@ focus_tree = {
 					OR = {
 						state = 69
 						state = 74
-						state = 1135
 						state = 972
-						state = 1134
 					}
 					controller = {
 						NOT = {
@@ -29128,9 +28676,7 @@ focus_tree = {
 									state = 9
 									state = 75
 									state = 74
-									state = 1135
 									state = 972
-									state = 1134
 								}
 							}
 							transfer_state_to = ROOT
@@ -29162,8 +28708,6 @@ focus_tree = {
 											state = 72
 											state = 71
 											state = 73
-											state = 1132
-											state = 1133
 										}
 									}
 									transfer_state_to = HUN
@@ -29184,8 +28728,6 @@ focus_tree = {
 											state = 72
 											state = 71
 											state = 73
-											state = 1132
-											state = 1133
 										}
 									}
 									transfer_state_to = AUS
@@ -29216,8 +28758,6 @@ focus_tree = {
 											#state = 72
 											state = 71
 											state = 73
-											state = 1132
-											state = 1133
 										}
 									}
 									transfer_state_to = HUN
@@ -29238,8 +28778,6 @@ focus_tree = {
 											#state = 72
 											state = 71
 											state = 73
-											state = 1132
-											state = 1133
 										}
 									}
 									transfer_state_to = HUN
@@ -29265,9 +28803,7 @@ focus_tree = {
 							state = 9
 							state = 75
 							state = 74
-							state = 1135
 							state = 972
-							state = 1134
 						}
 						controller = {
 							NOT = {
@@ -29293,10 +28829,6 @@ focus_tree = {
 							owns_state = 75
 							owns_state = 74
 							owns_state = 972
-							owns_state = 1132
-							owns_state = 1133
-							owns_state = 1134
-							owns_state = 1135
 						}
 						NOT = {
 							is_subject_of = ROOT
@@ -29394,7 +28926,6 @@ focus_tree = {
 					controls_state = 71
 					controls_state = 73
 					controls_state = 72
-					controls_state = 1133
 				}		
 			}
 		}
@@ -29720,7 +29251,6 @@ focus_tree = {
 					controls_state = 973
 					controls_state = 154
 					controls_state = 73
-					controls_state = 1133
 				}		
 			}
 		}
@@ -30279,13 +29809,6 @@ focus_tree = {
 			add_state_claim = 850
 			add_state_claim = 852
 			add_state_claim = 736
-			add_state_claim = 1095
-			add_state_claim = 1096
-			add_state_claim = 1097
-			add_state_claim = 1098
-			add_state_claim = 1101
-			add_state_claim = 1102
-			add_state_claim = 1103
 
 			custom_effect_tooltip = generic_skip_one_line_tt 
 			
@@ -33303,22 +32826,6 @@ focus_tree = {
 					add_claim_by = ROOT
 				}
 			}
-			IF = { # Eupen-Malmedy
-				limit = {
-					1082 = {
-						NOT = {
-							is_core_of = ROOT
-							controller = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				1082 = {
-					add_core_of = ROOT
-				}
-				custom_effect_tooltip = generic_skip_one_line_tt
-			}
 			IF = { # Ardennes
 				limit = {
 					980 = {
@@ -33566,16 +33073,16 @@ focus_tree = {
 				limit = {
 					NOT = {
 						is_in_faction_with = BEL
-						1082 = {
+						980 = {
 							is_controlled_by = ROOT
 						}
 					}
 				}
 				custom_effect_tooltip = generic_skip_one_line_tt
 				custom_effect_tooltip = GER_core_ardennes_tt
-				add_state_core = 1082
+				add_state_core = 980
 				effect_tooltip = {
-					1082 = {
+					980 = {
 						add_extra_state_shared_building_slots = 2
 					}
 				}
@@ -33585,13 +33092,13 @@ focus_tree = {
 					NOT = {
 						is_in_faction_with = BEL
 					}
-					1082 = {
+					980 = {
 						is_controlled_by = ROOT
 					}
 				}
 				custom_effect_tooltip = generic_skip_one_line_tt
-				add_state_core = 1082
-				1082 = {
+				add_state_core = 980
+				980 = {
 					add_extra_state_shared_building_slots = 2
 				}
 			}

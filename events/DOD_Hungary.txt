@@ -434,10 +434,6 @@ country_event = {
 			add_state_claim = 73
 			add_state_claim = 72
 			add_state_claim = 664
-			add_state_claim = 1132
-			add_state_claim = 1133
-			add_state_claim = 1134
-			add_state_claim = 1135
 		
 	}
 
@@ -3383,9 +3379,7 @@ country_event = {
 			tag = CZE
 			owns_state = 69
 			owns_state = 972
-			owns_state = 1134
 			owns_state = 74
-			owns_state = 1135
 			is_puppet = no
 			is_in_faction = yes
 		}
@@ -3431,14 +3425,6 @@ country_event = {
 	option = { # great
 		name = DOD_hungary.81.a
 		transfer_state = 664
-		if = {
-			limit = {
-				FROM = {
-					controls_state = 1132
-				}
-			}
-			transfer_state = 1132
-		}
 	}
 }
 
@@ -4295,19 +4281,12 @@ country_event = {
 			transfer_state = 70
 			transfer_state = 71
 			transfer_state = 73
-			transfer_state = 1133
 		}
 		if = { #In case Demand Southern Slovakia Bypasses, this will transfer it.  
 			limit = {
 				FROM = { owns_state = 664 }
 			}
 			HUN = { transfer_state = 664 }
-		}
-		if = {
-			limit = {
-				FROM = { owns_state = 1132 }
-			}
-			HUN = { transfer_state = 1132 }
 		}
 		if = {
 			limit = {
@@ -4361,27 +4340,11 @@ country_event = {
 		}
 		if = {
 			limit = {
-				1133 = {
-					is_owned_by = CZE
-				}
-			}
-			HUN = { transfer_state = 1133 }
-		}
-		if = {
-			limit = {
 				664 = {
 					is_owned_by = CZE
 				}
 			}
 			HUN = { transfer_state = 664 }
-		}
-		if = {
-			limit = {
-				1132 = {
-					is_owned_by = CZE
-				}
-			}
-			HUN = { transfer_state = 1132 }
 		}
 		every_state = {
 			limit = {
@@ -5106,16 +5069,6 @@ country_event = {
 				transfer_state_to = HUN
 			}
 		}
-		IF = {
-			limit = {
-				1133 = {
-					is_owned_by = CZE
-				}
-			}
-			1133 = {
-				transfer_state_to = HUN
-			}
-		}
 		
 		SOV = { give_guarantee = CZE } 
 		HUN = { give_guarantee = CZE } 
@@ -5309,10 +5262,8 @@ country_event = {
 		add_state_claim = 9
 		add_state_claim = 69
 		add_state_claim = 972
-		add_state_claim = 1134
 		add_state_claim = 75
 		add_state_claim = 74
-		add_state_claim = 1135
 	}
 }
 
@@ -5370,17 +5321,12 @@ country_event = {
 			transfer_state = 9
 			transfer_state = 69
 			transfer_state = 972
-			transfer_state = 1134
 			transfer_state = 75
 			transfer_state = 74
-			transfer_state = 1135
-				transfer_state = 72
 		}
 		HUN = {
 			transfer_state = 664
 			transfer_state = 73
-			transfer_state = 1132
-			transfer_state = 1133
 		}
 		if = {
 			limit = {
@@ -5406,7 +5352,6 @@ country_event = {
 				add_state_core = 70
 				add_state_core = 71
 				add_state_core = 664
-				add_state_core = 1133
 			}
 		}
 	}

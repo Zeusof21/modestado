@@ -6047,7 +6047,6 @@ focus = {
 		will_lead_to_war_with = KUM
 		will_lead_to_war_with = RNG
 		will_lead_to_war_with = HBC
-		will_lead_to_war_with = XIK
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -7300,7 +7299,6 @@ focus = {
 		will_lead_to_war_with = KUM
 		will_lead_to_war_with = RNG
 		will_lead_to_war_with = HBC
-		will_lead_to_war_with = XIK
 
 		available = {
 			is_subject = no
@@ -7442,14 +7440,6 @@ focus = {
 					}
 				}
 				RNG = {
-					OR = {
-						exists = no
-						has_war_with = ROOT
-						is_ally_with = ROOT
-						ROOT = { has_wargoal_against = PREV }
-					}
-				}
-				XIK = {
 					OR = {
 						exists = no
 						has_war_with = ROOT

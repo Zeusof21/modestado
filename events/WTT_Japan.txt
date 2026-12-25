@@ -1221,12 +1221,6 @@ country_event = {
 					set_country_flag = MAN_kwantung_army_took_control_flag
 				}
 			}
-			if = {
-				limit = {
-					EHB = { is_subject_of = ROOT }
-				}
-				MAN = { puppet = EHB }
-			}
 		}
 		if = {
 			limit = {
@@ -2285,20 +2279,6 @@ country_event = {
 			add_ai_strategy = {
 			    type = conquer
 			    id = KUM
-			    value = -100
-			}
-			set_truce = {
-				target = XIK
-				days = 730
-			}
-			add_ai_strategy = {
-				type = antagonize
-				id = XIK
-				value = -100
-			}
-			add_ai_strategy = {
-			    type = conquer
-			    id = XIK
 			    value = -100
 			}
 		}

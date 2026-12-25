@@ -2089,7 +2089,6 @@ country_event = {
 				add_state_claim = 7
 				add_state_claim = 35
 				add_state_claim = 36
-				add_state_claim = 1082
 				add_to_faction = FROM
 			}
 			FROM = {
@@ -2130,7 +2129,6 @@ country_event = {
 			add_state_claim = 7
 			add_state_claim = 35
 			add_state_claim = 36
-			add_state_claim = 1082
 			add_to_faction = ROOT
 		}
 		ROOT = {
@@ -2160,7 +2158,6 @@ country_event = {
 		add_state_claim = 6
 		add_state_claim = 977
 		add_state_claim = 980
-		add_state_claim = 1082
 		add_state_claim = 8
 		add_state_claim = 7
 		add_state_claim = 35
@@ -2317,12 +2314,6 @@ country_event = {
 				}
 				transfer_state = 34
 				transfer_state = 980
-				IF = {
-					limit = {
-						1082 = { is_owned_by = PREV }
-					}
-					transfer_state = 1082
-				}
 			}
 		}
 	}
@@ -2367,12 +2358,6 @@ country_event = {
 		puppet = FROM
 		transfer_state = 34
 		transfer_state = 980
-		IF = {
-			limit = {
-				1082 = { is_owned_by = PREV }
-			}
-			transfer_state = 1082
-		}
 	}
 }
 #response event for France - Belgium refuses

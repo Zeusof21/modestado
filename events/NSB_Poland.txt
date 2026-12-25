@@ -81,18 +81,6 @@ country_event = {
 				}
 				POL = { transfer_state = 664 }
 			}
-			if = {
-				limit = {
-					owns_state = 1132
-				}
-				POL = { transfer_state = 1132 }
-			}
-			if = {
-				limit = {
-					owns_state = 1133
-				}
-				POL = { transfer_state = 1133 }
-			}
 		}
 		if = {
 			limit = {
@@ -213,18 +201,6 @@ country_event = {
 					FROM = { owns_state = 664 }
 				}
 				transfer_state = 664
-			}
-			if = {
-				limit = {
-					FROM = { owns_state = 1132 }
-				}
-				transfer_state = 1132
-			}
-			if = {
-				limit = {
-					FROM = { owns_state = 1133 }
-				}
-				transfer_state = 1133
 			}
 		}
 	}
@@ -1924,8 +1900,6 @@ country_event = {
 			265 = { add_core_of = DON }
 			237 = { add_core_of = DON }
 			236 = { add_core_of = DON }
-			217 = { add_core_of = CSK }
-			265 = { add_core_of = CSK }
 		}
 	}
 
@@ -2045,15 +2019,11 @@ country_event = {
 			232 = { add_core_of = KUB }
 			232 = { remove_claim_by = KUB }
 			137 = { add_core_of = KUB }
-			1130 = { add_core_of = KUB }
-			1130 = { remove_claim_by = KUB }
 			827 = { add_core_of = KUB }
 			827 = { remove_claim_by = KUB }
 			828 = { add_core_of = KUB }
 			828 = { remove_claim_by = KUB }
 			821 = { add_core_of = KUB }
-			821 = { remove_claim_by = KUB }
-			137 = { add_core_of = CSK }
 		}
 	}
 
@@ -2073,12 +2043,6 @@ country_event = {
 					PREV = { controls_state = 137 }
 				}
 				transfer_state = 137
-			}
-			if = {
-				limit = {
-					PREV = { controls_state = 1130 }
-				}
-				transfer_state = 1130
 			}
 			if = {
 				limit = {

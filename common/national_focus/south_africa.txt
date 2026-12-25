@@ -517,9 +517,6 @@
 			771 = { is_owned_and_controlled_by = ENG }
 			770 = { is_owned_and_controlled_by = ENG }
 			981 = { is_owned_and_controlled_by = ENG }
-			1092 = { is_owned_and_controlled_by = ENG }
-			1093 = { is_owned_and_controlled_by = ENG }
-			1094 = { is_owned_and_controlled_by = ENG }
 		}
 		
 		bypass = {
@@ -1287,7 +1284,6 @@
 						state = 542
 						state = 545
 						state = 546
-						state = 1094
 						state = 540
 						state = 544
 						state = 896

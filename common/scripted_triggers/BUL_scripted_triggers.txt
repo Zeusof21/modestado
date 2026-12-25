@@ -68,26 +68,12 @@ BUL_state_is_in_the_adriatic_sea = {
 			state = 185
 			state = 805
 			state = 44
-			state = 1129
 			state = 934
-			state = 1118
 			state = 105
-			state = 1108
-			state = 1109
-			state = 1110
-			state = 1107
-			state = 1106
 			state = 103
 			state = 163
-			state = 1105
-			state = 1104
-			state = 1103
-			state = 1102
-			state = 1101
+			state = 736
 			state = 852
-			state = 1098
-			state = 1096
-			state = 1095
 			state = 160
 			state = 161
 			state = 157
@@ -103,7 +89,6 @@ BUL_country_seeks_macedonian_stability = {
 		tooltip = BUL_country_seeks_macedonian_stability_tt
 		OR = {
 			controls_state = 803
-			controls_state = 1127
 			controls_state = 106
 			controls_state = 970
 			controls_state = 731
@@ -115,7 +100,6 @@ BUL_country_seeks_macedonian_stability = {
 					is_in_faction_with = GRE
 					is_in_faction_with = YUG
 					803 = { controller = { is_in_faction_with = ENG } }
-					1127 = { controller = { is_in_faction_with = ENG } }
 					106 = { controller = { is_in_faction_with = ENG } }
 					970 = { controller = { is_in_faction_with = ENG } }
 					731 = { controller = { is_in_faction_with = ENG } }
@@ -130,7 +114,6 @@ BUL_country_seeks_macedonian_stability = {
 					is_in_faction_with = GRE
 					is_in_faction_with = YUG
 					803 = { controller = { is_in_faction_with = ENG } }
-					1127 = { controller = { is_in_faction_with = ENG } }
 					106 = { controller = { is_in_faction_with = ENG } }
 					970 = { controller = { is_in_faction_with = ENG } }
 					731 = { controller = { is_in_faction_with = ENG } }
@@ -204,7 +187,6 @@ BUL_has_restored_greater_bulgaria = {
 	801 = { is_fully_controlled_by = ROOT } #Moesia
 	211 = { is_fully_controlled_by = ROOT } #Burgas
 	803 = { is_fully_controlled_by = ROOT } #Southern Serbia
-	1127 = { is_fully_controlled_by = ROOT } #Kachanik
 	106 = { is_fully_controlled_by = ROOT } #Macedonia
 	184 = { is_fully_controlled_by = ROOT } #Central Macedonia
 	731 = { is_fully_controlled_by = ROOT } #Thrace
@@ -248,13 +230,6 @@ BUL_is_balkan_nation = {
 			original_tag = KOS
 			original_tag = MNT
 			original_tag = TRA
-			original_tag = BNT
-			original_tag = VOJ
-			original_tag = NOV
-			original_tag = SLA
-			original_tag = DLM
-			original_tag = FIU
-			original_tag = TRS
 		}
 	}
 }
@@ -277,13 +252,6 @@ BUL_is_balkan_nation_no_bulgaria = {
 			original_tag = KOS
 			original_tag = MNT
 			original_tag = TRA
-			original_tag = BNT
-			original_tag = VOJ
-			original_tag = NOV
-			original_tag = SLA
-			original_tag = DLM
-			original_tag = FIU
-			original_tag = TRS
 		}
 	}
 }
@@ -305,13 +273,6 @@ BUL_is_balkan_state = {
 		is_core_of = KOS
 		is_core_of = MNT
 		is_core_of = TRA
-		is_core_of = BNT
-		is_core_of = VOJ
-		is_core_of = NOV
-		is_core_of = SLA
-		is_core_of = DLM
-		is_core_of = FIU
-		is_core_of = TRS
 	}
 	is_on_continent = europe
 }

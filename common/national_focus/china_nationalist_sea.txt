@@ -3298,12 +3298,6 @@ focus_tree = {
 				custom_effect_tooltip = generic_skip_one_line_tt
 			}
 
-			XIK = {
-				CHI_apply_integration_cost_reduction = yes
-				custom_effect_tooltip = CHI_warlord_integration_cost_reduction
-				custom_effect_tooltip = generic_skip_one_line_tt
-			}
-
 		}
 	}
 	focus = {
@@ -4197,14 +4191,6 @@ focus_tree = {
 						}
 					}
 					KUM = {
-						OR = {
-							exists = no
-							has_war_with = ROOT
-							is_ally_with = ROOT
-							ROOT = { has_wargoal_against = PREV }
-						}
-					}
-					XIK = {
 						OR = {
 							exists = no
 							has_war_with = ROOT
@@ -6146,7 +6132,6 @@ focus_tree = {
 		will_lead_to_war_with = KUM
 		will_lead_to_war_with = RNG
 		will_lead_to_war_with = HBC
-		will_lead_to_war_with = XIK
 
 		available = {
 			is_subject = no
@@ -6350,9 +6335,6 @@ focus_tree = {
 				SIC = {
 					is_ally_with = ROOT
 				}
-				XIK = {
-					is_ally_with = ROOT
-				}
 			}
 		}
 		bypass = {
@@ -6391,17 +6373,6 @@ focus_tree = {
 					}
 				}
 				SIC = {
-					OR = {
-						AND = {
-							is_subject = yes
-							NOT = {
-								is_subject_of = ROOT
-							}
-						}
-						exists = no
-					}
-				}
-				XIK = {
 					OR = {
 						AND = {
 							is_subject = yes
@@ -8916,7 +8887,6 @@ focus_tree = {
 		will_lead_to_war_with = KUM
 		will_lead_to_war_with = RNG
 		will_lead_to_war_with = HBC
-		will_lead_to_war_with = XIK
 
 		available = {
 			has_government = fascism

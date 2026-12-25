@@ -211,16 +211,6 @@
 						level < 3
 					}
 				}
-				1134 = {
-					any_province_building_level = {
-						province = {
-							all_provinces = yes
-							limit_to_border = yes
-						}
-						building = bunker
-						level < 3
-					}
-				}
 				9 = {
 					any_province_building_level = {
 						province = {
@@ -233,17 +223,6 @@
 					}
 				}
 				74 = {
-					any_province_building_level = {
-						province = {
-							id = 6485
-							id = 3583
-							limit_to_border = yes
-						}
-						building = bunker
-						level < 3
-					}
-				}
-				1135 = {
 					any_province_building_level = {
 						province = {
 							id = 421
@@ -314,22 +293,6 @@
 			}
 
 			if = {
-				limit = { controls_state = 1134 }
-				1134 = {
-					set_building_level = {
-						type = bunker
-						level = 3
-						province = {
-							all_provinces = yes
-							limit_to_border = yes
-							level < 3
-						}
-					}
-				}
-			}
-
-
-			if = {
 				limit = { controls_state = 9 }
 				9 = {
 					set_building_level = {
@@ -348,22 +311,6 @@
 			if = {
 				limit = { controls_state = 74 }
 				74 = {
-					set_building_level = {
-						type = bunker
-						level = 3
-						province = {
-							id = 6485
-							id = 3583
-							limit_to_border = yes
-							level < 3
-						}
-					}
-				}
-			}
-
-			if = {
-				limit = { controls_state = 1135 }
-				1135 = {
 					set_building_level = {
 						type = bunker
 						level = 3
@@ -440,26 +387,6 @@
 						level < 5
 					}
 				}
-				972 = {
-					any_province_building_level = {
-						province = {
-							all_provinces = yes
-							limit_to_border = yes
-						}
-						building = bunker
-						level < 5
-					}
-				}
-				1134 = {
-					any_province_building_level = {
-						province = {
-							all_provinces = yes
-							limit_to_border = yes
-						}
-						building = bunker
-						level < 5
-					}
-				}
 				9 = {
 					any_province_building_level = {
 						province = {
@@ -472,17 +399,6 @@
 					}
 				}
 				74 = {
-					any_province_building_level = {
-						province = {
-							id = 6485
-							id = 3583
-							limit_to_border = yes
-						}
-						building = bunker
-						level < 5
-					}
-				}
-				1135 = {
 					any_province_building_level = {
 						province = {
 							id = 421
@@ -553,21 +469,6 @@
 			}
 
 			if = {
-				limit = { controls_state = 1134 }
-				1134 = {
-					set_building_level = {
-						type = bunker
-						level = 5
-						province = {
-							all_provinces = yes
-							limit_to_border = yes
-							level < 5
-						}
-					}
-				}
-			}
-
-			if = {
 				limit = { controls_state = 9 }
 				9 = {
 					set_building_level = {
@@ -586,22 +487,6 @@
 			if = {
 				limit = { controls_state = 74 }
 				74 = {
-					set_building_level = {
-						type = bunker
-						level = 5
-						province = {
-							id = 6485
-							id = 3583
-							limit_to_border = yes
-							level < 5
-						}
-					}
-				}
-			}
-
-			if = {
-				limit = { controls_state = 1135 }
-				1135 = {
 					set_building_level = {
 						type = bunker
 						level = 5
@@ -688,16 +573,6 @@
 						level < 7
 					}
 				}
-				1134 = {
-					any_province_building_level = {
-						province = {
-							all_provinces = yes
-							limit_to_border = yes
-						}
-						building = bunker
-						level < 7
-					}
-				}
 				9 = {
 					any_province_building_level = {
 						province = {
@@ -710,17 +585,6 @@
 					}
 				}
 				74 = {
-					any_province_building_level = {
-						province = {
-							id = 6485
-							id = 3583
-							limit_to_border = yes
-						}
-						building = bunker
-						level < 7
-					}
-				}
-				1135 = {
 					any_province_building_level = {
 						province = {
 							id = 421
@@ -791,21 +655,6 @@
 			}
 
 			if = {
-				limit = { controls_state = 1134 }
-				1134 = {
-					set_building_level = {
-						type = bunker
-						level = 7
-						province = {
-							all_provinces = yes
-							limit_to_border = yes
-							level < 7
-						}
-					}
-				}
-			}
-
-			if = {
 				limit = { controls_state = 9 }
 				9 = {
 					set_building_level = {
@@ -824,22 +673,6 @@
 			if = {
 				limit = { controls_state = 74 }
 				74 = {
-					set_building_level = {
-						type = bunker
-						level = 7
-						province = {
-							id = 6485
-							id = 3583
-							limit_to_border = yes
-							level < 7
-						}
-					}
-				}
-			}
-
-			if = {
-				limit = { controls_state = 1135 }
-				1135 = {
 					set_building_level = {
 						type = bunker
 						level = 7
@@ -903,7 +736,7 @@
 
 		available = {
 			CZE = { controls_state = 664 }
-			CZE = { controls_state = 1132 }
+			CZE = { controls_state = 73 }
 		}
 
 		bypass = {
@@ -929,7 +762,7 @@
 				add_building_construction = { type = bunker province = 11679 level = 3 instant_build = yes }
 			}
 			
-			1132 = {
+			73 = {
 				add_building_construction = { type = bunker province = 11691 level = 3 instant_build = yes }
 				add_building_construction = { type = bunker province = 3548 level = 3 instant_build = yes }
 			}
@@ -2435,7 +2268,6 @@
 				owns_state = 70
 				owns_state = 71
 				owns_state = 664
-				owns_state = 1133
 			}
 		}
 
@@ -2802,9 +2634,7 @@
 			AND = {
 				owns_state = 69
 				owns_state = 74
-				owns_state = 1135
 				owns_state = 972
-				owns_state = 1134
 			}
 		}
 
@@ -2819,17 +2649,7 @@
 					is_owned_and_controlled_by = ROOT
 				}
 			}
-			1135 = {
-				NOT = {
-					is_owned_and_controlled_by = ROOT
-				}
-			}
 			972 = {
-				NOT = {
-					is_owned_and_controlled_by = ROOT
-				}
-			}
-			1134 = {
 				NOT = {
 					is_owned_and_controlled_by = ROOT
 				}

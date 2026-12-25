@@ -3761,7 +3761,6 @@ country_event = {
 				custom_effect_tooltip = generic_skip_one_line_tt
 
 				FROM = {
-					add_state_claim = 1082
 					add_state_claim = 980
 					add_state_claim = 34
 					add_to_faction = ROOT
@@ -3898,7 +3897,6 @@ country_event = {
 
 			custom_effect_tooltip = generic_skip_one_line_tt
 
-			add_state_claim = 1082
 			add_state_claim = 980
 			add_state_claim = 34
 			add_to_faction = FROM
@@ -3969,7 +3967,6 @@ country_event = {
 
 			custom_effect_tooltip = generic_skip_one_line_tt
 
-			add_state_claim = 1082
 			add_state_claim = 980
 			add_state_claim = 34
 			add_to_faction = FROM	
@@ -4749,8 +4746,6 @@ country_event = { #Germany demands integration
 					transfer_state = 664
 					transfer_state = 71
 					transfer_state = 73
-					transfer_state = 1132
-					transfer_state = 1133
 
 					set_country_flag = SOV_got_slo_from_ger
 				}
@@ -4758,11 +4753,9 @@ country_event = { #Germany demands integration
 				FROM = {
 					transfer_state = 69
 					transfer_state = 972
-					transfer_state = 1134
 					transfer_state = 9
 					transfer_state = 75
 					transfer_state = 74
-					transfer_state = 1135
 					transfer_state = 72
 				}
 
@@ -4912,8 +4905,6 @@ country_event = { #FROM.FROM hands over territories in ROOT's Sphere of influenc
 				transfer_state = 664
 				transfer_state = 71
 				transfer_state = 73
-				transfer_state = 1132
-				transfer_state = 1133
 			}
 			clr_country_flag = SOV_got_slo_from_ger
 		}
@@ -5034,8 +5025,6 @@ country_event = { #After War SOV/GER hands over states to GER/SOV
 				transfer_state = 664
 				transfer_state = 71
 				transfer_state = 73
-				transfer_state = 1132
-				transfer_state = 1133
 			}
 		}
 
@@ -5073,11 +5062,9 @@ country_event = { #After War SOV/GER hands over states to GER/SOV
 
 				transfer_state = 69
 				transfer_state = 972
-				transfer_state = 1134
 				transfer_state = 9
 				transfer_state = 75
 				transfer_state = 74
-				transfer_state = 1135
 				transfer_state = 72
 			}
 		}
@@ -6478,9 +6465,7 @@ country_event = {
 					OR = {
 						state = 69
 						state = 972
-						state = 1134
 						state = 74
-						state = 1135
 					}
 				}
 				add_core_of = PREV
@@ -6551,9 +6536,7 @@ country_event = {
 				OR = {
 					state = 69
 					state = 972
-					state = 1134
 					state = 74
-					state = 1135
 				}
 			}
 			add_core_of = PREV
@@ -6583,8 +6566,6 @@ country_event = {
 					state = 71
 					state = 664
 					state = 73
-					state = 1132
-					state = 1133
 				}
 			}
 			add_compliance = 15
@@ -6664,9 +6645,7 @@ country_event = {
 				OR = {
 					state = 69
 					state = 972
-					state = 1134
 					state = 74
-					state = 1135
 				}
 			}
 			add_core_of = PREV
@@ -12291,12 +12270,6 @@ country_event = {
 					is_owned_and_controlled_by = ROOT
 				}
 				4 = {
-					is_owned_and_controlled_by = ROOT
-				}
-				1132 = {
-					is_owned_and_controlled_by = ROOT
-				}
-				1133 = {
 					is_owned_and_controlled_by = ROOT
 				}
 			}
@@ -19399,9 +19372,7 @@ country_event = {
 			limit = {
 				OR = {
 					state = 664
-					state = 1132
 					state = 73
-					state = 1133
 					state = 76
 					state = 84
 					state = 83
@@ -19422,9 +19393,7 @@ country_event = {
 				limit = {
 					OR = {
 						state = 664
-						state = 1132
 						state = 73
-						state = 1133
 						state = 76
 						state = 84
 						state = 83
@@ -19535,9 +19504,7 @@ country_event = { # FROM accepts our faction invitation - event for GER
 				limit = {
 					OR = {
 						state = 664
-						state = 1132
 						state = 73
-						state = 1133
 						state = 76
 						state = 84
 						state = 83
@@ -19559,9 +19526,7 @@ country_event = { # FROM accepts our faction invitation - event for GER
 				limit = {
 					OR = {
 						state = 664
-						state = 1132
 						state = 73
-						state = 1133
 						state = 76
 						state = 84
 						state = 83
@@ -20141,9 +20106,7 @@ country_event = {
 							state = 9
 							state = 75
 							state = 74
-							state = 1135
 							state = 972
-							state = 1134
 						}
 					}
 					transfer_state_to = FROM
@@ -20168,11 +20131,9 @@ country_event = {
 							OR = {
 								state = 70
 								state = 664
-								state = 1132
 								state = 72
 								state = 71
 								state = 73
-								state = 1133
 							}
 						}
 						transfer_state_to = ROOT
@@ -20187,11 +20148,9 @@ country_event = {
 							OR = {
 								state = 70
 								state = 664
-								state = 1132
 								#state = 72
 								state = 71
 								state = 73
-								state = 1133
 							}
 						}
 						transfer_state_to = ROOT
@@ -20270,9 +20229,7 @@ country_event = {
 							state = 9
 							state = 75
 							state = 74
-							state = 1135
 							state = 972
-							state = 1134
 						}
 					}
 					transfer_state_to = GER
@@ -20297,11 +20254,9 @@ country_event = {
 							OR = {
 								state = 70
 								state = 664
-								state = 1132
 								state = 72
 								state = 71
 								state = 73
-								state = 1133
 							}
 						}
 						transfer_state_to = FROM
@@ -20316,11 +20271,9 @@ country_event = {
 							OR = {
 								state = 70
 								state = 664
-								state = 1132
 								#state = 72
 								state = 71
 								state = 73
-								state = 1133
 							}
 						}
 						transfer_state_to = FROM
@@ -20372,9 +20325,7 @@ country_event = {
 						state = 9
 						state = 75
 						state = 74
-						state = 1135
 						state = 972
-						state = 1134
 					}
 				}
 				transfer_state_to = ROOT
@@ -20408,11 +20359,9 @@ country_event = {
 							OR = {
 								state = 70
 								state = 664
-								state = 1132
 								state = 72
 								state = 71
 								state = 73
-								state = 1133
 							}
 						}
 						transfer_state_to = HUN
@@ -20430,11 +20379,9 @@ country_event = {
 							OR = {
 								state = 70
 								state = 664
-								state = 1132
-								#state = 72
+								state = 72
 								state = 71
 								state = 73
-								state = 1133
 							}
 						}
 						transfer_state_to = AUS
@@ -20462,11 +20409,9 @@ country_event = {
 							OR = {
 								state = 70
 								state = 664
-								state = 1132
 								#state = 72
 								state = 71
 								state = 73
-								state = 1133
 							}
 						}
 						transfer_state_to = HUN
@@ -20484,11 +20429,9 @@ country_event = {
 							OR = {
 								state = 70
 								state = 664
-								state = 1132
 								#state = 72
 								state = 71
 								state = 73
-								state = 1133
 							}
 						}
 						transfer_state_to = HUN

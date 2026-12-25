@@ -915,22 +915,6 @@ state_is_in_the_mediterranean_sea = {
 			state = 461
 			state = 290
 			state = 934
-			state = 1095
-			state = 1096
-			state = 1097
-			state = 1098
-			state = 1101
-			state = 1102
-			state = 1103
-			state = 1104
-			state = 1105
-			state = 1106
-			state = 1107
-			state = 1108
-			state = 1109
-			state = 1110
-			state = 1118
-			state = 1129
 		}
 	}
 }

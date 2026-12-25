@@ -920,9 +920,7 @@ form_gran_colombia_category = {
 			304 = { add_core_of = ROOT }
 			685 = { add_core_of = ROOT }
 			695 = { add_core_of = ROOT }
-			1091 = { add_core_of = VEN }
-			1091 = { remove_claim_by = VEN }
-			1091 = { add_core_of = ROOT }
+			687 = { add_core_of = ROOT }
 			# Ecuador
 			custom_effect_tooltip = form_country_ecuador_coring_states_tt
 			hidden_effect = {
@@ -990,16 +988,12 @@ form_austria_hungary_category = {
 				state = 9
 				state = 75
 				state = 74
-				state = 1135
 				state = 72
 				state = 70
 				state = 664
-				state = 1132
 				state = 71
 				state = 73
-				state = 1133
 				state = 972
-				state = 1134
 				state = 155
 				state = 43
 				state = 973
@@ -1056,16 +1050,12 @@ form_austria_hungary_category = {
 				controls_state = 9
 				controls_state = 75
 				controls_state = 74
-				controls_state = 1135
 				controls_state = 72
 				controls_state = 70
 				controls_state = 664
-				controls_state = 1132
 				controls_state = 71
 				controls_state = 73
-				controls_state = 1133
 				controls_state = 972
-				controls_state = 1134
 				
 				# Hungary
 				controls_state = 155
@@ -1139,19 +1129,6 @@ form_austria_hungary_category = {
 				850 = { add_core_of = ROOT }
 				764 = { add_core_of = ROOT }
 				82 = { add_core_of = ROOT }
-				1095 = { add_core_of = ROOT }
-				1096 = { add_core_of = ROOT }
-				1097 = { add_core_of = ROOT }
-				1098 = { add_core_of = ROOT }
-				1099 = { add_core_of = ROOT }
-				1110 = { add_core_of = ROOT }
-				1111 = { add_core_of = ROOT }
-				1112 = { add_core_of = ROOT }
-				1113 = { add_core_of = ROOT }
-				1114 = { add_core_of = ROOT }
-				1115 = { add_core_of = ROOT }
-				1116 = { add_core_of = ROOT }
-				1117 = { add_core_of = ROOT }
 
 				# Austria
 				custom_effect_tooltip = form_country_austria_coring_states_tt
@@ -1171,16 +1148,12 @@ form_austria_hungary_category = {
 					9 = { add_core_of = ROOT }
 					75 = { add_core_of = ROOT }
 					74 = { add_core_of = ROOT }
-					1135 = { add_core_of = ROOT }
 					72 = { add_core_of = ROOT }
 					70 = { add_core_of = ROOT }
 					664 = { add_core_of = ROOT }
-					1132 = { add_core_of = ROOT }
 					71 = { add_core_of = ROOT }
 					73 = { add_core_of = ROOT }
-					1133 = { add_core_of = ROOT }
 					972 = { add_core_of = ROOT }
-					1134 = { add_core_of = ROOT }
 				}
 
 				# Hungary
@@ -1242,18 +1215,14 @@ form_austria_hungary_category = {
 				state = 153
 				state = 848
 				state = 73
-				state = 1133
 				state = 664
-				state = 1132
 				state = 71
 				state = 70
 				state = 75
 				state = 972
-				state = 1134
 				state = 9
 				state = 69
 				state = 74
-				state = 1135
 				state = 72
 				state = 852
 				state = 736
@@ -1262,29 +1231,6 @@ form_austria_hungary_category = {
 				state = 160
 				state = 159
 				state = 163
-				state = 1095
-				state = 1096
-				state = 1097
-				state = 1098
-				state = 1099
-				state = 1100
-				state = 1101
-				state = 1102
-				state = 1103
-				state = 1104
-				state = 1105
-				state = 1106
-				state = 1107
-				state = 1108
-				state = 1109
-				state = 1110
-				state = 1111
-				state = 1112
-				state = 1113
-				state = 1114
-				state = 1115
-				state = 1116
-				state = 1117
 			}
 		}
 
@@ -1325,18 +1271,14 @@ form_austria_hungary_category = {
 			controls_state = 153
 			controls_state = 848
 			controls_state = 73
-			controls_state = 1133
 			controls_state = 664
-			controls_state = 1132
 			controls_state = 71
 			controls_state = 70
 			controls_state = 75
 			controls_state = 972
-			controls_state = 1134
 			controls_state = 9
 			controls_state = 69
 			controls_state = 74
-			controls_state = 1135
 			controls_state = 72
 			controls_state = 852
 			controls_state = 736
@@ -1345,29 +1287,6 @@ form_austria_hungary_category = {
 			controls_state = 160
 			controls_state = 159
 			controls_state = 163
-			controls_state = 1095
-			controls_state = 1096
-			controls_state = 1097
-			controls_state = 1098
-			controls_state = 1099
-			controls_state = 1100
-			controls_state = 1101
-			controls_state = 1102
-			controls_state = 1103
-			controls_state = 1104
-			controls_state = 1105
-			controls_state = 1106
-			controls_state = 1107
-			controls_state = 1108
-			controls_state = 1109
-			controls_state = 1110
-			controls_state = 1111
-			controls_state = 1112
-			controls_state = 1113
-			controls_state = 1114
-			controls_state = 1115
-			controls_state = 1116
-			controls_state = 1117
 		}
 
 		complete_effect = {
@@ -1406,18 +1325,14 @@ form_austria_hungary_category = {
 						state = 153
 						state = 848
 						state = 73
-						state = 1133
 						state = 664
-						state = 1132
 						state = 71
 						state = 70
 						state = 75
 						state = 972
-						state = 1134
 						state = 9
 						state = 69
 						state = 74
-						state = 1135
 						state = 72
 						state = 852
 						state = 736
@@ -1426,29 +1341,6 @@ form_austria_hungary_category = {
 						state = 160
 						state = 159
 						state = 163
-						state = 1095
-						state = 1096
-						state = 1097
-						state = 1098
-						state = 1099
-						state = 1100
-						state = 1101
-						state = 1102
-						state = 1103
-						state = 1104
-						state = 1105
-						state = 1106
-						state = 1107
-						state = 1108
-						state = 1109
-						state = 1110
-						state = 1111
-						state = 1112
-						state = 1113
-						state = 1114
-						state = 1115
-						state = 1116
-						state = 1117
 					}
 				}
 				add_core_of = ROOT
@@ -1610,12 +1502,6 @@ form_united_netherlands_category = {
 				34 = { add_core_of = ROOT }
 				977 = { add_core_of = ROOT }
 				980 = { add_core_of = ROOT }
-				IF = {
-					limit = {
-						ROOT = { controls_state = 1082 }
-					}
-					1082 = { add_core_of = ROOT }
-				}
 			}
 			hidden_effect = {
 				news_event = { id = wtt_news.58 hours = 6 }
@@ -2035,25 +1921,13 @@ form_ottoman_empire_category = {
 				state = 106
 				state = 970
 				state = 803
-				state = 1127
 				state = 802
-				state = 1121
-				state = 1128
 				state = 108
 				state = 105
-				state = 1118
-				state = 1119
-				state = 1120
-				state = 1122
 				state = 107
-				state = 1123
-				state = 1124
-				state = 1125
-				state = 1126
 				state = 44
 				state = 805
 				state = 934
-				state = 1129
 			}
 		}
 
@@ -2098,21 +1972,10 @@ form_ottoman_empire_category = {
 				controls_state = 106 
 				controls_state = 970 
 				controls_state = 803
-				controls_state = 1127
 				controls_state = 802
-				controls_state = 1121
-				controls_state = 1128
 				controls_state = 108 
 				controls_state = 105 
-				controls_state = 1118
-				controls_state = 1119
-				controls_state = 1120
-				controls_state = 1122
 				controls_state = 107
-				controls_state = 1123
-				controls_state = 1124
-				controls_state = 1125
-				controls_state = 1126
 			}
 			#Albania			
 			custom_trigger_tooltip = {
@@ -2120,7 +1983,6 @@ form_ottoman_empire_category = {
 				controls_state = 44
 				controls_state = 805
 				controls_state = 934
-				controls_state = 1129
 			}
 		}
 		visible = {
@@ -2152,28 +2014,16 @@ form_ottoman_empire_category = {
 				106 = { add_core_of = ROOT }
 				970 = { add_core_of = ROOT }
 				803 = { add_core_of = ROOT }
-				1127 = { add_core_of = ROOT }
 				802 = { add_core_of = ROOT }
-				1121 = { add_core_of = ROOT }
-				1128 = { add_core_of = ROOT }
 				108 = { add_core_of = ROOT }
 				105 = { add_core_of = ROOT }
-				1118 = { add_core_of = ROOT }
-				1119 = { add_core_of = ROOT }
-				1120 = { add_core_of = ROOT }
-				1122 = { add_core_of = ROOT }
 				107 = { add_core_of = ROOT }
-				1123 = { add_core_of = ROOT }
-				1124 = { add_core_of = ROOT }
-				1125 = { add_core_of = ROOT }
-				1126 = { add_core_of = ROOT }
 			}
 			custom_effect_tooltip = form_rumelia_albania_coring_states_tt
 			hidden_effect = {
 				44 = { add_core_of = ROOT }
 				805 = { add_core_of = ROOT }
 				934 = { add_core_of = ROOT }
-				1129 = { add_core_of = ROOT }
 			}
 			hidden_effect = {
 				set_global_flag = ottoman_balkans_flag
@@ -2263,17 +2113,9 @@ form_ottoman_empire_category = {
 		highlight_states = {
 			highlight_state_targets = {
 				state = 104
-				state = 1114
-				state = 1115
-				state = 1116
-				state = 1110
 				state = 804
-				state = 1117
-				state = 1106
-				state = 1108
-				state = 1109
+				state = 103
 				state = 163
-				state = 1107
 			}
 		}
 
@@ -2297,15 +2139,8 @@ form_ottoman_empire_category = {
 				}
 			}
 			controls_state = 104
-			controls_state = 1114
-			controls_state = 1115
-			controls_state = 1116
-			controls_state = 1110
 			controls_state = 804
-			controls_state = 1117
-			controls_state = 1106
-			controls_state = 1108
-			controls_state = 1109
+			controls_state = 103
 		}
 
 		visible = {
@@ -2316,19 +2151,11 @@ form_ottoman_empire_category = {
 
 		complete_effect = {
 			104 = { add_core_of = ROOT }
-			1114 = { add_core_of = ROOT }
-			1115 = { add_core_of = ROOT }
-			1116 = { add_core_of = ROOT }
-			1110 = { add_core_of = ROOT }
 			804 = { add_core_of = ROOT }
-			1117 = { add_core_of = ROOT }
-			1106 = { add_core_of = ROOT }
-			1108 = { add_core_of = ROOT }
-			1109 = { add_core_of = ROOT }
+			103 = { add_core_of = ROOT }
 			hidden_effect = {
 				set_global_flag = ottoman_bosnia_flag
 				163 = { add_core_of = ROOT }
-				1107 = { add_core_of = ROOT }
 			}
 		}
 
@@ -3044,7 +2871,6 @@ form_european_union_category = {
 				state = 34
 				state = 977
 				state = 980
-				state = 1082
 				state = 29
 				state = 18
 				state = 17
@@ -3110,14 +2936,6 @@ form_european_union_category = {
 				state = 63
 				state = 5
 				state = 763
-				state = 1095
-				state = 1096
-				state = 1097
-				state = 1098
-				state = 1101
-				state = 1102
-				state = 1103
-				state = 1107
 			}
 		}
 
@@ -3233,7 +3051,6 @@ form_european_union_category = {
 				controls_state = 34
 				controls_state = 977
 				controls_state = 980
-				controls_state = 1082
 			}
 
 			# France
@@ -3285,14 +3102,6 @@ form_european_union_category = {
 				controls_state = 849
 				controls_state = 850
 				controls_state = 852
-				controls_state = 1095
-				controls_state = 1096
-				controls_state = 1097
-				controls_state = 1098
-				controls_state = 1101
-				controls_state = 1102
-				controls_state = 1103
-				controls_state = 1107
 			}
 
 			# Germany
@@ -3354,7 +3163,6 @@ form_european_union_category = {
 				34 = { add_core_of = ROOT } # Wallonie
 				977 = { add_core_of = ROOT } # Antwerp
 				980 = { add_core_of = ROOT } # Ardennes
-				1082 = { add_core_of = ROOT } # Eupen-Malmedy
 			}
 
 			# France
@@ -3407,14 +3215,6 @@ form_european_union_category = {
 				849 = { add_core_of = ROOT } # Puglia
 				850 = { add_core_of = ROOT } # Trentino
 				852 = { add_core_of = ROOT } # Istria
-				1095 = { add_core_of = ROOT } # Triest
-				1096 = { add_core_of = ROOT } # Capodistria
-				1097 = { add_core_of = ROOT } # Villa del Nevoso
-				1098 = { add_core_of = ROOT } # Umago
-				1101 = { add_core_of = ROOT } # East Istria
-				1102 = { add_core_of = ROOT } # Fiume
-				1103 = { add_core_of = ROOT } # Cherso-Lussino
-				1107 = { add_core_of = ROOT } # Lagosta
 			}
 
 			# Germany
@@ -3731,18 +3531,14 @@ form_european_union_category = {
 			highlight_state_targets = {
 				state = 69 # North Sudetenland
 				state = 972 # South Sudetenland
-				state = 1134 # Znojmo
 				state = 9 # Bohemia
 				state = 75 # Moravia
 				state = 74 # Czech Silesia
-				state = 1135 # Svitavy
 				state = 72 # Zaolzie
 				state = 70 # Western Slovakia
 				state = 664 # Southern Slovakia
-				state = 1132 # Berehovo
 				state = 71 # Eastern Slovakia
 				state = 73 # Carpathian Ruthenia
-				state = 1133 # Sobrance
 				state = 762 # Katowice
 				state = 86 # Poznan
 				state = 85 # Danzig
@@ -3796,18 +3592,14 @@ form_european_union_category = {
 		available = {
 			controls_state = 69 # North Sudetenland
 			controls_state = 972 # South Sudetenland
-			controls_state = 1134 # Znojmo
 			controls_state = 9 # Bohemia
 			controls_state = 75 # Moravia
 			controls_state = 74 # Czech Silesia
-			controls_state = 1135 # Svitavy
 			controls_state = 72 # Zaolzie
 			controls_state = 70 # Western Slovakia
 			controls_state = 664 # Southern Slovakia
-			controls_state = 1132 # Berehovo
 			controls_state = 71 # Eastern Slovakia
 			controls_state = 73 # Carpathian Ruthenia
-			controls_state = 1133 # Sobrance
 			controls_state = 762 # Katowice
 			controls_state = 86 # Poznan
 			controls_state = 85 # Danzig
@@ -3839,18 +3631,14 @@ form_european_union_category = {
 						OR = {
 							state = 69 # North Sudetenland
 							state = 972 # South Sudetenland
-							state = 1134 # Znojmo
 							state = 9 # Bohemia
 							state = 75 # Moravia
 							state = 74 # Czech Silesia
-							state = 1135 # Svitavy
 							state = 72 # Zaolzie
 							state = 70 # Western Slovakia
 							state = 664 # Southern Slovakia
-							state = 1132 # Berehovo
 							state = 71 # Eastern Slovakia
 							state = 73 # Carpathian Ruthenia
-							state = 1133 # Sobrance
 							state = 762 # Katowice
 							state = 86 # Poznan
 							state = 85 # Danzig
@@ -4464,47 +4252,20 @@ form_european_union_category = {
 				state = 77 # Dobruja
 				state = 102 # North Slovenia
 				state = 853 # Ljubljana
-				state = 1099 # Prekmurje
-				state = 1100 # Medimurje
-				state = 103 # Old Croatia
-				state = 1104 # Bakar
-				state = 1105 # Krk
-				state = 1106 # Split
-				state = 1108 # Kotor
-				state = 1109 # Dalmatia
-				state = 1110 # Neum
+				state = 103 # Dalmatia
 				state = 109 # Croatia
-				state = 1111 # Karlovac
-				state = 1112 # Slavonia
-				state = 1113 # Srem
 				state = 45 # Vojvodina
 				state = 764 # West Banat
 				state = 104 # Bosnia
-				state = 1114 # Bosanska Krajina
-				state = 1115 # Posavina
-				state = 1116 # Podrinje
 				state = 804 # Herzegovina
-				state = 1117 # East Herzegovina
 				state = 105 # Montenegro
-				state = 1118 # Ulcinj
-				state = 1119 # Montenegrin Sandzak
-				state = 1120 # Plav
-				state = 1122 # Javorova
 				state = 107 # Serbia
-				state = 1123 # Serbian Sandzak
-				state = 1124 # Tutin
-				state = 1125 # Novi Pazar
-				state = 1126 # Mitrovica
 				state = 108 # Morava
 				state = 802 # Kosovo
-				state = 1121 # Peja
-				state = 1128 # Gjilan
 				state = 803 # Southern Serbia
-				state = 1127 # Kachanik
 				state = 970 # Debar
 				state = 106 # Macedonia
 				state = 934 # Schkoder
-				state = 1129 # North Albania
 				state = 44 # Tirana
 				state = 805 # Northern Epirus
 				state = 48 # Sofia
@@ -4563,47 +4324,20 @@ form_european_union_category = {
 			controls_state = 77 # Dobruja
 			controls_state = 102 # North Slovenia
 			controls_state = 853 # Ljubljana
-			controls_state = 1099 # Prekmurje
-			controls_state = 1100 # Medimurje
 			controls_state = 103 # Dalmatia
-			controls_state = 1104 # Bakar
-			controls_state = 1105 # Krk
-			controls_state = 1106 # Split
-			controls_state = 1108 # Kotor
-			controls_state = 1109 # Dalmatia
-			controls_state = 1110 # Neum
 			controls_state = 109 # Croatia
-			controls_state = 1111 # Karlovac
-			controls_state = 1112 # Slavonia
-			controls_state = 1113 # Srem
 			controls_state = 45 # Vojvodina
 			controls_state = 764 # West Banat
 			controls_state = 104 # Bosnia
-			controls_state = 1114 # Bosanska Krajina
-			controls_state = 1115 # Posavina
-			controls_state = 1116 # Podrinje
 			controls_state = 804 # Herzegovina
-			controls_state = 1117 # East Herzegovina
 			controls_state = 105 # Montenegro
-			controls_state = 1118 # Ulcin
-			controls_state = 1119 # Montenegrin Sandzak
-			controls_state = 1120 # Plav
-			controls_state = 1122 # Javorova
 			controls_state = 107 # Serbia
-			controls_state = 1123 # Serbian Sandzak
-			controls_state = 1124 # Tutin
-			controls_state = 1125 # Novi Pazar
-			controls_state = 1126 # Mitrovica
 			controls_state = 108 # Morava
 			controls_state = 802 # Kosovo
-			controls_state = 1121 # Peja
-			controls_state = 1128 # Gjilan
 			controls_state = 803 # Southern Serbia
-			controls_state = 1127 # Kachanik
 			controls_state = 970 # Debar
 			controls_state = 106 # Macedonia
 			controls_state = 934 # Schkoder
-			controls_state = 1129 # North Albania
 			controls_state = 44 # Tirana
 			controls_state = 805 # Northern Epirus
 			controls_state = 48 # Sofia
@@ -4640,47 +4374,20 @@ form_european_union_category = {
 							state = 77 # Dobruja
 							state = 102 # North Slovenia
 							state = 853 # Ljubljana
-							state = 1099 # Prekmurje
-							state = 1100 # Medimurje
-							state = 103 # Old Croatia
-							state = 1104 # Bakar
-							state = 1105 # Krk
-							state = 1106 # Split
-							state = 1108 # Kotor
-							state = 1109 # Dalmatia
-							state = 1110 # Neum
+							state = 103 # Dalmatia
 							state = 109 # Croatia
-							state = 1111 # Karlovac
-							state = 1112 # Slavonia
-							state = 1113 # Srem
 							state = 45 # Vojvodina
 							state = 764 # West Banat
 							state = 104 # Bosnia
-							state = 1114 # Bosanska Krajina
-							state = 1115 # Posavina
-							state = 1116 # Podrinje
 							state = 804 # Herzegovina
-							state = 1117 # East Herzegovina
 							state = 105 # Montenegro
-							state = 1118 # Ulcinj
-							state = 1119 # Montenegrin Sandzak
-							state = 1120 # Plav
-							state = 1122 # Javorova
 							state = 107 # Serbia
-							state = 1123 # Serbian Sandzak
-							state = 1124 # Tutin
-							state = 1125 # Novi Pazar
-							state = 1126 # Mitrovica
 							state = 108 # Morava
 							state = 802 # Kosovo
-							state = 1121 # Peja
-							state = 1128 # Gjilan
 							state = 803 # Southern Serbia
-							state = 1127 # Kachanik
 							state = 970 # Debar
 							state = 106 # Macedonia
 							state = 934 # Schkoder
-							state = 1129 # North Albania
 							state = 44 # Tirana
 							state = 805 # Northern Epirus
 							state = 48 # Sofia
@@ -4963,7 +4670,6 @@ form_european_union_category = {
 		highlight_states = { 
 			highlight_state_targets = {
 				state = 233 # Sochi
-				state = 1130 # Karachay-Cherkessia
 				state = 827 # Kabardino-Balkaria
 				state = 828 # North Ossetia
 				state = 821 # Chechnya
@@ -5006,7 +4712,6 @@ form_european_union_category = {
 
 		available = {
 			controls_state = 233 # Sochi
-			controls_state = 1130 # Karachay-Cherkessia
 			controls_state = 827 # Kabardino-Balkaria
 			controls_state = 828 # North Ossetia
 			controls_state = 821 # Chechnya
@@ -5027,7 +4732,6 @@ form_european_union_category = {
 					limit = {
 						OR = {
 							state = 233 # Sochi
-							state = 1130 # Karachay-Cherkessia
 							state = 827 # Kabardino-Balkaria
 							state = 828 # North Ossetia
 							state = 821 # Chechnya
@@ -5221,7 +4925,6 @@ form_european_union_category = {
 				state = 833 # Mari El
 				state = 256 # Chuvashia
 				state = 573 # Zlatoust
-				state = 1131 # Mordovia
 			}
 		}
 
@@ -5300,7 +5003,6 @@ form_european_union_category = {
 			controls_state = 833 # Mari El
 			controls_state = 256 # Chuvashia
 			controls_state = 573 # Zlatoust
-			controls_state = 1131 # Mordovia
 		}
 
 		days_remove = 70
@@ -5357,7 +5059,6 @@ form_european_union_category = {
 							state = 833 # Mari El
 							state = 256 # Chuvashia
 							state = 573 # Zlatoust
-							state = 1131 # Mordovia
 						}
 					}
 					add_core_of = ROOT
@@ -5391,8 +5092,6 @@ form_mutapa_category = {
 				original_tag = MZB
 				original_tag = BAR
 				original_tag = ZAM
-				original_tag = BST
-				original_tag = SWA
 			}
 			has_dlc = "Waking the Tiger"
 		}
@@ -5405,8 +5104,6 @@ form_mutapa_category = {
 				original_tag = MZB
 				original_tag = BAR
 				original_tag = ZAM
-				original_tag = BST
-				original_tag = SWA
 			}
 			NOT = { has_global_flag = form_mutapa_flag }
 		}
@@ -5427,8 +5124,6 @@ form_mutapa_category = {
 			controls_state = 897
 			controls_state = 771
 			controls_state = 981
-			controls_state = 1092
-			controls_state = 1092
 		}
 
 		on_map_mode = decision_view_only
@@ -5449,8 +5144,6 @@ form_mutapa_category = {
 				state = 897
 				state = 771
 				state = 981
-				state = 1092
-				state = 1093
 			}
 		}
 
@@ -5470,8 +5163,6 @@ form_mutapa_category = {
 			895 = { add_core_of = ROOT }
 			771 = { add_core_of = ROOT }
 			981 = { add_core_of = ROOT }
-			1092 = { add_core_of = ROOT }
-			1093 = { add_core_of = ROOT }
 			hidden_effect = {
 				news_event = { id = wtt_news.63 hours = 6 }
 				set_global_flag = form_mutapa_flag
@@ -5506,7 +5197,6 @@ form_roman_empire_category = {
 				controls_state = 44
 				controls_state = 934
 				controls_state = 805
-				controls_state = 1129
 			}
 			# Yugoslavia
 			custom_trigger_tooltip = {
@@ -5517,32 +5207,6 @@ form_roman_empire_category = {
 				controls_state = 104 
 				controls_state = 804
 				controls_state = 105
-				controls_state = 1099
-				controls_state = 1100
-				controls_state = 1104
-				controls_state = 1105
-				controls_state = 1106
-				controls_state = 1108
-				controls_state = 1109
-				controls_state = 1110
-				controls_state = 1111
-				controls_state = 1112
-				controls_state = 1113
-				controls_state = 1114
-				controls_state = 1115
-				controls_state = 1116
-				controls_state = 1117
-				controls_state = 1118
-				controls_state = 1119
-				controls_state = 1120
-				controls_state = 1121
-				controls_state = 1122
-				controls_state = 1123
-				controls_state = 1124
-				controls_state = 1125
-				controls_state = 1126
-				controls_state = 1127
-				controls_state = 1128
 			}
 			# Greece
 			custom_trigger_tooltip = {
@@ -5596,14 +5260,6 @@ form_roman_empire_category = {
 				controls_state = 849
 				controls_state = 852
 				controls_state = 159
-				controls_state = 1095
-				controls_state = 1096
-				controls_state = 1097
-				controls_state = 1098
-				controls_state = 1101
-				controls_state = 1102
-				controls_state = 1103
-				controls_state = 1107
 			}
 			# Spain
 			custom_trigger_tooltip = {
@@ -5755,31 +5411,6 @@ form_roman_empire_category = {
  				804 = { add_core_of = ROOT }
  				104 = { add_core_of = ROOT }
  				853 = { add_core_of = ROOT }
-				1095 = { add_core_of = ROOT }
-				1096 = { add_core_of = ROOT }
-				1097 = { add_core_of = ROOT }
-				1098 = { add_core_of = ROOT }
-				1099 = { add_core_of = ROOT }
-				1110 = { add_core_of = ROOT }
-				1111 = { add_core_of = ROOT }
-				1112 = { add_core_of = ROOT }
-				1113 = { add_core_of = ROOT }
-				1114 = { add_core_of = ROOT }
-				1115 = { add_core_of = ROOT }
-				1116 = { add_core_of = ROOT }
-				1117 = { add_core_of = ROOT }
-				1118 = { add_core_of = ROOT }
-				1119 = { add_core_of = ROOT }
-				1120 = { add_core_of = ROOT }
-				1121 = { add_core_of = ROOT }
-				1122 = { add_core_of = ROOT }
-				1123 = { add_core_of = ROOT }
-				1124 = { add_core_of = ROOT }
-				1125 = { add_core_of = ROOT }
-				1126 = { add_core_of = ROOT }
-				1127 = { add_core_of = ROOT }
-				1128 = { add_core_of = ROOT }
-				1129 = { add_core_of = ROOT }
 
  			}
 			
@@ -6101,29 +5732,15 @@ form_roman_empire_category = {
 
 			controls_state = 803 #Southern Serbia
 
-			controls_state = 1127 #Kachanik
-
 			controls_state = 106 #Macedonia
 
 			controls_state = 970 #Debar
  
 			controls_state = 802 #Kosovo
 
-			controls_state = 1121 #Peja
-
-			controls_state = 1128 #Gjilan
-
 			controls_state = 108 #Morava
 
 			controls_state = 107 #Serbia
-
-			controls_state = 1123 #Serbian Sandzak
-
-			controls_state = 1124 #Tutin
-
-			controls_state = 1125 #Novi Pazar
-
-			controls_state = 1126 #Mitrovica
 			
 
 		}
@@ -6163,9 +5780,6 @@ form_roman_empire_category = {
 			# Southern Serbia
 			803 = { add_core_of = ROOT }
 
-			# Kachanik
-			1127 = { add_core_of = ROOT }
-
 			# Macedonia
 			106 = { add_core_of = ROOT }
 
@@ -6175,29 +5789,11 @@ form_roman_empire_category = {
 			# Kosovo
 			802 = { add_core_of = ROOT }
 
-			# Peja
-			1121 = { add_core_of = ROOT }
-
-			# Gjilan
-			1128 = { add_core_of = ROOT }
-
 			# Morava
 			108 = { add_core_of = ROOT }
 
 			# Serbia
 			107 = { add_core_of = ROOT }
-
-			# Serbian Sandzak
-			1123 = { add_core_of = ROOT }
-
-			# Tutin
-			1124 = { add_core_of = ROOT }
-
-			# Novi Pazar
-			1125 = { add_core_of = ROOT }
-
-			# Mitrovica
-			1126 = { add_core_of = ROOT }
 
 
 
@@ -6962,13 +6558,6 @@ form_roman_empire_category = {
 
 			# Nord-Pas-De-Calais
 			29 = { add_core_of = ROOT }
-
-			IF = {
-				limit = {
-					ROOT = { controls_state = 1082 }
-				}
-				1082 = { add_core_of = ROOT }
-			}
 			
 			
 			add_stability = -0.05
@@ -7838,7 +7427,6 @@ form_byzantine_empire_category = {
 			controls_state = 44
 			controls_state = 805
 			controls_state = 934
-			controls_state = 1129
 			# Greece
 			custom_trigger_tooltip = {
 				tooltip = form_country_greece_required_states_tt
@@ -7889,45 +7477,19 @@ form_byzantine_empire_category = {
 				tooltip = form_country_yugoslavia_required_states_tt
 				controls_state = 102
 				controls_state = 853
-				controls_state = 1099
-				controls_state = 1100
 				controls_state = 103
-				controls_state = 1104
-				controls_state = 1105
-				controls_state = 1106
-				controls_state = 1108
-				controls_state = 1109
-				controls_state = 1110
 				controls_state = 109
-				controls_state = 1111
-				controls_state = 1112
-				controls_state = 1113
 				controls_state = 104
-				controls_state = 1114
-				controls_state = 1115
-				controls_state = 1116
 				controls_state = 45
 				controls_state = 107
-				controls_state = 1123
-				controls_state = 1124
-				controls_state = 1125
-				controls_state = 1126
 				controls_state = 105
-				controls_state = 1118
-				controls_state = 1119
-				controls_state = 1120
-				controls_state = 1122
 				controls_state = 108
 				controls_state = 106
 				controls_state = 970
 				controls_state = 764
 				controls_state = 802
-				controls_state = 1121
-				controls_state = 1128
 				controls_state = 803
-				controls_state = 1127
 				controls_state = 804
-				controls_state = 1117
 			}
 		}
 
@@ -7950,7 +7512,6 @@ form_byzantine_empire_category = {
 			44 = { add_core_of = ROOT }
 			805 = { add_core_of = ROOT }
 			934 = { add_core_of = ROOT }
-			1129 = { add_core_of = ROOT }
 			# Greece
 			custom_effect_tooltip = form_country_greece_coring_states_tt
 			hidden_effect = {
@@ -8001,45 +7562,19 @@ form_byzantine_empire_category = {
 			hidden_effect = {
 				102 = { add_core_of = ROOT }
 				853 = { add_core_of = ROOT }
-				1099 = { add_core_of = ROOT }
-				1100 = { add_core_of = ROOT }
 				103 = { add_core_of = ROOT }
-				1104 = { add_core_of = ROOT }
-				1105 = { add_core_of = ROOT }
-				1106 = { add_core_of = ROOT }
-				1108 = { add_core_of = ROOT }
-				1109 = { add_core_of = ROOT }
-				1110 = { add_core_of = ROOT }
 				109 = { add_core_of = ROOT }
-				1111 = { add_core_of = ROOT }
-				1112 = { add_core_of = ROOT }
-				1113 = { add_core_of = ROOT }
 				104 = { add_core_of = ROOT }
-				1114 = { add_core_of = ROOT }
-				1115 = { add_core_of = ROOT }
-				1116 = { add_core_of = ROOT }
 				45 = { add_core_of = ROOT }
 				107 = { add_core_of = ROOT }
-				1123 = { add_core_of = ROOT }
-				1124 = { add_core_of = ROOT }
-				1125 = { add_core_of = ROOT }
-				1126 = { add_core_of = ROOT }
 				105 = { add_core_of = ROOT }
-				1118 = { add_core_of = ROOT }
-				1119 = { add_core_of = ROOT }
-				1120 = { add_core_of = ROOT }
-				1122 = { add_core_of = ROOT }
 				108 = { add_core_of = ROOT }
 				106 = { add_core_of = ROOT }
 				970 = { add_core_of = ROOT }
 				764 = { add_core_of = ROOT }
 				802 = { add_core_of = ROOT }
-				1121 = { add_core_of = ROOT }
-				1128 = { add_core_of = ROOT }
 				803 = { add_core_of = ROOT }
-				1127 = { add_core_of = ROOT }
 				804 = { add_core_of = ROOT }
-				1117 = { add_core_of = ROOT }
 				
 			}
 			hidden_effect = {
@@ -8254,7 +7789,6 @@ form_byzantine_empire_category = {
 				controls_state = 105
 				controls_state = 805
 				controls_state = 934
-				controls_state = 1129
 			}
 			# Romania
 			custom_trigger_tooltip = {
@@ -8281,35 +7815,14 @@ form_byzantine_empire_category = {
 				tooltip = form_country_sirmium_required_states_tt
 				controls_state = 102
 				controls_state = 853
-				controls_state = 1099
-				controls_state = 1100
 				controls_state = 103
-				controls_state = 1104
-				controls_state = 1105
-				controls_state = 1106
-				controls_state = 1108
-				controls_state = 1109
-				controls_state = 1110
 				controls_state = 109
-				controls_state = 1111
-				controls_state = 1112
-				controls_state = 1113
 				controls_state = 104
-				controls_state = 1114
-				controls_state = 1115
-				controls_state = 1116
 				controls_state = 45
 				controls_state = 107
-				controls_state = 1123
-				controls_state = 1124
-				controls_state = 1125
-				controls_state = 1126
 				controls_state = 108
 				controls_state = 802
-				controls_state = 1121
-				controls_state = 1128
 				controls_state = 803
-				controls_state = 1127
 				controls_state = 804
 				controls_state = 764
 			}
@@ -8337,9 +7850,6 @@ form_byzantine_empire_category = {
 				805 = { add_core_of = ROOT }
 				set_province_name = { id = 914 name = "Argyrokastro" }
 				934 = { add_core_of = ROOT }
-				set_province_name = { id = 9780 name = "Skodra" }
-				1129 = { add_core_of = ROOT }
-				1129 = { set_state_name = "Skodra" }
 			}
 			# Romania
 			custom_effect_tooltip = form_country_paristrion_coring_states_tt
@@ -8387,44 +7897,22 @@ form_byzantine_empire_category = {
 			hidden_effect = {
 				102 = { add_core_of = ROOT }
 				853 = { add_core_of = ROOT }
-				1099 = { add_core_of = ROOT }
-				1100 = { add_core_of = ROOT }
 				103 = { add_core_of = ROOT }
 				set_province_name = { id = 3924 name = "Spalatum" }
-				1104 = { add_core_of = ROOT }
-				1105 = { add_core_of = ROOT }
-				1106 = { add_core_of = ROOT }
-				1108 = { add_core_of = ROOT }
-				1109 = { add_core_of = ROOT }
-				1110 = { add_core_of = ROOT }
 				109 = { add_core_of = ROOT }
 				set_province_name = { id = 11581 name = "Venizelos" }
-				1111 = { add_core_of = ROOT }
-				1112 = { add_core_of = ROOT }
-				1113 = { add_core_of = ROOT }
 				104 = { add_core_of = ROOT }
 				104 = { set_state_name = "Bosona" }
-				1114 = { add_core_of = ROOT }
-				1115 = { add_core_of = ROOT }
-				1116 = { add_core_of = ROOT }
 				45 = { add_core_of = ROOT }
 				107 = { add_core_of = ROOT }
 				107 = { set_state_name = "Sirmium" }
 				set_province_name = { id = 11586 name = "Belograd" }
-				1123 = { add_core_of = ROOT }
-				1124 = { add_core_of = ROOT }
-				1125 = { add_core_of = ROOT }
-				1126 = { add_core_of = ROOT }
 				108 = { add_core_of = ROOT }
 				108 = { set_state_name = "Pizren" }
 				set_province_name = { id = 9602 name = "Naissus" }
 				802 = { add_core_of = ROOT }
-				1121 = { add_core_of = ROOT }
-				1128 = { add_core_of = ROOT }
 				803 = { add_core_of = ROOT }
-				1127 = { add_core_of = ROOT }
 				804 = { add_core_of = ROOT }
-				1117 = { add_core_of = ROOT }
 				764 = { add_core_of = ROOT }
 			}
 			hidden_effect = {
@@ -8474,14 +7962,6 @@ form_byzantine_empire_category = {
 				controls_state = 850
 				controls_state = 852
 				controls_state = 163
-				controls_state = 1095
-				controls_state = 1096
-				controls_state = 1097
-				controls_state = 1098
-				controls_state = 1101
-				controls_state = 1102
-				controls_state = 1103
-				controls_state = 1107
 			}
 		}
 
@@ -8516,14 +7996,6 @@ form_byzantine_empire_category = {
 				850 = { add_core_of = ROOT }
 				852 = { add_core_of = ROOT }
 				163 = { add_core_of = ROOT }
-				1095 = { add_core_of = ROOT }
-				1096 = { add_core_of = ROOT }
-				1097 = { add_core_of = ROOT }
-				1098 = { add_core_of = ROOT }
-				1101 = { add_core_of = ROOT }
-				1102 = { add_core_of = ROOT }
-				1103 = { add_core_of = ROOT }
-				1107 = { add_core_of = ROOT }
 				set_global_flag = triumph_for_italy
 			}
 		}
@@ -10283,11 +9755,9 @@ form_hre_category = {
 				state = 735
 				state = 69
 				state = 972
-				state = 1134
 				state = 9
 				state = 75
 				state = 74
-				state = 1135
 				state = 158
 				state = 159
 				state = 39
@@ -10317,10 +9787,6 @@ form_hre_category = {
 				state = 34
 				state = 977
 				state = 980
-				state = 1082
-				state = 1095
-				state = 1097
-				state = 1101
 			}
 		}
 
@@ -10360,11 +9826,9 @@ form_hre_category = {
 			controls_state = 735
 			controls_state = 69
 			controls_state = 972
-			controls_state = 1134
 			controls_state = 9
 			controls_state = 75
 			controls_state = 74
-			controls_state = 1135
 			controls_state = 158
 			controls_state = 159
 			controls_state = 39
@@ -10375,10 +9839,6 @@ form_hre_category = {
 			controls_state = 736
 			controls_state = 102
 			controls_state = 853
-			controls_state = 1082
-			controls_state = 1095
-			controls_state = 1097
-			controls_state = 1101
 
 			# Switzerland
 			custom_trigger_tooltip = {
@@ -10417,7 +9877,6 @@ form_hre_category = {
 				controls_state = 34
 				controls_state = 977
 				controls_state = 980
-				controls_state = 1082
 			}
 			
 		}
@@ -10492,18 +9951,13 @@ form_hre_category = {
 			850 = { add_core_of = ROOT } #Trentino
 			102 = { add_core_of = ROOT } #North Slovenia
 			853 = { add_core_of = ROOT } #Ljubljana
-			1095 = { add_core_of = ROOT } # Triest
-			1097 = { add_core_of = ROOT } # Villa del Nevoso
-			1101 = { add_core_of = ROOT } # East Istria
 
 			#Czechoslovakia, not all
 			69 = { add_core_of = ROOT } #Sudetenland
 			972 = { add_core_of = ROOT } #South Sudetenland
-			1134 = { add_core_of = ROOT } #Znojmo
 			9 = { add_core_of = ROOT } #Bohemia
 			75 = { add_core_of = ROOT } #Moravia
 			74 = { add_core_of = ROOT } #East Sudetenland
-			1134 = { add_core_of = ROOT } #Svitavy
 
 			#Germany
 			custom_effect_tooltip = form_hre_germany_coring_states_tt
@@ -10568,7 +10022,6 @@ form_hre_category = {
 				34 = { add_core_of = ROOT }
 				977 = { add_core_of = ROOT }
 				980 = { add_core_of = ROOT }
-				1082 = { add_core_of = ROOT }
 			}
 
 			hidden_effect = {
@@ -10878,7 +10331,6 @@ form_greater_german_state_category = {
 				state = 34
 				state = 977
 				state = 980
-				state = 1082
 				state = 29
 				state = 18
 				state = 17
@@ -10994,7 +10446,6 @@ form_greater_german_state_category = {
 				controls_state = 34
 				controls_state = 977
 				controls_state = 980
-				controls_state = 1082
 			}
 
 			# France
@@ -11121,7 +10572,6 @@ form_greater_german_state_category = {
 				34 = { add_core_of = ROOT } # Wallonie
 				977 = { add_core_of = ROOT } # Antwerp
 				980 = { add_core_of = ROOT } # Ardennes
-				1082 = { add_core_of = ROOT } # Eupen-Malmedy
 			}
 
 			# France
@@ -11759,7 +11209,6 @@ form_andalusia_category = {
 			# Northern Caucasus
 			controls_state = 232
 			controls_state = 233
-			controls_state = 1130
 			controls_state = 821
 			controls_state = 828
 			controls_state = 827
@@ -11793,7 +11242,6 @@ form_andalusia_category = {
 			828 = { add_core_of = ROOT }
 			827 = { add_core_of = ROOT }
 			826 = { add_core_of = ROOT }
-			1130 = { add_core_of = ROOT }
 			# Turkey
 			350 = { add_core_of = ROOT }
 			352 = { add_core_of = ROOT }
@@ -12697,12 +12145,10 @@ form_macedonian_empire_category = {
 				controls_state = 106
 				controls_state = 970
 				controls_state = 803
-				controls_state = 1127
 				controls_state = 105
 				controls_state = 44
 				controls_state = 805
 				controls_state = 934
-				controls_state = 1129
 			}
 			# Iran
 			custom_trigger_tooltip = {
@@ -12946,7 +12392,6 @@ form_macedonian_empire_category = {
 			# Macedonia
 			106 = { add_core_of = ROOT }
 			803 = { add_core_of = ROOT }
-			1127 = { add_core_of = ROOT }
 			# Bulgaria
 			48 = { add_core_of = ROOT }
 			212 = { add_core_of = ROOT }
@@ -12956,7 +12401,6 @@ form_macedonian_empire_category = {
 			805 = { add_core_of = ROOT }
 			44 = { add_core_of = ROOT }
 			934 = { add_core_of = ROOT }
-			1129 = { add_core_of = ROOT }
 			105 = { add_core_of = ROOT }
 			970 = { add_core_of = ROOT }
 			77 = { add_core_of = ROOT }
@@ -13104,7 +12548,6 @@ form_turan_category = {
 				controls_state = 827
 				controls_state = 828
 				controls_state = 821
-				controls_state = 1130
 			}
 			# Urals + Central Asia
 			custom_trigger_tooltip = {
@@ -13135,7 +12578,6 @@ form_turan_category = {
 				controls_state = 249
 				controls_state = 256
 				controls_state = 1007 
-				controls_state = 1131
 			}
 			# Siberia
 			custom_trigger_tooltip = {
@@ -13255,7 +12697,6 @@ form_turan_category = {
 				826 = { add_core_of = ROOT }
 				827 = { add_core_of = ROOT }
 				828 = { add_core_of = ROOT }
-				1130 = { add_core_of = ROOT }
 				#URALS + CENTRAL ASIA
 				582 = { add_core_of = ROOT }
 				402 = { add_core_of = ROOT }
@@ -13283,7 +12724,6 @@ form_turan_category = {
 				1007 = { add_core_of = ROOT }
 				571 = { add_core_of = ROOT }
 				570 = { add_core_of = ROOT }
-				1131 = { add_core_of = ROOT }
 				#SIBERIA
 				654 = { add_core_of = ROOT }
 				40 = { add_core_of = ROOT }
@@ -13397,7 +12837,6 @@ form_turan_category = {
 			controls_state = 974
 			controls_state = 154
 			controls_state = 664
-			controls_state = 1133
 			controls_state = 974
 			controls_state = 973
 			# Romania + Banat
@@ -13423,7 +12862,6 @@ form_turan_category = {
 			974 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			154 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			664 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
-			1133 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			974 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			973 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			# Romania
@@ -13651,7 +13089,6 @@ form_turkestan_category = {
 				original_tag = KKP # Karakalpakstan
 				original_tag = KUM # Kumul Khanate
 				original_tag = AFG # Afghanistan, only if they've doen a specific focus 
-				original_tag = ETR # East Turkestan
 			}
 		}
 
@@ -13671,7 +13108,6 @@ form_turkestan_category = {
 					original_tag = AFG
 					has_completed_focus = AFG_turanist_abitions
 				}
-				original_tag = ETR # East Turkestan
 			}
 			NOT = { has_global_flag = form_turkestan_flag }
 		}
@@ -13967,7 +13403,6 @@ form_mountainous_republic_category = {
 				original_tag = CIN # Chechnya-Ingushetia
 				original_tag = NOA # North Ossetia-Alania
 				original_tag = KBK # Kabardino-Balkaria
-				original_tag = KCH # Karachay-Cherkessia
 				original_tag = ABK # Abkhazia
 			}
 		}
@@ -13977,7 +13412,7 @@ form_mountainous_republic_category = {
 			controls_state = 821 # Chechnya-Ingushetia
 			controls_state = 828 # North Ossetia
 			controls_state = 827 # Kabardino-Balkaria
-			controls_state = 1130 # Karachay-Cherkessia
+			controls_state = 826 # Abkhazia
 		}
 
 		visible = {
@@ -14006,9 +13441,6 @@ form_mountainous_republic_category = {
 			
 			# Kabardino-Balkaria
 			827 = { add_core_of = ROOT }
-			
-			# Karachay-Cherkessia
-			1130 = { add_core_of = ROOT }
 			
 			# Abkhazia
 			826 = { add_core_of = ROOT }
@@ -14175,7 +13607,6 @@ form_transcaucasus_category = {
 			controls_state = 821 # Chechnya-Ingushetia
 			controls_state = 828 # North Ossetia
 			controls_state = 827 # Kabardino-Balkaria
-			controls_state = 1130 # Karachay-Cherkessia
 			controls_state = 233 # Sochi
 		}
 
@@ -14183,9 +13614,6 @@ form_transcaucasus_category = {
 			
 			# Sochi
 			233 = { add_core_of = ROOT }
-
-			# Karachay-Cherkessia
-			1130 = { add_core_of = ROOT }
 			
 			# Kabardino-Balkaria
 			827 = { add_core_of = ROOT }
@@ -15210,7 +14638,6 @@ form_idel_ural_category = {
 				original_tag = TAT # Tatarstan
 				original_tag = UDM # Udmurtia
 				original_tag = BSK # Bashkortostan
-				original_tag = MRD # Mordovia
 			}
 		}
 
@@ -15221,7 +14648,6 @@ form_idel_ural_category = {
 				original_tag = TAT # Tatarstan
 				original_tag = UDM # Udmurtia
 				original_tag = BSK # Bashkortostan
-				original_tag = MRD # Mordovia
 			}
 			NOT = { has_global_flag = form_idel_ural_flag }
 			has_dlc = "No Step Back"
@@ -15233,7 +14659,6 @@ form_idel_ural_category = {
 			controls_state = 249 # Kazan
 			controls_state = 399 # Udmurtia
 			controls_state = 651 # Ufa
-			controls_state = 1131 # Mordovia
 		}
 
 		complete_effect = {
@@ -15253,9 +14678,6 @@ form_idel_ural_category = {
 			
 			# Ufa
 			651 = { add_core_of = ROOT }
-			
-			# Mordovia
-			1131 = { add_core_of = ROOT }
 			
 			hidden_effect = { 
 				
@@ -15542,7 +14964,6 @@ form_east_africa_category = {
 				original_tag = RWA # Rwanda
 				original_tag = BRD # Burundi
 				original_tag = COG # Congo
-				original_tag = ZAN # Zanzibar
 			}
 		}
 
@@ -15553,7 +14974,6 @@ form_east_africa_category = {
 				original_tag = TZN # Tanzania
 				original_tag = RWA # Rwanda
 				original_tag = BRD # Burundi
-				original_tag = ZAN # Zanzibar
 				AND = {
 					has_dlc = "Gotterdammerung"
 					original_tag = COG # Congo
@@ -15565,7 +14985,6 @@ form_east_africa_category = {
 
 		available = {
 			controls_state = 546 # Tanganyika
-			controls_state = 1094 # Zanzibar
 			controls_state = 547 # Nairobi
 			controls_state = 905 # Mombasa
 			controls_state = 904 # Nyanza-Rift Velley
@@ -15577,9 +14996,6 @@ form_east_africa_category = {
 			
 			# Tanganyika
 			546 = { add_core_of = ROOT }
-			
-			# Zanzibar
-			1094 = { add_core_of = ROOT }
 			
 			# Nairobi
 			547 = { add_core_of = ROOT }
@@ -16315,13 +15731,6 @@ greater_italy_category = {
 				controls_state = 156 # Calabria
 				controls_state = 115 # Sicilia
 				controls_state = 114 # Sardegna
-				controls_state = 1095 # Triest
-				controls_state = 1096 # Capodistria
-				controls_state = 1097 # Villa del Nevoso
-				controls_state = 1098 # Umago
-				controls_state = 1101 # East Istria
-				controls_state = 1103 # Cherso-Lussino
-				controls_state = 1107 # Lagosta
 			}  
 			custom_trigger_tooltip = {
 				tooltip = greater_italy_required_other_states 
@@ -16358,31 +15767,7 @@ greater_italy_category = {
 							}
 						}
 					}
-					1106 = { # Split
-						controller = {
-							OR = {
-								tag = ITA
-								is_subject_of = ITA
-							}
-						}
-					}
-					1104 = { # Bakar
-						controller = {
-							OR = {
-								tag = ITA
-								is_subject_of = ITA
-							}
-						}
-					}
-					1105 = { # Krk
-						controller = {
-							OR = {
-								tag = ITA
-								is_subject_of = ITA
-							}
-						}
-					}
-					1108 = { # Kotor
+					103 = { # Dalmatia
 						controller = {
 							OR = {
 								tag = ITA
@@ -16480,35 +15865,19 @@ greater_italy_category = {
 				
 				# Split
 				ITA = {
-					transfer_state = 1106
+					transfer_state = 103
 				}
-				1106 = { 
+				103 = { 
 					add_core_of = ROOT 
 				}
-
-				# Kotor
-				ITA = {
-					transfer_state = 1108
-				}
-				1108 = { 
-					add_core_of = ROOT 
-				}
-
-				# Bakar
-				ITA = {
-					transfer_state = 1104
-				}
-				1104 = { 
-					add_core_of = ROOT 
-				}
-
-				# Krk
-				ITA = {
-					transfer_state = 1105
-				}
-				1105 = { 
-					add_core_of = ROOT 
-				}
+				set_province_name = {
+				    id = 3924
+				    name = ITA_italian_split_name
+				} 
+				set_province_name = {
+				    id = 6889  
+				    name = ITA_italian_dubrovnik_name
+				} 
 	 
 				# Ljubljana
 				ITA = {
@@ -17582,7 +16951,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -17604,7 +16972,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18005,7 +17372,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18027,7 +17393,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18114,7 +17479,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18136,7 +17500,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18218,7 +17581,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18240,7 +17602,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18321,7 +17682,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18343,7 +17703,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18463,7 +17822,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18485,7 +17843,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18608,7 +17965,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -18630,7 +17986,6 @@ germany_formable_category = {
 				original_tag = HAN # Hannover
 				original_tag = HES # Hesse
 				original_tag = RHI # Rhineland 
-				original_tag = BAD # Baden
 				original_tag = WUR # Wurtemmburg
 				original_tag = BAY # Bavaria
 				original_tag = THU # Thuringia
@@ -19670,8 +19025,6 @@ form_dacia_category = {
 				state = 71
 				state = 70
 				state = 664
-				state = 1132
-				state = 1133
 			}
 		}
 
@@ -19715,8 +19068,6 @@ form_dacia_category = {
 				controls_state = 71
 				controls_state = 70
 				controls_state = 664
-				controls_state = 1132
-				controls_state = 1133
 			}
 		}
 
@@ -19766,8 +19117,6 @@ form_dacia_category = {
 							state = 71
 							state = 70
 							state = 664
-							state = 1132
-							state = 1133
 						}
 					}
 					add_core_of = ROOT
@@ -20163,32 +19512,6 @@ ROM_romania_formables_category = {
 				# state = 852 - Held by Italy at Gamestart
 				state = 853
 				state = 970
-				state = 1099
-				state = 1100
-				state = 1104
-				state = 1105
-				state = 1106
-				state = 1108
-				state = 1109
-				state = 1110
-				state = 1111
-				state = 1112
-				state = 1113
-				state = 1114
-				state = 1115
-				state = 1116
-				state = 1117
-				state = 1118
-				state = 1119
-				state = 1120
-				state = 1121
-				state = 1122
-				state = 1123
-				state = 1124
-				state = 1125
-				state = 1126
-				state = 1127
-				state = 1128
 				# Bulgaria
 				state = 48
 				state = 211
@@ -20198,7 +19521,6 @@ ROM_romania_formables_category = {
 				state = 44
 				state = 805
 				state = 934
-				state = 1129
 			}
 		}
 
@@ -20254,32 +19576,6 @@ ROM_romania_formables_category = {
 				# state = 852 - Held by Italy at Gamestart
 				controls_state = 853
 				controls_state = 970
-				controls_state = 1099
-				controls_state = 1100
-				controls_state = 1104
-				controls_state = 1105
-				controls_state = 1106
-				controls_state = 1108
-				controls_state = 1109
-				controls_state = 1110
-				controls_state = 1111
-				controls_state = 1112
-				controls_state = 1113
-				controls_state = 1114
-				controls_state = 1115
-				controls_state = 1116
-				controls_state = 1117
-				controls_state = 1118
-				controls_state = 1119
-				controls_state = 1120
-				controls_state = 1121
-				controls_state = 1122
-				controls_state = 1123
-				controls_state = 1124
-				controls_state = 1125
-				controls_state = 1126
-				controls_state = 1127
-				controls_state = 1128
 				# Bulgaria
 				controls_state = 48
 				controls_state = 211
@@ -20289,7 +19585,6 @@ ROM_romania_formables_category = {
 				controls_state = 44
 				controls_state = 805
 				controls_state = 934
-				controls_state = 1129
 			}
 		}
 
@@ -20343,32 +19638,6 @@ ROM_romania_formables_category = {
 							state = 852
 							state = 853
 							state = 970
-							state = 1099
-							state = 1100
-							state = 1104
-							state = 1105
-							state = 1106
-							state = 1108
-							state = 1109
-							state = 1110
-							state = 1111
-							state = 1112
-							state = 1113
-							state = 1114
-							state = 1115
-							state = 1116
-							state = 1117
-							state = 1118
-							state = 1119
-							state = 1120
-							state = 1121
-							state = 1122
-							state = 1123
-							state = 1124
-							state = 1125
-							state = 1126
-							state = 1127
-							state = 1128
 							# Bulgaria
 							state = 48
 							state = 211
@@ -20378,7 +19647,6 @@ ROM_romania_formables_category = {
 							state = 44
 							state = 805
 							state = 934
-							state = 1129
 						}
 					}
 					add_core_of = ROOT

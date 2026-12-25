@@ -700,9 +700,7 @@ if = {
 					state = 9 #Bohemia
 					state = 69 #North Sudetenland
 					state = 972 #South Sudetenland
-					state = 1134 #Znojmo
 					state = 74 #Czeske Slezsko
-					state = 1135 #Svitovy
 					state = 70 #Western Slovakia
 				}
 			}
@@ -723,9 +721,7 @@ if = {
 					state = 9 #Bohemia
 					state = 69 #North Sudetenland
 					state = 972 #South Sudetenland
-					state = 1134 #Znojmo
 					state = 74 #Czeske Slezsko
-					state = 1135 #Svitovy
 					state = 70 #Western Slovakia
 				}
 			}
@@ -757,9 +753,7 @@ if = {
 			OR = {
 				state = 69 #North Sudetenland
 				state = 972 #South Sudetenland
-				state = 1134 #Znojmo
 				state = 74 #Czeske Slezsko
-				state = 1135 #Svitovy
 			}
 		}
 		add_dynamic_modifier = {
@@ -796,7 +790,6 @@ if = {
 			OR = {
 				state = 70 #Western Slovakia
 				state = 71 #Eastern Slovakia
-				state = 1133 #Sobrance
 			}
 		}
 		add_dynamic_modifier = {
@@ -807,10 +800,7 @@ if = {
 
 	every_owned_state = {
 		limit = {
-			OR = {
-				state = 664 #Southern Slovakia
-				state = 1132 #Berehovo
-			}
+			state = 664 #Southern Slovakia
 		}
 		add_dynamic_modifier = {
 			modifier = CZE_hungarian_state_modifier

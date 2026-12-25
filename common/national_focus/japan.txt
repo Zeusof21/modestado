@@ -511,16 +511,6 @@ focus_tree = {
 
 			IF = {
 				limit = {
-					EHB = { is_subject_of = ROOT }
-				}
-				set_autonomy = { target = EHB autonomy_state = autonomy_free }
-				MAN = {
-					set_autonomy = { target = EHB autonomy_state = autonomy_integrated_puppet }
-				}
-			}
-
-			IF = {
-				limit = {
 					KOR = { is_subject_of = ROOT }
 				}
 				set_autonomy = { target = KOR autonomy_state = autonomy_free }
@@ -2116,20 +2106,6 @@ focus_tree = {
 					}
 				}
 			}
-			EHB = {
-				every_owned_state = {
-					limit = {
-						is_fully_controlled_by = EHB
-						is_owned_by = EHB
-						EHB = { is_puppet_of = JAP }
-					}
-					add_building_construction = {
-						type = infrastructure
-						level = 1
-						instant_build = yes
-					}
-				}
-			}
 		}
 	}
 
@@ -2376,45 +2352,6 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 
 			IF = {
-				limit = {
-					EHB = {
-						is_subject_of = ROOT
-					}
-				}
-				EHB = {
-					609 = {
-						IF = {
-							limit = { 
-								is_controlled_by = PREV 
-								any_province_building_level = {
-									province = {
-										id = 6969
-										id = 11822
-										id = 12043
-										id = 3900
-										id = 1052
-									}
-									building = bunker
-									level < 5
-								}	
-							}
-							add_building_construction = {
-								type = bunker
-								level = 3
-								province = {
-									id = 6969
-									id = 11822
-									id = 12043
-									id = 3900
-									id = 1052
-								}
-								instant_build = yes
-							}
-						}
-					}
-				}
-			}
-			ELSE_IF = {
 				limit = {
 					609 = {
 						is_fully_controlled_by = ROOT
@@ -3163,12 +3100,6 @@ focus_tree = {
 						MEN = { is_subject_of = ROOT }
 					}
 					MAN = { puppet = MEN }
-				}
-				if = {
-					limit = {
-						EHB = { is_subject_of = ROOT }
-					}
-					MAN = { puppet = EHB }
 				}
 				add_popularity = { ideology = democratic popularity = 0.1 }
 				start_civil_war = {
@@ -12029,32 +11960,6 @@ focus_tree = {
 			613 = {
 				add_core_of = RNG
 				transfer_state_to = RNG
-			}
-			609 = {
-				add_core_of = RNG
-			}
-			IF = {
-				limit = {
-					EHB = { is_subject_of = ROOT }
-				}
-				hidden_effect = {
-					set_autonomy = { target = EHB autonomy_state = autonomy_free }
-				}
-				RNG = {
-			 		annex_country = {
-					target = EHB
-					transfer_troops = yes } 
-				}
-			}
-			ELSE_IF = {
-				limit = {
-					609 = {
-						is_owned_by = ROOT
-					}
-				}
-				609 = {
-					transfer_state_to = RNG
-				}
 			}
 			hidden_effect = {
 				CHI = {

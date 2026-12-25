@@ -7690,14 +7690,6 @@ focus_tree = {
 			controls_state = 736
 			controls_state = 852
 			controls_state = 163
-			controls_state = 1095
-			controls_state = 1096
-			controls_state = 1097
-			controls_state = 1098
-			controls_state = 1101
-			controls_state = 1102
-			controls_state = 1103
-			controls_state = 1107
 		}
 
 		cancel_if_invalid = yes
@@ -7718,30 +7710,6 @@ focus_tree = {
 				add_claim_by = ROOT
 			}
 			163 = { #Zara
-				add_claim_by = ROOT
-			}
-			1095 = { #Trieste
-				add_claim_by = ROOT
-			}
-			1096 = { #Capodistria
-				add_claim_by = ROOT
-			}
-			1097 = { #Villa del Nevoso
-				add_claim_by = ROOT
-			}
-			1098 = { #Umago
-				add_claim_by = ROOT
-			}
-			1101 = { #East Istria
-				add_claim_by = ROOT
-			}
-			1102 = { #Fiume
-				add_claim_by = ROOT
-			}
-			1103 = { #Cherso-Lussino
-				add_claim_by = ROOT
-			}
-			1107 = { #Lagosta
 				add_claim_by = ROOT
 			}
 
@@ -8098,16 +8066,6 @@ focus_tree = {
 						}
 					}
 
-					1134 = { #Znojmo
-						OR = {
-							is_fully_controlled_by = ROOT
-							controller = { is_in_faction_with = ROOT}
-							OWNER = {
-								has_war_with = ROOT
-							}
-						}
-					}
-
 					9 = { #Bohemia
 						OR = {
 							is_fully_controlled_by = ROOT
@@ -8129,16 +8087,6 @@ focus_tree = {
 					}
 
 					74 = { #Eastern Sudetenland
-						OR = {
-							is_fully_controlled_by = ROOT
-							controller = { is_in_faction_with = ROOT}
-							OWNER = {
-								has_war_with = ROOT
-							}
-						}
-					}
-
-					1135 = { #Svitavy
 						OR = {
 							is_fully_controlled_by = ROOT
 							controller = { is_in_faction_with = ROOT}
@@ -8227,45 +8175,6 @@ focus_tree = {
 						}
 					}
 				}
-
-				NOT = {
-					853 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-
-				NOT = {
-					1099 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-
-				NOT = {
-					1100 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
 				
 				NOT = {
 					109 = {
@@ -8281,111 +8190,7 @@ focus_tree = {
 				}
 
 				NOT = {
-					1112 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-
-				NOT = {
-					1113 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-
-				NOT = {
-					1111 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-
-				NOT = {
-					103 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-
-				NOT = {
-					1104 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-
-				NOT = {
-					1105 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-
-				NOT = {
-					1109 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-
-				NOT = {
-					1106 = {
-						NOT = { is_fully_controlled_by = ROOT }
-						OWNER = {
-							has_war_with = ROOT
-							is_in_faction_with = ROOT
-							OVERLORD = {
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-
-				NOT = {
-					1108 = {
+					853 = {
 						NOT = { is_fully_controlled_by = ROOT }
 						OWNER = {
 							has_war_with = ROOT
@@ -8411,36 +8216,6 @@ focus_tree = {
 				}
 			}
 
-			853 = { #Ljubljana
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
-			1099 = { #Prekmurje
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
-			1100 = { #Medimurje
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
 			109 = { #Croatia
 				OR = {
 					is_fully_controlled_by = ROOT
@@ -8451,87 +8226,7 @@ focus_tree = {
 				}
 			}
 
-			1112 = { #Slavonia
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
-			1113 = { #Srem
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
-			1111 = { #Karlovac
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
-			103 = { #Lika-Krbava
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
-			1104 = { #Bakar
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
-			1105 = { #Krk
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
-			1109 = { #Dalmatia
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
-			1106 = { #Split
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = { is_in_faction_with = ROOT}
-					OWNER = {
-						has_war_with = ROOT
-					}
-				}
-			}
-
-			1108 = { #Kotor
+			853 = { #Ljubljana
 				OR = {
 					is_fully_controlled_by = ROOT
 					controller = { is_in_faction_with = ROOT}
@@ -8550,19 +8245,8 @@ focus_tree = {
 				limit = {
 					YUG = {
 						controls_state = 102 #North Slovenia
-						controls_state = 853 #Lubljana
-						controls_state = 1099 #Prekmurje
-						controls_state = 1100 #Medimurje
 						controls_state = 109 #Croatia
-						controls_state = 1112 #Slavonia
-						controls_state = 1113 #Srem
-						controls_state = 1111 #Karlovac
-						controls_state = 103 #Lika-Krbava
-						controls_state = 1004 #Bakar
-						controls_state = 1005 #Krk
-						controls_state = 1009 #Dalmatia
-						controls_state = 1006 #Split
-						controls_state = 1008 #Kotor
+						controls_state = 853 #Lubljana
 					}
 				}
 				YUG = {
@@ -8586,94 +8270,6 @@ focus_tree = {
 					}
 
 					853 = {
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						102 = { #North Slovenia
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-				
-					102 = { #North Slovenia
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						11099 = { #Prekmurje
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-					1099 = { #Prekmurje
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						1100 = { #Medimurje
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-					1100 = { #Medimurje
 						controller = {
 							IF = {
 								limit = {
@@ -8725,245 +8321,14 @@ focus_tree = {
 				}
 				IF = {
 					limit = {
-						1112 = { #Slavonia
+						102 = { #North Slovenia
 							NOT = {
 								is_fully_controlled_by = ROOT
 							}
 						}
 					}
-					1112 = { #Slavonia
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						1113 = { #Srem
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-					1113 = { #Srem
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						1111 = { #Karlovac
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-					1111 = { #Karlovac
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						103 = { #Lika-Krbava
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-					103 = { #Lika-Krbava
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						1004 = { #Bakar
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-					1004 = { #Bakar
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						1005 = { #Krk
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-					1005 = { #Krk
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						1009 = { #Dalmatia
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-					1009 = { #Dalmatia
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						1006 = { #Split
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-					1006 = { #Split
-						controller = {
-							IF = {
-								limit = {
-									NOT = {
-										is_in_array = {
-											array = AUS.expansion_targets
-											value = THIS
-										}
-									}
-								}
-							}
-							capital_scope = {
-								add_to_array = {
-									array = AUS.expansion_targets
-									value = THIS
-								}
-							}
-						}
-					}
-				}
-				IF = {
-					limit = {
-						1008 = { #Kotor
-							NOT = {
-								is_fully_controlled_by = ROOT
-							}
-						}
-					}
-					1008 = { #Kotor
+				
+					102 = { #North Slovenia
 						controller = {
 							IF = {
 								limit = {
@@ -9015,7 +8380,6 @@ focus_tree = {
 				has_idea = AUS_treaty_of_saint_germain_en_laye
 				has_war_with = ALB
 				934 = { is_fully_controlled_by = ROOT }
-				1129 = { is_fully_controlled_by = ROOT }
 				44 = { is_fully_controlled_by = ROOT }
 				805 = { is_fully_controlled_by = ROOT }
 			}
@@ -9031,16 +8395,6 @@ focus_tree = {
 
 				AND = {
 					934 = { #Shkodër
-						OR = {
-							is_fully_controlled_by = ROOT
-							controller = { is_in_faction_with = ROOT}
-							OWNER = {
-								has_war_with = ROOT
-							}
-						}
-					}
-
-					1129 = { #North Albania
 						OR = {
 							is_fully_controlled_by = ROOT
 							controller = { is_in_faction_with = ROOT}
@@ -9564,9 +8918,6 @@ focus_tree = {
 				972 = {
 					is_core_of = ROOT
 				}
-				1134 = {
-					is_core_of = ROOT
-				}
 				9 = {
 					is_core_of = ROOT
 				}
@@ -9574,9 +8925,6 @@ focus_tree = {
 					is_core_of = ROOT
 				}
 				74 = {
-					is_core_of = ROOT
-				}
-				1135 = {
 					is_core_of = ROOT
 				}
 				72 = {
@@ -9593,9 +8941,6 @@ focus_tree = {
 			972 = {
 				is_core_of = ROOT
 			}
-			1134 = {
-				is_core_of = ROOT
-			}
 			9 = {
 				is_core_of = ROOT
 			}
@@ -9603,9 +8948,6 @@ focus_tree = {
 				is_core_of = ROOT
 			}
 			74 = {
-				is_core_of = ROOT
-			}
-			1135 = {
 				is_core_of = ROOT
 			}
 			72 = {
@@ -9656,17 +8998,6 @@ focus_tree = {
 
 			IF = {
 				limit = {
-					1134 = {
-						NOT = {
-							is_core_of = ROOT
-						}
-					}
-				}
-				add_state_core = 1134 #Znojmo
-			}
-
-			IF = {
-				limit = {
 					9 = {
 						NOT = {
 							is_core_of = ROOT
@@ -9696,17 +9027,6 @@ focus_tree = {
 					}
 				}
 				add_state_core = 74 #East Sudetenland
-			}
-
-			IF = {
-				limit = {
-					1135 = {
-						NOT = {
-							is_core_of = ROOT
-						}
-					}
-				}
-				add_state_core = 1135 #Svitavy
 			}
 
 			IF = {
@@ -9781,9 +9101,6 @@ focus_tree = {
 			972 = {
 				is_core_of = ROOT
 			}
-			1134 = {
-				is_core_of = ROOT
-			}
 			9 = {
 				is_core_of = ROOT
 			}
@@ -9791,9 +9108,6 @@ focus_tree = {
 				is_core_of = ROOT
 			}
 			74 = {
-				is_core_of = ROOT
-			}
-			1135 = {
 				is_core_of = ROOT
 			}
 			72 = {
@@ -9899,29 +9213,14 @@ focus_tree = {
 
 			controls_state = 69 #Sudetenland
 			controls_state = 972 #south Sudetenland
-			controls_state = 1134 #Znojmo
 			controls_state = 9 #Bohemia
 			controls_state = 75 #Moravia
 			controls_state = 74 #EasternSudetenland
-			controls_state = 1135 #Svitavy
 			controls_state = 72 #Zaolzie
 
 			controls_state = 102 #North Slovenia
 			controls_state = 103 #Dalmatia
 			controls_state = 853 #Lubljana 
-			controls_state = 1099 #Prekmurje
-			controls_state = 1100 #Medimurje
-
-			controls_state = 109 #Croatia
-			controls_state = 1112 #Slavonia
-			controls_state = 1113 #Srem
-			controls_state = 1111 #Karlovac
-			controls_state = 103 #Lika-Krbava
-			controls_state = 1004 #Bakar
-			controls_state = 1005 #Krk
-			controls_state = 1009 #Dalmatia
-			controls_state = 1006 #Split
-			controls_state = 1008 #Kotor
 
 			controls_state = 88 #Krakow
 			controls_state = 89 #Stanislawow

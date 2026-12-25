@@ -2756,8 +2756,6 @@ country_event = {
 						state = 664
 						state = 71
 						state = 70
-						state = 1132
-						state = 1133
 					}
 				}
 			}
@@ -2821,8 +2819,6 @@ country_event = {
 		add_state_claim = 73
 		add_state_claim = 72
 		add_state_claim = 664
-		add_state_claim = 1132
-		add_state_claim = 1133
 
 	}
 
@@ -3986,29 +3982,12 @@ country_event = {
 				is_owned_by = FROM
 				is_core_of = FROM
 				OR = {
-					state = 1099
-					state = 1100
 					state = 102
 					state = 853
 					state = 103
-					state = 1104
-					state = 1105
-					state = 1106
-					state = 1107
-					state = 1108
-					state = 1109
-					state = 1110
-					state = 163
 					state = 104
-					state = 1114
-					state = 1115
-					state = 1116
 					state = 804
-					state = 1117
 					state = 109
-					state = 1111
-					state = 1112
-					state = 1113
 					state = 45
 					state = 83
 					state = 76
@@ -4025,16 +4004,12 @@ country_event = {
 					state = 9
 					state = 75
 					state = 74
-					state = 1135
 					state = 72
 					state = 70
 					state = 664
-					state = 1132
 					state = 71
 					state = 73
-					state = 1133
 					state = 972
-					state = 1134
 					state = 155
 					state = 43
 					state = 973
@@ -4045,14 +4020,7 @@ country_event = {
 					state = 91
 					state = 88
 					state = 852
-					state = 1098
-					state = 1101
-					state = 1102
-					state = 1103
 					state = 736 
-					state = 1095
-					state = 1096
-					state = 1097
 					state = 39
 					state = 850
 					state = 160
@@ -4294,28 +4262,12 @@ country_event = {
 					state = 973
 					state = 974
 					state = 154
-					state = 1099
-					state = 1100
 					state = 102
 					state = 853
 					state = 103
-					state = 1104
-					state = 1105
-					state = 1106
-					state = 1107
-					state = 1108
-					state = 1109
-					state = 1110
 					state = 104
-					state = 1114
-					state = 1115
-					state = 1116
 					state = 804
-					state = 1117
 					state = 109
-					state = 1111
-					state = 1112
-					state = 1113
 					state = 45
 					state = 83
 					state = 76
@@ -4323,14 +4275,7 @@ country_event = {
 					state = 39
 					state = 163
 					state = 736
-					state = 1095
-					state = 1096
-					state = 1097
 					state = 852
-					state = 1098
-					state = 1101
-					state = 1102
-					state = 1103
 					state = 850
 					state = 764
 					state = 82
@@ -5928,27 +5873,6 @@ country_event = {
 				}
 
 			}
-			IF = {
-
-				limit = {
-					ROOT = {	
-						OR = {		
-							owns_state = 1132
-							any_subject_country = {
-								is_ai = yes
-								owns_state = 1132
-							}
-						}
-					}
-				}
-
-				custom_effect_tooltip = generic_skip_one_line_tt
-
-				FROM = {
-					transfer_state = 1132
-				}
-
-			}
 		}
 
 		HUN = { 
@@ -6028,30 +5952,6 @@ country_event = {
 				transfer_state = 664
 			}
 		}
-		IF = {
-			limit = {
-				OR = {
-					FROM = {
-						owns_state = 1132
-					}
-					FROM = {
-						any_subject_country = {
-							is_ai = yes
-							owns_state = 1132
-						}
-					}
-				}
-			}
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			1132 = {
-				add_core_of = ROOT
-			}
-			ROOT = {
-				transfer_state = 1132
-			}
-		}
 	}
 }
 
@@ -6070,9 +5970,6 @@ country_event = {
 
 		add_political_power = 75
 		664 = {
-			add_core_of = ROOT
-		}
-		1132 = {
 			add_core_of = ROOT
 		}
 
@@ -6133,27 +6030,6 @@ country_event = {
 
 				FROM = {
 					transfer_state = 73
-				}
-
-			}
-			IF = {
-
-				limit = {
-					ROOT = {	
-						OR = {		
-							owns_state = 1133
-							any_subject_country = {
-								is_ai = yes
-								owns_state = 1133
-							}
-						}
-					}
-				}
-
-				custom_effect_tooltip = generic_skip_one_line_tt
-
-				FROM = {
-					transfer_state = 1133
 				}
 
 			}
@@ -6236,31 +6112,6 @@ country_event = {
 				transfer_state = 73
 			}
 		}
-
-		IF = {
-			limit = {
-				OR = {
-					FROM = {
-						owns_state = 1133
-					}
-					FROM = {
-						any_subject_country = {
-							is_ai = yes
-							owns_state = 1133
-						}
-					}
-				}
-			}
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			1133 = {
-				add_core_of = ROOT
-			}
-			ROOT = {
-				transfer_state = 1133
-			}
-		}
 	}
 }
 
@@ -6279,9 +6130,6 @@ country_event = {
 
 		add_political_power = 75
 		73 = {
-			add_core_of = ROOT
-		}
-		1133 = {
 			add_core_of = ROOT
 		}
 
@@ -6342,48 +6190,6 @@ country_event = {
 
 				FROM = {
 					transfer_state = 45
-				}
-
-			}
-			IF = {
-
-				limit = {
-					ROOT = {	
-						OR = {		
-							owns_state = 1099
-							any_subject_country = {
-								is_ai = yes
-								owns_state = 1099
-							}
-						}
-					}
-				}
-
-				custom_effect_tooltip = generic_skip_one_line_tt
-
-				FROM = {
-					transfer_state = 1099
-				}
-
-			}
-			IF = {
-
-				limit = {
-					ROOT = {	
-						OR = {		
-							owns_state = 1100
-							any_subject_country = {
-								is_ai = yes
-								owns_state = 1100
-							}
-						}
-					}
-				}
-
-				custom_effect_tooltip = generic_skip_one_line_tt
-
-				FROM = {
-					transfer_state = 1100
 				}
 
 			}
@@ -6466,56 +6272,6 @@ country_event = {
 				transfer_state = 45
 			}
 		}
-
-		IF = {
-			limit = {
-				OR = {
-					FROM = {
-						owns_state = 1099
-					}
-					FROM = {
-						any_subject_country = {
-							is_ai = yes
-							owns_state = 1099
-						}
-					}
-				}
-			}
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			1099 = {
-				add_core_of = ROOT
-			}
-			ROOT = {
-				transfer_state = 1099
-			}
-		}
-
-		IF = {
-			limit = {
-				OR = {
-					FROM = {
-						owns_state = 1100
-					}
-					FROM = {
-						any_subject_country = {
-							is_ai = yes
-							owns_state = 1100
-						}
-					}
-				}
-			}
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			1100 = {
-				add_core_of = ROOT
-			}
-			ROOT = {
-				transfer_state = 1100
-			}
-		}
 	}
 }
 
@@ -6534,12 +6290,6 @@ country_event = {
 
 		add_political_power = 75
 		45 = {
-			add_core_of = ROOT
-		}
-		1099 = {
-			add_core_of = ROOT
-		}
-		1100 = {
 			add_core_of = ROOT
 		}
 

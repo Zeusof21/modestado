@@ -1960,11 +1960,6 @@ USA_war_plans = {
 			attack_bonus_against = 0.1
 			defense_bonus_against = 0.1
 		}
-		targeted_modifier = {
-			tag = EHB
-			attack_bonus_against = 0.1
-			defense_bonus_against = 0.1
-		}
 	}
 	USA_execute_war_plan_yellow = {
 		icon = generic_operation
@@ -1977,15 +1972,6 @@ USA_war_plans = {
 				has_war_with = GXC
 				has_war_with = XSM
 				has_war_with = SIK
-				has_war_with = XIC
-				has_war_with = SND
-				has_war_with = KHM
-				has_war_with = GDC
-				has_war_with = NXM
-				has_war_with = GSM
-				has_war_with = HBC
-				has_war_with = SIC
-				has_war_with = XIK
 
 			}
 		}
@@ -2029,51 +2015,6 @@ USA_war_plans = {
 		}
 		targeted_modifier = {
 			tag = SIK
-			attack_bonus_against = 0.1
-			defense_bonus_against = 0.1
-		}
-		targeted_modifier = {
-			tag = XIC
-			attack_bonus_against = 0.1
-			defense_bonus_against = 0.1
-		}
-		targeted_modifier = {
-			tag = SND
-			attack_bonus_against = 0.1
-			defense_bonus_against = 0.1
-		}
-		targeted_modifier = {
-			tag = KHM
-			attack_bonus_against = 0.1
-			defense_bonus_against = 0.1
-		}
-		targeted_modifier = {
-			tag = GDC
-			attack_bonus_against = 0.1
-			defense_bonus_against = 0.1
-		}
-		targeted_modifier = {
-			tag = NXM
-			attack_bonus_against = 0.1
-			defense_bonus_against = 0.1
-		}
-		targeted_modifier = {
-			tag = GSM
-			attack_bonus_against = 0.1
-			defense_bonus_against = 0.1
-		}
-		targeted_modifier = {
-			tag = HBC
-			attack_bonus_against = 0.1
-			defense_bonus_against = 0.1
-		}
-		targeted_modifier = {
-			tag = SIC
-			attack_bonus_against = 0.1
-			defense_bonus_against = 0.1
-		}
-		targeted_modifier = {
-			tag = XIK
 			attack_bonus_against = 0.1
 			defense_bonus_against = 0.1
 		}

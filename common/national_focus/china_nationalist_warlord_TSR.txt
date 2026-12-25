@@ -965,7 +965,6 @@ focus_tree = {
 					tag = GSM
 					tag = KHM
 					tag = HBC
-					tag = XIK
 				}
 				has_government = communism
 			}
@@ -992,7 +991,6 @@ focus_tree = {
 							tag = GSM
 							tag = KHM
 							tag = HBC
-							tag = XIK
 						}
 						has_government = communism
 					}
@@ -1215,20 +1213,6 @@ focus_tree = {
 					}
 				}
 			}
-			if = {
-				limit = {
-					XIK = {
-						has_government = communism
-					}
-				}
-				ROOT = {
-					create_wargoal = {
-						type = annex_everything
-						target = XIK
-						expire = 0
-					}
-				}
-			}
 		}
 	}
 
@@ -1417,13 +1401,6 @@ focus_tree = {
 					has_war_with = ROOT
 				}
 			}
-			XIK = {
-				OR = {
-					exists = no
-					is_subject_of = ROOT
-					has_war_with = ROOT
-				}
-			}
 		}
 
 		cancel_if_invalid = yes
@@ -1452,7 +1429,6 @@ focus_tree = {
 						original_tag = GSM
 						original_tag = KHM
 						original_tag = HBC
-						original_tag = XIK
 					}
 					is_subject = no 
 				}
@@ -2727,14 +2703,6 @@ focus_tree = {
 							ROOT = { has_wargoal_against = PREV }
 						}
 					}
-					XIK = {
-						OR = {
-							exists = no
-							has_war_with = ROOT
-							is_ally_with = ROOT
-							ROOT = { has_wargoal_against = PREV }
-						}
-					}
 				}
 			}
 		}
@@ -2756,7 +2724,6 @@ focus_tree = {
 		will_lead_to_war_with = KUM
 		will_lead_to_war_with = RNG
 		will_lead_to_war_with = HBC
-		will_lead_to_war_with = XIK
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no

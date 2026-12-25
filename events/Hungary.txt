@@ -164,32 +164,7 @@ country_event = {
 	option = {
 		name = hungary.6.a
 
-		if = {
-			limit = {
-				OR = {
-					45 = { is_owned_by = YUG }
-					45 = { is_owned_by = GER }
-				}
-			}
-			HUN = { transfer_state = 45 }
-		}
-		if = {
-			limit = {
-				OR = {
-					1099 = { is_owned_by = YUG }
-					1099 = { is_owned_by = GER }
-				}
-			}
-			HUN = { transfer_state = 1099 }
-		}
-		if = {
-			limit = {
-				OR = {
-					1100 = { is_owned_by = YUG }
-					1100 = { is_owned_by = GER }
-				}
-			}
-			HUN = { transfer_state = 1100 }
-		}
+		HUN = { transfer_state = 45 }
+
 	}
 }

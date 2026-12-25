@@ -109,8 +109,6 @@ SOV_is_free_chinese_tag = {
 			original_tag = GDC
 			original_tag = SIC
 			original_tag = HBC
-			original_tag = EHB
-			original_tag = XIK
 		}
 		is_subject = no
 	}
@@ -135,8 +133,6 @@ SOV_is_chinese_tag = {
 		original_tag = GDC
 		original_tag = SIC
 		original_tag = HBC
-		original_tag = EHB
-		original_tag = XIK
 	}
 }
 
@@ -184,21 +180,6 @@ SOV_is_soviet_republic_tag_strict = {
 		tag = UDM # Udmurtia
 		tag = CHU # Chuvashia
 		tag = MEL # Mariel
-		tag = ANU # Ainu
-		tag = EVE # Evenkia
-		tag = KHA # Khakassia
-		tag = MOL # Moldova
-		tag = SMI # Sapmi
-		tag = CSK # Cossackia
-		tag = GUK # Green Ukraine
-		tag = IDU # Idel-Ural
-		tag = KCH # Karachay-Cherkessia
-		tag = KMC # Kamchatka
-		tag = MOU # Mountainous Republic
-		tag = MRD # Mordovia
-		tag = SIB # Siberia
-		tag = TRK # Turkestan
-		tag = TUG # Tungus
 	}
 }
 
@@ -245,22 +226,7 @@ SOV_is_soviet_republic_tag_lax = {
 		tag = KHI # Khiva
 		tag = UDM # Udmurtia
 		tag = CHU # Chuvashia
-		tag = MEL # Mariel
-		tag = ANU # Ainu
-		tag = EVE # Evenkia
-		tag = KHA # Khakassia
-		tag = MOL # Moldova
-		tag = SMI # Sapmi
-		tag = CSK # Cossackia
-		tag = GUK # Green Ukraine
-		tag = IDU # Idel-Ural
-		tag = KCH # Karachay-Cherkessia
-		tag = KMC # Kamchatka
-		tag = MOU # Mountainous Republic
-		tag = MRD # Mordovia
-		tag = SIB # Siberia
-		tag = TRK # Turkestan
-		tag = TUG # Tungus
+		tag = MEL # Mariel		
 
 		tag = EST
 		tag = LAT

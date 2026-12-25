@@ -214,7 +214,6 @@ FRA_congress_of_paris_italian_claims_setup_effect = {
 	add_state_claim = 903
 	add_state_claim = 548
 	add_state_claim = 546
-	add_state_claim = 1094
 	add_state_claim = 887
 	add_state_claim = 885
 	add_state_claim = 884

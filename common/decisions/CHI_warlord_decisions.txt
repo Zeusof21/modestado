@@ -463,65 +463,27 @@ SIC_xikang_offensive = {
 	SIC_push_into_xikang = {
 		icon = border_war
 		allowed = {
-			OR = {
-				original_tag = SIC
-				tag = XIK
-			}
+			original_tag = SIC
 		}
 
 		available = {
-			IF = {
-				limit = {
-					original_tag = XIK
-				}
-				has_completed_focus = XIK_push_back_the_tibetans
-				601 = {
-					owner = {
-						NOT = {
-							has_war_with = XIK
-							is_in_faction_with = XIK
-							has_non_aggression_pact_with = XIK
-							is_puppet_of = XIK
-						}
-					}
-				}
-			}
-			ELSE_IF = {
-				limit = {
-					original_tag = SIC
-				}
-				has_completed_focus = SIC_push_back_the_tibetans
-				601 = {
-					owner = {
-						NOT = {
-							has_war_with = SIC
-							is_in_faction_with = SIC
-							has_non_aggression_pact_with = SIC
-							is_puppet_of = SIC
-						}
+			has_completed_focus = SIC_push_back_the_tibetans
+			601 = {
+				owner = {
+					NOT = {
+						has_war_with = SIC
+						is_in_faction_with = SIC
+						has_non_aggression_pact_with = SIC
+						is_puppet_of = SIC
 					}
 				}
 			}
 		}
 
 		visible = {
-			IF = {
-				limit = {
-					tag = XIK
-				}
-				has_completed_focus = XIK_push_back_the_tibetans
-				752 = {
-					is_controlled_by = XIK
-				}
-			}
-			ELSE_IF = {
-				limit = {
-					original_tag = SIC
-				}
-				has_completed_focus = SIC_push_back_the_tibetans
-				752 = {
-					is_controlled_by = SIC
-				}
+			has_completed_focus = SIC_push_back_the_tibetans
+			752 = {
+				is_controlled_by = SIC
 			}
 		}
 
@@ -620,21 +582,8 @@ SIC_xikang_offensive = {
 			effect_tooltip = {
 				country_event = { id = tsr_sichuan_border_war.1 }
 				transfer_state = 601
-				IF = {
-					limit = {
-						original_tag = SIC
-					}
-					601 = {
-						add_core_of = SIC
-					}
-				}
-				ELSE_IF = {
-					limit = {
-						tag = XIK
-					}
-					601 = {
-						add_core_of = XIK
-					}
+				601 = {
+					add_core_of = SIC
 				}
 			}
 		}
@@ -940,7 +889,7 @@ CHI_tsr_power_struggle_cat = {
 			has_country_flag = tsr_political_struggle
 		}
 	
-		targets = { GXC YUN SHX XSM SIK GDC XIC SND KHM NXM GSM SIC HBC XIK }
+		targets = { GXC YUN SHX XSM SIK GDC XIC SND KHM NXM GSM SIC HBC }
 		targets_dynamic = yes
 	
 		target_trigger = {

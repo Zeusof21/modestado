@@ -2118,84 +2118,6 @@ AUS_subjugating_the_lands_of_old_category = {
 						controls_state = 45
 					}
 				}	
-				OR = {
-					controls_state = 1104
-					any_subject_country = {
-						controls_state = 1104
-					}
-				}
-				OR = {
-					controls_state = 1105
-					any_subject_country = {
-						controls_state = 1105
-					}
-				}
-				OR = {
-					controls_state = 1106
-					any_subject_country = {
-						controls_state = 1106
-					}
-				}
-				OR = {
-					controls_state = 1107
-					any_subject_country = {
-						controls_state = 1107
-					}
-				}
-				OR = {
-					controls_state = 1108
-					any_subject_country = {
-						controls_state = 1108
-					}
-				}
-				OR = {
-					controls_state = 1109
-					any_subject_country = {
-						controls_state = 1109
-					}
-				}
-				OR = {
-					controls_state = 1110
-					any_subject_country = {
-						controls_state = 1110
-					}
-				}
-				OR = {
-					controls_state = 1112
-					any_subject_country = {
-						controls_state = 1112
-					}
-				}
-				OR = {
-					controls_state = 1113
-					any_subject_country = {
-						controls_state = 1113
-					}
-				}
-				OR = {
-					controls_state = 1114
-					any_subject_country = {
-						controls_state = 1114
-					}
-				}
-				OR = {
-					controls_state = 1115
-					any_subject_country = {
-						controls_state = 1115
-					}
-				}
-				OR = {
-					controls_state = 1116
-					any_subject_country = {
-						controls_state = 1116
-					}
-				}
-				OR = {
-					controls_state = 1117
-					any_subject_country = {
-						controls_state = 1117
-					}
-				}
 			}
 		}
 
@@ -2213,7 +2135,6 @@ AUS_subjugating_the_lands_of_old_category = {
 				controls_state = 102
 				controls_state = 109
 				controls_state = 853
-				controls_state = 1111
 			}
 		}
 
@@ -3163,13 +3084,6 @@ AUS_reintegrating_the_empire_category = {
 					state = 736 #Litorale
 					state = 852 #Istria
 					state = 163 #Zara
-					state = 1095 #Triest
-					state = 1096 #Capodistria
-					state = 1097 #Villa del Nevoso
-					state = 1098 #Umago
-					state = 1001 #East Istria
-					state = 1002 #Fiume
-					state = 1003 #Cherso-Lussino
 				}
 				
 				is_fully_controlled_by = ROOT

@@ -655,18 +655,7 @@ country_event = {
 											}
 										}
 									}
-									934 = { #SKHÖDER
-										OR = {
-											is_fully_controlled_by = ROOT
-											controller = {
-												is_subject_of = ROOT
-												hidden_trigger = { #To prevent unnecessary overcrowding
-													has_full_control_of_state = PREV
-												}
-											}
-										}
-									}
-									1129 = { #NORTH ALBANIA
+									934 = { #NORTHERN EPIRUS
 										OR = {
 											is_fully_controlled_by = ROOT
 											controller = {
@@ -10352,64 +10341,16 @@ country_event = {
 				limit = {
 					ROOT = {	
 						OR = {		
-							owns_state = 1106
+							owns_state = 852
 							any_subject_country = {
 								is_ai= yes
-								owns_state = 1106
+								owns_state = 852
 							}
 						}
 					}
 				}
 				FROM = {
-					transfer_state = 1106
-				}
-			}
-			if = {
-				limit = {
-					ROOT = {	
-						OR = {		
-							owns_state = 1108
-							any_subject_country = {
-								is_ai= yes
-								owns_state = 1108
-							}
-						}
-					}
-				}
-				FROM = {
-					transfer_state = 1108
-				}
-			}
-			if = {
-				limit = {
-					ROOT = {	
-						OR = {		
-							owns_state = 1109
-							any_subject_country = {
-								is_ai= yes
-								owns_state = 1109
-							}
-						}
-					}
-				}
-				FROM = {
-					transfer_state = 1109
-				}
-			}
-			if = {
-				limit = {
-					ROOT = {	
-						OR = {		
-							owns_state = 1110
-							any_subject_country = {
-								is_ai= yes
-								owns_state = 1110
-							}
-						}
-					}
-				}
-				FROM = {
-					transfer_state = 1110
+					transfer_state = 852
 				}
 			}
 		}
@@ -10484,74 +10425,20 @@ country_event = {
 			limit = {
 				OR = {
 					FROM = {
-						owns_state = 1106
+						owns_state = 852
 					}
 					FROM = {
 						any_subject_country = {
 							is_ai= yes
-							owns_state = 1106
+							owns_state = 852
 						}
 					}
 				}
 			}
 			ROOT = {
-				transfer_state = 1106
+				transfer_state = 852
 			}
-		}
-		if = {
-			limit = {
-				OR = {
-					FROM = {
-						owns_state = 1108
-					}
-					FROM = {
-						any_subject_country = {
-							is_ai= yes
-							owns_state = 1108
-						}
-					}
-				}
-			}
-			ROOT = {
-				transfer_state = 1108
-			}
-		}
-		if = {
-			limit = {
-				OR = {
-					FROM = {
-						owns_state = 1109
-					}
-					FROM = {
-						any_subject_country = {
-							is_ai= yes
-							owns_state = 1109
-						}
-					}
-				}
-			}
-			ROOT = {
-				transfer_state = 1109
-			}
-		}
-		if = {
-			limit = {
-				OR = {
-					FROM = {
-						owns_state = 1110
-					}
-					FROM = {
-						any_subject_country = {
-							is_ai= yes
-							owns_state = 1110
-						}
-					}
-				}
-			}
-			ROOT = {
-				transfer_state = 1110
-			}
-		}
+		}	
 	}
 }
 
@@ -10585,54 +10472,6 @@ country_event = {
 						type = take_state_focus
 						target = FROM
 						generator = { 163 }
-					}
-				}
-			}
-			else_if = {
-				limit = {
-					controls_state = 1106
-				}
-				ROOT = {
-					create_wargoal = {
-						type = take_state_focus
-						target = FROM
-						generator = { 1106 }
-					}
-				}
-			}
-			else_if = {
-				limit = {
-					controls_state = 1108
-				}
-				ROOT = {
-					create_wargoal = {
-						type = take_state_focus
-						target = FROM
-						generator = { 1108 }
-					}
-				}
-			}
-			else_if = {
-				limit = {
-					controls_state = 1109
-				}
-				ROOT = {
-					create_wargoal = {
-						type = take_state_focus
-						target = FROM
-						generator = { 1109 }
-					}
-				}
-			}
-			else_if = {
-				limit = {
-					controls_state = 1110
-				}
-				ROOT = {
-					create_wargoal = {
-						type = take_state_focus
-						target = FROM
-						generator = { 1110 }
 					}
 				}
 			}
@@ -10715,27 +10554,6 @@ country_event = {
 		}
 		105 = {
 			add_compliance = 15
-		}
-		IF = {
-			limit = {
-				1118 = { is_controlled_by = FROM }
-			}
-			ITA = { transfer_state = 1118 }
-			1118 = { add_compliance = 15 }
-		}
-		IF = {
-			limit = {
-				1119 = { is_controlled_by = FROM }
-			}
-			ITA = { transfer_state = 1119 }
-			1119 = { add_compliance = 15 }
-		}
-		IF = {
-			limit = {
-				1123 = { is_controlled_by = FROM }
-			}
-			ITA = { transfer_state = 1123 }
-			1123 = { add_compliance = 15 }
 		}
 	}
 }
@@ -11502,246 +11320,6 @@ country_event = {
 				add_core_of = ALB
 			}
 		}
-		IF = {
-			limit = {
-				1118 = {
-					is_controlled_by = ROOT
-				}
-			}
-			ALB = {
-				transfer_state = 1118
-			}
-		}
-		IF = {
-			limit = {
-				AND = {
-					1118 = {
-						OR = {
-							is_controlled_by = ROOT
-							is_controlled_by = ALB
-						}
-					}
-					NOT = {
-						1118 = {
-							is_core_of = ALB
-						}
-					}
-				}
-			}
-			1118 = {
-				add_core_of = ALB
-			}
-		}
-		IF = {
-			limit = {
-				1120 = {
-					is_controlled_by = ROOT
-				}
-			}
-			ALB = {
-				transfer_state = 1120
-			}
-		}
-		IF = {
-			limit = {
-				AND = {
-					1120 = {
-						OR = {
-							is_controlled_by = ROOT
-							is_controlled_by = ALB
-						}
-					}
-					NOT = {
-						1120 = {
-							is_core_of = ALB
-						}
-					}
-				}
-			}
-			1120 = {
-				add_core_of = ALB
-			}
-		}
-		IF = {
-			limit = {
-				1121 = {
-					is_controlled_by = ROOT
-				}
-			}
-			ALB = {
-				transfer_state = 1121
-			}
-		}
-		IF = {
-			limit = {
-				AND = {
-					1121 = {
-						OR = {
-							is_controlled_by = ROOT
-							is_controlled_by = ALB
-						}
-					}
-					NOT = {
-						1121 = {
-							is_core_of = ALB
-						}
-					}
-				}
-			}
-			1121 = {
-				add_core_of = ALB
-			}
-		}
-		IF = {
-			limit = {
-				1122 = {
-					is_controlled_by = ROOT
-				}
-			}
-			ALB = {
-				transfer_state = 1122
-			}
-		}
-		IF = {
-			limit = {
-				AND = {
-					1122 = {
-						OR = {
-							is_controlled_by = ROOT
-							is_controlled_by = ALB
-						}
-					}
-					NOT = {
-						1122 = {
-							is_core_of = ALB
-						}
-					}
-				}
-			}
-			1122 = {
-				add_core_of = ALB
-			}
-		}
-		IF = {
-			limit = {
-				1120 = {
-					is_controlled_by = ROOT
-				}
-			}
-			ALB = {
-				transfer_state = 1120
-			}
-		}
-		IF = {
-			limit = {
-				AND = {
-					1124 = {
-						OR = {
-							is_controlled_by = ROOT
-							is_controlled_by = ALB
-						}
-					}
-					NOT = {
-						1124 = {
-							is_core_of = ALB
-						}
-					}
-				}
-			}
-			1124 = {
-				add_core_of = ALB
-			}
-		}
-		IF = {
-			limit = {
-				1127 = {
-					is_controlled_by = ROOT
-				}
-			}
-			ALB = {
-				transfer_state = 1127
-			}
-		}
-		IF = {
-			limit = {
-				AND = {
-					1127 = {
-						OR = {
-							is_controlled_by = ROOT
-							is_controlled_by = ALB
-						}
-					}
-					NOT = {
-						1127 = {
-							is_core_of = ALB
-						}
-					}
-				}
-			}
-			1127 = {
-				add_core_of = ALB
-			}
-		}
-		IF = {
-			limit = {
-				970 = {
-					is_controlled_by = ROOT
-				}
-			}
-			ALB = {
-				transfer_state = 970
-			}
-		}
-		IF = {
-			limit = {
-				AND = {
-					970 = {
-						OR = {
-							is_controlled_by = ROOT
-							is_controlled_by = ALB
-						}
-					}
-					NOT = {
-						970 = {
-							is_core_of = ALB
-						}
-					}
-				}
-			}
-			970 = {
-				add_core_of = ALB
-			}
-		}
-		IF = {
-			limit = {
-				934 = {
-					is_controlled_by = ROOT
-				}
-			}
-			ALB = {
-				transfer_state = 934
-			}
-		}
-		IF = {
-			limit = {
-				AND = {
-					934 = {
-						OR = {
-							is_controlled_by = ROOT
-							is_controlled_by = ALB
-						}
-					}
-					NOT = {
-						934 = {
-							is_core_of = ALB
-						}
-					}
-				}
-			}
-			934 = {
-				add_core_of = ALB
-			}
-		}
 	}
 
 	# I don't like italy
@@ -11838,165 +11416,6 @@ country_event = {
 			}
 			random_country = {
 				limit = { controls_state = 45 }
-				country_event = {
-					id = BBA_italy_interaction_events.17
-					days = 0
-				}
-			}
-		}
-		IF = {
-			limit = {
-				NOT = {
-					764 = {
-						is_claimed_by = HUN
-					}
-				}
-			}
-			764 = {
-				add_claim_by = HUN
-			}
-		}
-		IF = {
-			limit = {
-				764 = {
-					is_claimed_by = ITA
-				}
-			}
-			764 = {
-				remove_claim_by = ITA
-			}
-		}
-		IF = {
-			limit = {
-				OR = {
-					764 = {
-						is_controlled_by = ITA
-					}
-					any_country = {
-						is_subject_of = ITA
-						controls_state = 764
-					}
-				}
-			}
-			HUN = {
-				transfer_state = 764
-			}
-		}
-		IF = {
-			limit = {
-				any_country = {
-					is_subject_of = ITA
-					controls_state = 764
-				}
-			}
-			random_country = {
-				limit = { controls_state = 764 }
-				country_event = {
-					id = BBA_italy_interaction_events.17
-					days = 0
-				}
-			}
-		}
-		IF = {
-			limit = {
-				NOT = {
-					1099 = {
-						is_claimed_by = HUN
-					}
-				}
-			}
-			1099 = {
-				add_claim_by = HUN
-			}
-		}
-		IF = {
-			limit = {
-				1099 = {
-					is_claimed_by = ITA
-				}
-			}
-			1099 = {
-				remove_claim_by = ITA
-			}
-		}
-		IF = {
-			limit = {
-				OR = {
-					1099 = {
-						is_controlled_by = ITA
-					}
-					any_country = {
-						is_subject_of = ITA
-						controls_state = 1099
-					}
-				}
-			}
-			HUN = {
-				transfer_state = 1099
-			}
-		}
-		IF = {
-			limit = {
-				any_country = {
-					is_subject_of = ITA
-					controls_state = 1099
-				}
-			}
-			random_country = {
-				limit = { controls_state = 1099 }
-				country_event = {
-					id = BBA_italy_interaction_events.17
-					days = 0
-				}
-			}
-		}
-		IF = {
-			limit = {
-				NOT = {
-					1100 = {
-						is_claimed_by = HUN
-					}
-				}
-			}
-			1100 = {
-				add_claim_by = HUN
-			}
-		}
-		IF = {
-			limit = {
-				1100 = {
-					is_claimed_by = ITA
-				}
-			}
-			1100 = {
-				remove_claim_by = ITA
-			}
-		}
-		IF = {
-			limit = {
-				OR = {
-					1100 = {
-						is_controlled_by = ITA
-					}
-					any_country = {
-						is_subject_of = ITA
-						controls_state = 1100
-					}
-				}
-			}
-			HUN = {
-				transfer_state = 1100
-			}
-		}
-		IF = {
-			limit = {
-				any_country = {
-					is_subject_of = ITA
-					controls_state = 1100
-				}
-			}
-			random_country = {
-				limit = { controls_state = 1100 }
 				country_event = {
 					id = BBA_italy_interaction_events.17
 					days = 0

@@ -12863,7 +12863,6 @@ SOV_great_patriotic_war = {
 				controls_state = 826
 				controls_state = 827
 				controls_state = 828
-				controls_state = 1130
 			}
 
 		}
@@ -12887,7 +12886,6 @@ SOV_great_patriotic_war = {
 						state = 826
 						state = 827
 						state = 828
-						state = 1130
 					}
 				}
 				damage_building = {
@@ -17867,10 +17865,6 @@ SOV_panslavic_nationalism = {
 			has_full_control_of_state = 74
 			has_full_control_of_state = 75
 			has_full_control_of_state = 664
-			has_full_control_of_state = 1132
-			has_full_control_of_state = 1133
-			has_full_control_of_state = 1134
-			has_full_control_of_state = 1135
 		}
 
 		visible = {
@@ -17895,10 +17889,6 @@ SOV_panslavic_nationalism = {
 			add_state_core = 74
 			add_state_core = 75
 			add_state_core = 664
-			add_state_core = 1132
-			add_state_core = 1133
-			add_state_core = 1134
-			add_state_core = 1135
 			set_country_flag = SOV_integrated_czechoslovakia_flag
 		}
 
@@ -18019,23 +18009,11 @@ SOV_panslavic_nationalism = {
 			has_full_control_of_state = 102
 			has_full_control_of_state = 853
 			has_full_control_of_state = 803
-			has_full_control_of_state = 1104
-			has_full_control_of_state = 1105
-			has_full_control_of_state = 1106
-			has_full_control_of_state = 1108
-			has_full_control_of_state = 1109
-			has_full_control_of_state = 1110
-			has_full_control_of_state = 1111
-			has_full_control_of_state = 1112
-			has_full_control_of_state = 1113
-			has_full_control_of_state = 1114
-			has_full_control_of_state = 1115
-			has_full_control_of_state = 1116
-			has_full_control_of_state = 1117
-			has_full_control_of_state = 1119
-			has_full_control_of_state = 1123
-			has_full_control_of_state = 1125
-			has_full_control_of_state = 1126
+			has_full_control_of_state = 45
+			has_full_control_of_state = 764
+			has_full_control_of_state = 736
+			has_full_control_of_state = 852
+			has_full_control_of_state = 163
 		}
 
 		visible = {
@@ -18068,40 +18046,6 @@ SOV_panslavic_nationalism = {
 			add_state_core = 736
 			add_state_core = 852
 			add_state_core = 163
-			add_state_core = 1095
-			add_state_core = 1096
-			add_state_core = 1097
-			add_state_core = 1098
-			add_state_core = 1099
-			add_state_core = 1100
-			add_state_core = 1101
-			add_state_core = 1102
-			add_state_core = 1103
-			add_state_core = 1104
-			add_state_core = 1105
-			add_state_core = 1106
-			add_state_core = 1107
-			add_state_core = 1108
-			add_state_core = 1109
-			add_state_core = 1110
-			add_state_core = 1111
-			add_state_core = 1112
-			add_state_core = 1113
-			add_state_core = 1114
-			add_state_core = 1115
-			add_state_core = 1116
-			add_state_core = 1117
-			add_state_core = 1118
-			add_state_core = 1119
-			add_state_core = 1120
-			add_state_core = 1121
-			add_state_core = 1122
-			add_state_core = 1123
-			add_state_core = 1124
-			add_state_core = 1125
-			add_state_core = 1126
-			add_state_core = 1127
-			add_state_core = 1128
 			set_country_flag = SOV_integrated_yugoslavia_flag
 		}
 
@@ -18128,10 +18072,6 @@ SOV_panslavic_nationalism = {
 			has_full_control_of_state = 74
 			has_full_control_of_state = 75
 			has_full_control_of_state = 664
-			has_full_control_of_state = 1132
-			has_full_control_of_state = 1133
-			has_full_control_of_state = 1134
-			has_full_control_of_state = 1135
 			has_full_control_of_state = 48
 			has_full_control_of_state = 211
 			has_full_control_of_state = 212

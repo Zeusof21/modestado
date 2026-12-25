@@ -183,15 +183,6 @@ DIPLOMACY_RELEASE_NATION_ENABLE_TRIGGER = {
 			NOT = { FROM = { tag = GHA } }
 			NOT = { FROM = { tag = SIE } }
 			NOT = { FROM = { tag = GAM } }
-			NOT = { FROM = { tag = BAR } }
-			NOT = { FROM = { tag = BIA } }
-			NOT = { FROM = { tag = SOK } }
-			NOT = { FROM = { tag = SNG } }
-			NOT = { FROM = { tag = SOL } }
-			NOT = { FROM = { tag = BST } }
-			NOT = { FROM = { tag = RHO } }
-			NOT = { FROM = { tag = SWA } }
-			NOT = { FROM = { tag = ZAN } }
 		}
 	}
 	if = {
@@ -209,18 +200,12 @@ DIPLOMACY_RELEASE_NATION_ENABLE_TRIGGER = {
 			NOT = { FROM = { tag = SER } }
 			NOT = { FROM = { tag = SLV } }
 			NOT = { FROM = { tag = CRO } }
-			NOT = { FROM = { tag = SLA } }
-			NOT = { FROM = { tag = DLM } }
 			NOT = { FROM = { tag = MNT } }
 			NOT = { FROM = { tag = KOS } }
 			NOT = { FROM = { tag = BOS } }
 			NOT = { FROM = { tag = HRZ } }
-			NOT = { FROM = { tag = NOV } }
 			NOT = { FROM = { tag = MAC } }
-			NOT = { FROM = { tag = BNT } }
-			NOT = { FROM = { tag = VOJ } }
-			NOT = { FROM = { tag = FIU } }
-			NOT = { FROM = { tag = TRS } }
+			NOT = { FROM = { tag = TRA } }
 		}
 	}
 	if = {
@@ -331,7 +316,6 @@ DIPLOMACY_RELEASE_NATION_ENABLE_TRIGGER = {
 						tag = BAY
 						tag = SAX
 						tag = HAN
-						tag = BAD
 						tag = WUR
 						tag = SHL
 						tag = THU
@@ -362,7 +346,6 @@ DIPLOMACY_RELEASE_NATION_ENABLE_TRIGGER = {
 		custom_trigger_tooltip = {
 			tooltip = RULE_ALLOW_RELEASE_NATIONS_NOT_TRANSYLVANIA_TOOLTIP
 			NOT = { FROM = { tag = TRA } }
-			NOT = { FROM = { tag = BNT } }
 		}
 	}
 	if = {
@@ -789,8 +772,6 @@ DIPLOMACY_RELEASE_NATION_ENABLE_TRIGGER = {
 			NOT = { FROM = { tag = GHA } }
 			NOT = { FROM = { tag = SIE } }
 			NOT = { FROM = { tag = GAM } }
-			NOT = { FROM = { tag = BST } }
-			NOT = { FROM = { tag = SWA } }
 		}
 	}
 	if = {

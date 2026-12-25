@@ -1669,27 +1669,11 @@ on_actions = {
 							is_claimed_by = GER
 						}
 					}
-					1125 = {
-						NOT = {
-							is_claimed_by = GER
-						}
-					}
-					1126 = {
-						NOT = {
-							is_claimed_by = GER
-						}
-					}
 				}
 				107 = {
 					add_claim_by = GER
 				}
 				108 = {
-					add_claim_by = GER
-				}
-				1125 = {
-					add_claim_by = GER
-				}
-				1126 = {
 					add_claim_by = GER
 				}
 			}
@@ -1717,27 +1701,11 @@ on_actions = {
 							is_claimed_by = GER
 						}
 					}
-					1125 = {
-						NOT = {
-							is_claimed_by = GER
-						}
-					}
-					1126 = {
-						NOT = {
-							is_claimed_by = GER
-						}
-					}
 				}
 				107 = {
 					add_claim_by = GER
 				}
 				108 = {
-					add_claim_by = GER
-				}
-				1125 = {
-					add_claim_by = GER
-				}
-				1126 = {
 					add_claim_by = GER
 				}
 			}

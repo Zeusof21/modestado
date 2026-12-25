@@ -3535,24 +3535,10 @@ country_event = {
 		}
 		if = {
 			limit = {
-				FROM = { controls_state = 1134 }
-			}
-			add_state_core = 1134
-			transfer_state = 1134
-		}
-		if = {
-			limit = {
 				FROM = { controls_state = 74 }
 			}
 			add_state_core = 74
 			transfer_state = 74
-		}
-		if = {
-			limit = {
-				FROM = { controls_state = 1135 }
-			}
-			add_state_core = 1135
-			transfer_state = 1135
 		}
 
 		set_country_flag = sudetenland_acquired #Unused flag for now
@@ -3615,10 +3601,7 @@ country_event = {
 		hidden_effect = {
 			if = {
 				limit = {
-					AND = {
-						CZE = { controls_state = 664 }
-						CZE = { controls_state = 1132 }
-					}
+					CZE = { controls_state = 664 }
 				}
 				CZE = {
 					country_event = germany.59
@@ -3626,77 +3609,12 @@ country_event = {
 			}
 			else_if = {
 				limit = {
-					AND = {
-						SLO = { controls_state = 664 }
-						SLO = { controls_state = 1132 }
-						SLO = { is_subject_of = CZE }
+					SLO = {
+						controls_state = 664
+						is_subject_of = CZE
 					}
 				}
 				SLO = {
-					country_event = germany.59
-				}
-				CZE = {
-					country_event = germany.59
-				}
-			}
-			else_if = {
-				limit = {
-					AND = {
-						SLO = { controls_state = 664 }
-						SLO = { controls_state = 1132 }
-						SLO = { is_subject_of = CZE }
-					}
-				}
-				SLO = {
-					country_event = germany.59
-				}
-				CZE = {
-					country_event = germany.59
-				}
-			}
-			else_if = {
-				limit = {
-					AND = {
-						SLO = { controls_state = 664 }
-						CZE = { controls_state = 1132 }
-						SLO = { is_subject_of = CZE }
-					}
-				}
-				SLO = {
-					country_event = germany.59
-				}
-				CZE = {
-					country_event = germany.59
-				}
-			}
-			else_if = {
-				limit = {
-					AND = {
-						SLO = { controls_state = 664 }
-						RUT = { controls_state = 1132 }
-						SLO = { is_subject_of = CZE }
-						RUT = { is_subject_of = CZE }
-					}
-				}
-				SLO = {
-					country_event = germany.59
-				}
-				RUT = {
-					country_event = germany.59
-				}
-				CZE = {
-					country_event = germany.59
-				}
-			}
-			else_if = {
-				limit = {
-					AND = {
-						CZE = { controls_state = 664 }
-						RUT = { controls_state = 1132 }
-						RUT = { is_subject_of = CZE }
-					}
-				}
-				RUT = {
 					country_event = germany.59
 				}
 				CZE = {
@@ -3710,7 +3628,6 @@ country_event = {
 		name = germany.51.a
 			
 		transfer_state = 664
-		transfer_state = 1132
 		add_opinion_modifier = { target = GER modifier = GER_first_vienna_award_GER }
 		set_country_flag = GER_first_vienna_award_flag
 	}
@@ -4094,8 +4011,6 @@ country_event = {
 					state = 71
 					state = 73
 					state = 664
-					state = 1132
-					state = 1133
 				}
 				OR = {
 					is_controlled_by = CZE
@@ -4227,60 +4142,7 @@ country_event = {
 		if = {
 			limit = {
 				country_exists = HUN
-				HUN = {
-					is_friend_or_potential_friend_of_GER = yes
-				}
-				1132 = {
-					NOT = { is_controlled_by = HUN }
-					OR = {
-						is_controlled_by = CZE
-						is_controlled_by = GER
-					}
-				}
-			}
-			HUN = { transfer_state = 1132 }
-		}
-		else_if = { #Don't transfer ownership of the state if it's controlled by an ally
-			limit = {
-				country_exists = HUN
-				HUN = {
-					is_friend_or_potential_friend_of_GER = yes
-				}
-				1132 = {
-					NOT = { is_controlled_by = HUN }
-					is_controlled_by_ROOT_or_ally = no
-				}
-			}
-			HUN = { add_state_claim = 1132 }
-		}
-		else_if = {
-			limit = {
-				HUN = { is_friend_or_potential_friend_of_GER = no }
-				1132 = {
-					OR = {
-						is_controlled_by = CZE
-						is_controlled_by = GER
-					}
-				}
-			}
-			RUT = { transfer_state = 1132 }
-		}
-		else_if = { #Don't transfer ownership of the state if it's controlled by an ally
-			limit = {
-				1132 = {
-					is_controlled_by_ROOT_or_ally = no
-				}
-			}
-			#This is purely here to inform the player that RUT will have claims on this state, since it's already a core
-			effect_tooltip = {
-				RUT = { add_state_claim = 1132 }
-			}
-		}
-
-		if = {
-			limit = {
-				country_exists = HUN
-				1132 = { is_controlled_by = HUN }
+				154 = { is_controlled_by = HUN }
 				HUN = {
 					is_friend_or_potential_friend_of_GER = yes
 				}
@@ -4297,7 +4159,7 @@ country_event = {
 		else_if = { #Don't transfer ownership of the state if it's controlled by an ally
 			limit = {
 				country_exists = HUN
-				1132 = { is_controlled_by = HUN }
+				154 = { is_controlled_by = HUN }
 				HUN = {
 					is_friend_or_potential_friend_of_GER = yes
 				}
@@ -4461,7 +4323,7 @@ country_event = {
 					HUN = {
 						exists = yes
 						is_neighbor_of = RUT
-						controls_state = 1132
+						controls_state = 154
 						has_war_with_major = no
 						is_subject = no
 						NOT = {
@@ -4500,7 +4362,7 @@ country_event = {
 					any_other_country = {
 						exists = yes
 						is_neighbor_of = RUT
-						controls_state = 1132
+						controls_state = 154
 						has_war_with_major = no
 						is_subject = no
 						NOT = {
@@ -4533,7 +4395,7 @@ country_event = {
 						limit = {
 							exists = yes
 							is_neighbor_of = RUT
-							controls_state = 1132
+							controls_state = 154
 							has_war = no
 							is_subject = no
 							NOT = {
@@ -4836,60 +4698,7 @@ country_event = {
 		if = {
 			limit = {
 				country_exists = HUN
-				HUN = {
-					is_friend_or_potential_friend_of_GER = yes
-				}
-				1132 = {
-					NOT = { is_controlled_by = HUN }
-					OR = {
-						is_controlled_by = CZE
-						is_controlled_by = GER
-					}
-				}
-			}
-			HUN = { transfer_state = 1132 }
-		}
-		else_if = { #Don't transfer ownership of the state if it's controlled by an ally
-			limit = {
-				country_exists = HUN
-				HUN = {
-					is_friend_or_potential_friend_of_GER = yes
-				}
-				1132 = {
-					NOT = { is_controlled_by = HUN }
-					is_controlled_by_ROOT_or_ally = no
-				}
-			}
-			HUN = { add_state_claim = 1132 }
-		}
-		else_if = {
-			limit = {
-				HUN = { is_friend_or_potential_friend_of_GER = no }
-				1132 = {
-					OR = {
-						is_controlled_by = CZE
-						is_controlled_by = GER
-					}
-				}
-			}
-			RUT = { transfer_state = 1132 }
-		}
-		else_if = { #Don't transfer ownership of the state if it's controlled by an ally
-			limit = {
-				1132 = {
-					is_controlled_by_ROOT_or_ally = no
-				}
-			}
-			#This is purely here to inform the player that RUT will have claims on this state, since it's already a core
-			effect_tooltip = {
-				RUT = { add_state_claim = 1132 }
-			}
-		}
-
-		if = {
-			limit = {
-				country_exists = HUN
-				1132 = { is_controlled_by = HUN }
+				154 = { is_controlled_by = HUN }
 				HUN = {
 					is_friend_or_potential_friend_of_GER = yes
 				}
@@ -4906,7 +4715,7 @@ country_event = {
 		else_if = { #Don't transfer ownership of the state if it's controlled by an ally
 			limit = {
 				country_exists = HUN
-				1132 = { is_controlled_by = HUN }
+				154 = { is_controlled_by = HUN }
 				HUN = {
 					is_friend_or_potential_friend_of_GER = yes
 				}
@@ -4938,62 +4747,9 @@ country_event = {
 					is_controlled_by_ROOT_or_ally = no
 				}
 			}
-			#This is purely here to inform the player that RUT will have claims on this state, since it's already a core
-			effect_tooltip = {
-				RUT = { add_state_claim = 73 }
-			}
-		}
-
-		if = {
-			limit = {
-				country_exists = HUN
-				HUN = {
-					is_friend_or_potential_friend_of_GER = yes
-				}
-				1133 = {
-					NOT = { is_controlled_by = HUN }
-					OR = {
-						is_controlled_by = CZE
-						is_controlled_by = GER
-					}
-				}
-			}
-			HUN = { transfer_state = 1133 }
-		}
-		else_if = { #Don't transfer ownership of the state if it's controlled by an ally
-			limit = {
-				country_exists = HUN
-				HUN = {
-					is_friend_or_potential_friend_of_GER = yes
-				}
-				1133 = {
-					NOT = { is_controlled_by = HUN }
-					is_controlled_by_ROOT_or_ally = no
-				}
-			}
-			HUN = { add_state_claim = 1133 }
-		}
-		else_if = {
-			limit = {
-				HUN = { is_friend_or_potential_friend_of_GER = no }
-				1133 = {
-					OR = {
-						is_controlled_by = CZE
-						is_controlled_by = GER
-					}
-				}
-			}
-			SLO = { transfer_state = 1133 }
-		}
-		else_if = { #Don't transfer ownership of the state if it's controlled by an ally
-			limit = {
-				1133 = {
-					is_controlled_by_ROOT_or_ally = no
-				}
-			}
 			#This is purely here to inform the player that SLO will have claims on this state, since it's already a core
 			effect_tooltip = {
-				SLO = { add_state_claim = 1133 }
+				SLO = { add_state_claim = 73 }
 			}
 		}
 
@@ -5030,8 +4786,6 @@ country_event = {
 						state = 71
 						state = 73
 						state = 664
-						state = 1132
-						state = 1133
 					}
 					is_controlled_by = SLO
 				}
@@ -5115,7 +4869,7 @@ country_event = {
 					HUN = {
 						exists = yes
 						is_neighbor_of = RUT
-						controls_state = 1132
+						controls_state = 154
 						has_war_with_major = no
 						is_subject = no
 						NOT = {
@@ -5154,7 +4908,7 @@ country_event = {
 					any_other_country = {
 						exists = yes
 						is_neighbor_of = RUT
-						controls_state = 1132
+						controls_state = 154
 						has_war_with_major = no
 						is_subject = no
 						NOT = {
@@ -5186,7 +4940,7 @@ country_event = {
 						limit = {
 							exists = yes
 							is_neighbor_of = RUT
-							controls_state = 1132
+							controls_state = 154
 							has_war = no
 							is_subject = no
 							NOT = {
@@ -5380,8 +5134,6 @@ country_event = {
 					state = 70
 					state = 71
 					state = 73
-					state = 1132
-					state = 1133
 				}
 				or = {
 					is_fully_controlled_by = ROOT
@@ -5444,7 +5196,7 @@ country_event = {
 					HUN = { #doesn't fire in this context for HUN
 						exists = yes
 						is_neighbor_of = RUT
-						controls_state = 1132
+						controls_state = 154
 						has_war_with_major = no
 						is_subject = no
 						NOT = {
@@ -5480,7 +5232,7 @@ country_event = {
 					any_other_country = {
 						exists = yes
 						is_neighbor_of = RUT
-						controls_state = 1132
+						controls_state = 154
 						has_war_with_major = no
 						is_subject = no
 						NOT = {
@@ -5512,7 +5264,7 @@ country_event = {
 						limit = {
 							exists = yes
 							is_neighbor_of = RUT
-							controls_state = 1132
+							controls_state = 154
 							has_war = no
 							is_subject = no
 							NOT = {
@@ -5801,7 +5553,7 @@ country_event = {
 					HUN = {
 						exists = yes
 						is_neighbor_of = RUT
-						controls_state = 1132
+						controls_state = 154
 						has_war_with_major = no
 						is_subject = no
 						NOT = {
@@ -5840,7 +5592,7 @@ country_event = {
 					any_other_country = {
 						exists = yes
 						is_neighbor_of = RUT
-						controls_state = 1132
+						controls_state = 154
 						has_war_with_major = no
 						is_subject = no
 						NOT = {
@@ -6330,28 +6082,6 @@ country_event = {
 				}
 			}
 			SLO = { transfer_state = 664 }
-		}
-		if = {
-			limit = {
-				1132 = {
-					OR = {
-						is_owned_by = CZE
-						is_owned_by = GER
-					}
-				}
-			}
-			RUT = { transfer_state = 1132 }
-		}
-		if = {
-			limit = {
-				1133 = {
-					OR = {
-						is_owned_by = CZE
-						is_owned_by = GER
-					}
-				}
-			}
-			SLO = { transfer_state = 1133 }
 		}
 		if = {
 			limit = { country_exists = CZE }
@@ -8709,14 +8439,6 @@ country_event = {
 				transfer_state = 664
 			}
 			if = {
-				limit = { GER = { owns_state = 1132 } }
-				transfer_state = 1132
-			}
-			if = {
-				limit = { GER = { owns_state = 1133 } }
-				transfer_state = 1133
-			}
-			if = {
 				limit = { GER = { owns_state = 72 } }
 				transfer_state = 72
 			}
@@ -8799,14 +8521,6 @@ country_event = {
 		if = {
 			limit = { owns_state = 664 }
 			POL = { transfer_state = 664 }
-		}
-		if = {
-			limit = { owns_state = 1132 }
-			POL = { transfer_state = 1132 }
-		}
-		if = {
-			limit = { owns_state = 1133 }
-			POL = { transfer_state = 1133 }
 		}
 		if = {
 			limit = { owns_state = 72 }
@@ -9720,86 +9434,6 @@ country_event = {
 					limit = { YUG = { owns_state = 804 } }
 					transfer_state = 804
 				}
-				if = {
-					limit = { YUG = { owns_state = 852 } }
-					transfer_state = 852
-				}
-				if = {
-					limit = { YUG = { owns_state = 1098 } }
-					transfer_state = 1098
-				}
-				if = {
-					limit = { YUG = { owns_state = 1100 } }
-					transfer_state = 1100
-				}
-				if = {
-					limit = { YUG = { owns_state = 1101 } }
-					transfer_state = 1101
-				}
-				if = {
-					limit = { YUG = { owns_state = 1102 } }
-					transfer_state = 1102
-				}
-				if = {
-					limit = { YUG = { owns_state = 1103 } }
-					transfer_state = 1103
-				}
-				if = {
-					limit = { YUG = { owns_state = 1104 } }
-					transfer_state = 1104
-				}
-				if = {
-					limit = { YUG = { owns_state = 1105 } }
-					transfer_state = 1105
-				}
-				if = {
-					limit = { YUG = { owns_state = 1106 } }
-					transfer_state = 1106
-				}
-				if = {
-					limit = { YUG = { owns_state = 1107 } }
-					transfer_state = 1107
-				}
-				if = {
-					limit = { YUG = { owns_state = 1108 } }
-					transfer_state = 1108
-				}
-				if = {
-					limit = { YUG = { owns_state = 1109 } }
-					transfer_state = 1109
-				}
-				if = {
-					limit = { YUG = { owns_state = 1110 } }
-					transfer_state = 1110
-				}
-				if = {
-					limit = { YUG = { owns_state = 1111 } }
-					transfer_state = 1111
-				}
-				if = {
-					limit = { YUG = { owns_state = 1112 } }
-					transfer_state = 1112
-				}
-				if = {
-					limit = { YUG = { owns_state = 1113 } }
-					transfer_state = 1113
-				}
-				if = {
-					limit = { YUG = { owns_state = 1114 } }
-					transfer_state = 1114
-				}
-				if = {
-					limit = { YUG = { owns_state = 1115 } }
-					transfer_state = 1115
-				}
-				if = {
-					limit = { YUG = { owns_state = 1116 } }
-					transfer_state = 1116
-				}
-				if = {
-					limit = { YUG = { owns_state = 1117 } }
-					transfer_state = 1117
-				}
 			}
 			puppet = CRO
 			annex_country = { target = YUG transfer_troops = no }
@@ -9849,86 +9483,6 @@ country_event = {
 				if = {
 					limit = { YUG = { owns_state = 804 } }
 					transfer_state = 804
-				}
-				if = {
-					limit = { YUG = { owns_state = 852 } }
-					transfer_state = 852
-				}
-				if = {
-					limit = { YUG = { owns_state = 1098 } }
-					transfer_state = 1098
-				}
-				if = {
-					limit = { YUG = { owns_state = 1100 } }
-					transfer_state = 1100
-				}
-				if = {
-					limit = { YUG = { owns_state = 1101 } }
-					transfer_state = 1101
-				}
-				if = {
-					limit = { YUG = { owns_state = 1102 } }
-					transfer_state = 1102
-				}
-				if = {
-					limit = { YUG = { owns_state = 1103 } }
-					transfer_state = 1103
-				}
-				if = {
-					limit = { YUG = { owns_state = 1104 } }
-					transfer_state = 1104
-				}
-				if = {
-					limit = { YUG = { owns_state = 1105 } }
-					transfer_state = 1105
-				}
-				if = {
-					limit = { YUG = { owns_state = 1106 } }
-					transfer_state = 1106
-				}
-				if = {
-					limit = { YUG = { owns_state = 1107 } }
-					transfer_state = 1107
-				}
-				if = {
-					limit = { YUG = { owns_state = 1108 } }
-					transfer_state = 1108
-				}
-				if = {
-					limit = { YUG = { owns_state = 1109 } }
-					transfer_state = 1109
-				}
-				if = {
-					limit = { YUG = { owns_state = 1110 } }
-					transfer_state = 1110
-				}
-				if = {
-					limit = { YUG = { owns_state = 1111 } }
-					transfer_state = 1111
-				}
-				if = {
-					limit = { YUG = { owns_state = 1112 } }
-					transfer_state = 1112
-				}
-				if = {
-					limit = { YUG = { owns_state = 1113 } }
-					transfer_state = 1113
-				}
-				if = {
-					limit = { YUG = { owns_state = 1114 } }
-					transfer_state = 1114
-				}
-				if = {
-					limit = { YUG = { owns_state = 1115 } }
-					transfer_state = 1115
-				}
-				if = {
-					limit = { YUG = { owns_state = 1116 } }
-					transfer_state = 1116
-				}
-				if = {
-					limit = { YUG = { owns_state = 1117 } }
-					transfer_state = 1117
 				}
 			}
 			puppet = CRO
@@ -11793,29 +11347,11 @@ country_event = {
 			}
 			if = {
 				limit = {
-					CZE = { controls_state = 1134 }
-				}
-				FROM = {
-					add_state_core = 1134
-					transfer_state = 1134
-				}
-			}
-			if = {
-				limit = {
 					CZE = { controls_state = 74 }
 				}
 				FROM = {
 					add_state_core = 74
 					transfer_state = 74
-				}
-			}
-			if = {
-				limit = {
-					CZE = { controls_state = 1135 }
-				}
-				FROM = {
-					add_state_core = 1135
-					transfer_state = 1135
 				}
 			}
 		}
@@ -11869,29 +11405,11 @@ country_event = {
 			}
 			if = {
 				limit = {
-					controls_state = 1134
-				}
-				FROM = {
-					add_state_core = 1134
-					transfer_state = 1134
-				}
-			}
-			if = {
-				limit = {
 					controls_state = 74
 				}
 				FROM = {
 					add_state_core = 74
 					transfer_state = 74
-				}
-			}
-			if = {
-				limit = {
-					controls_state = 1135
-				}
-				FROM = {
-					add_state_core = 1135
-					transfer_state = 1135
 				}
 			}
 		}
@@ -12035,31 +11553,11 @@ country_event = { #Overlod of CZE hads away states without consulting CZE
 				
 			IF = {
 				limit = {
-					controls_state = 1134
-				}	
-				GER = {
-					add_state_core = 1134
-					transfer_state = 1134
-				}
-			}
-				
-			IF = {
-				limit = {
 					controls_state = 74
 				}
 				GER = {
 					add_state_core = 74
 					transfer_state = 74
-				}
-			}
-				
-			IF = {
-				limit = {
-					controls_state = 1135
-				}	
-				GER = {
-					add_state_core = 1135
-					transfer_state = 1135
 				}
 			}
 		}
@@ -12686,22 +12184,6 @@ country_event = { #Hand over sudetenland even if we're not czech - Event for con
 			}
 			if = {
 				limit = {
-					1134 = {
-						OR = {
-							is_controlled_by = ROOT
-							controller = {
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				FROM = {
-					add_state_core = 1134
-					transfer_state = 1134
-				}
-			}
-			if = {
-				limit = {
 					74 = {
 						OR = {
 							is_controlled_by = ROOT
@@ -12714,22 +12196,6 @@ country_event = { #Hand over sudetenland even if we're not czech - Event for con
 				FROM = {
 					add_state_core = 74
 					transfer_state = 74
-				}
-			}
-			if = {
-				limit = {
-					1135 = {
-						OR = {
-							is_controlled_by = ROOT
-							controller = {
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				FROM = {
-					add_state_core = 1135
-					transfer_state = 1135
 				}
 			}
 		}
@@ -12771,9 +12237,7 @@ country_event = { #Hand over sudetenland even if we're not czech - Event for con
 						OR = {
 							controls_state = 69
 							controls_state = 972
-							controls_state = 1134
 							controls_state = 74
-							controls_state = 1135
 						}
 					}
 					FROM = {
@@ -12791,9 +12255,7 @@ country_event = { #Hand over sudetenland even if we're not czech - Event for con
 							OR = {	
 								controls_state = 69	
 								controls_state = 972
-								controls_state = 1134
 								controls_state = 74	
-								controls_state = 1135
 							}
 						}	
 					}
@@ -12802,9 +12264,7 @@ country_event = { #Hand over sudetenland even if we're not czech - Event for con
 							OR = {	
 								controls_state = 69	
 								controls_state = 972
-								controls_state = 1134
-								controls_state = 74
-								controls_state = 1135	
+								controls_state = 74	
 							}
 						}
 						FROM = {
@@ -12876,30 +12336,12 @@ country_event = { #Handed Over - Event for GER
 		}
 		if = {
 			limit = {
-				1134 = {
-					is_controlled_by = FROM
-				}
-			}
-			add_state_core = 1134
-			transfer_state = 1134
-		}
-		if = {
-			limit = {
 				74 = {
 					is_controlled_by = FROM
 				}
 			}
 			add_state_core = 74
 			transfer_state = 74
-		}
-		if = {
-			limit = {
-				1135 = {
-					is_controlled_by = FROM
-				}
-			}
-			add_state_core = 1135
-			transfer_state = 1135
 		}
 
 		set_country_flag = sudetenland_acquired #Unused flag for now
@@ -12936,9 +12378,7 @@ country_event = { #Handed Over.. NOT - Event for GER
 						OR = {	
 							controls_state = 69	
 							controls_state = 972
-							controls_state = 1134
 							controls_state = 74	
-							controls_state = 1135
 						}
 					}
 					GER_set_array_of_sudetenland_targeted_states = yes
@@ -12950,9 +12390,7 @@ country_event = { #Handed Over.. NOT - Event for GER
 							OR = {	
 								controls_state = 69	
 								controls_state = 972
-								controls_state = 1134
 								controls_state = 74	
-								controls_state = 1135
 							}
 						}
 					}
@@ -12961,9 +12399,7 @@ country_event = { #Handed Over.. NOT - Event for GER
 							OR = {	
 								controls_state = 69	
 								controls_state = 972
-								controls_state = 1134
 								controls_state = 74	
-								controls_state = 1135
 							}
 						}
 						GER_set_array_of_sudetenland_targeted_states = yes
@@ -12986,9 +12422,7 @@ country_event = { #Handed Over.. NOT - Event for GER
 						OR = {	
 							controls_state = 69	
 							controls_state = 972
-							controls_state = 1134
 							controls_state = 74	
-							controls_state = 1135
 						}
 					}
 					ROOT = {
@@ -13005,9 +12439,7 @@ country_event = { #Handed Over.. NOT - Event for GER
 							OR = {	
 								controls_state = 69	
 								controls_state = 972
-								controls_state = 1134
 								controls_state = 74	
-								controls_state = 1135
 							}
 						}
 					}
@@ -13016,9 +12448,7 @@ country_event = { #Handed Over.. NOT - Event for GER
 							OR = {	
 								controls_state = 69	
 								controls_state = 972
-								controls_state = 1134
 								controls_state = 74	
-								controls_state = 1135
 							}
 						}
 						ROOT = {

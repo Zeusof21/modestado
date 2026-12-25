@@ -21,7 +21,6 @@
 				tag = SIC
 				tag = KUM
 				tag = HBC
-				tag = XIK
 			}
 			has_dlc = "Waking the Tiger"
 		}

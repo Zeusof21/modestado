@@ -3680,7 +3680,6 @@ focus_tree = {
 				has_full_control_of_state = 906
 				has_full_control_of_state = 1021
 				has_full_control_of_state = 1065 
-				has_full_control_of_state = 1091
 			}
 		}
 		bypass = {
@@ -3695,7 +3694,6 @@ focus_tree = {
 					owns_state = 906
 					owns_state = 1021
 					owns_state = 1065 
-					owns_state = 1091
 				}
 			}
 		}
@@ -3808,35 +3806,6 @@ focus_tree = {
 					299 = { add_core_of = ARG }
 					transfer_state = 720
 					add_opinion_modifier = { target = ENG modifier = ENG_returned_our_territory }
-				}
-				hidden_effect = {
-					ARG = { remove_state_claim = 299 }
-				}
-			}
-			if = {
-				limit = {
-					has_full_control_of_state = 311
-				}
-				GUA = {
-					transfer_state = 311
-					311 = { add_core_of = GUA }
-					add_opinion_modifier = { target = ENG modifier = ENG_returned_our_territory }
-				}
-				hidden_effect = {
-					GUA = { remove_state_claim = 311 }
-				}
-			}
-			if = {
-				limit = {
-					has_full_control_of_state = 1091
-				}
-				VEN = {
-					transfer_state = 1091
-					1091 = { add_core_of = VEN }
-					add_opinion_modifier = { target = ENG modifier = ENG_returned_our_territory }
-				}
-				hidden_effect = {
-					VEN = { remove_state_claim = 1091 }
 				}
 			}
 			if = {
@@ -4034,7 +4003,6 @@ focus_tree = {
 				has_full_control_of_state = 904
 				has_full_control_of_state = 905
 				has_full_control_of_state = 546
-				has_full_control_of_state = 1094
 				has_full_control_of_state = 771
 				has_full_control_of_state = 981
 				has_full_control_of_state = 770
@@ -4068,7 +4036,6 @@ focus_tree = {
 					NOT = { owns_state = 904 }
 					NOT = { owns_state = 905 }
 					NOT = { owns_state = 546 }
-					NOT = { owns_state = 1094 }
 					NOT = { owns_state = 771 }
 					NOT = { owns_state = 981 }
 					NOT = { owns_state = 770 }
@@ -4267,34 +4234,6 @@ focus_tree = {
 							has_war_with = ENG
 						}
 						TZN = {
-							add_to_war = { targeted_alliance = ENG enemy = PREV hostility_reason = asked_to_join }
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					has_full_control_of_state = 1094
-				}
-				release = ZAN
-				if = {
-					limit = {
-						has_dlc = "Together for Victory"
-					}
-					set_autonomy = { target = ZAN autonomy_state = autonomy_dominion }
-				}
-				if = {
-					limit = {
-						NOT = { has_dlc = "Together for Victory" }
-					}
-					puppet = ZAN
-				}
-				hidden_effect = {
-					every_other_country = {
-						limit = {
-							has_war_with = ENG
-						}
-						ZAN = {
 							add_to_war = { targeted_alliance = ENG enemy = PREV hostility_reason = asked_to_join }
 						}
 					}
@@ -4523,62 +4462,6 @@ focus_tree = {
 							has_war_with = ENG
 						}
 						GAM = {
-							add_to_war = { targeted_alliance = ENG enemy = PREV hostility_reason = asked_to_join }
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					has_full_control_of_state = 1092
-				}
-				release = BST
-				if = {
-					limit = {
-						has_dlc = "Together for Victory"
-					}
-					set_autonomy = { target = BST autonomy_state = autonomy_dominion }
-				}
-				if = {
-					limit = {
-						NOT = { has_dlc = "Together for Victory" }
-					}
-					puppet = BST
-				}
-				hidden_effect = {
-					every_other_country = {
-						limit = {
-							has_war_with = ENG
-						}
-						BST = {
-							add_to_war = { targeted_alliance = ENG enemy = PREV hostility_reason = asked_to_join }
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					has_full_control_of_state = 1093
-				}
-				release = SWA
-				if = {
-					limit = {
-						has_dlc = "Together for Victory"
-					}
-					set_autonomy = { target = SWA autonomy_state = autonomy_dominion }
-				}
-				if = {
-					limit = {
-						NOT = { has_dlc = "Together for Victory" }
-					}
-					puppet = SWA
-				}
-				hidden_effect = {
-					every_other_country = {
-						limit = {
-							has_war_with = ENG
-						}
-						SWA = {
 							add_to_war = { targeted_alliance = ENG enemy = PREV hostility_reason = asked_to_join }
 						}
 					}
@@ -4928,7 +4811,6 @@ focus_tree = {
 			has_full_control_of_state = 692
 			has_full_control_of_state = 308
 			has_full_control_of_state = 687
-			has_full_control_of_state = 1091
 		}
 		}
 		bypass = {
@@ -4942,7 +4824,6 @@ focus_tree = {
 					owns_state = 692
 					owns_state = 308
 					owns_state = 687
-					owns_state = 1091
 		}
 			}
 		}

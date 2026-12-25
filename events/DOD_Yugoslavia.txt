@@ -370,42 +370,25 @@ country_event = {
 				limit = { 109 = { is_owned_by = YUG } }
 				CRO = { transfer_state = 109 }
 			}
-			if = {
-				limit = { 1112 = { is_owned_by = YUG } }
-				CRO = { transfer_state = 1112 }
-			}
-			if = {
-				limit = { 1111 = { is_owned_by = YUG } }
-				CRO = { transfer_state = 1111 }
-			}
 			IF = {
 				limit = { 103 = { is_owned_and_controlled_by = YUG } }
 				CRO = { transfer_state = 103 }
 			}
 			IF = {
-				limit = { 1109 = { is_owned_and_controlled_by = YUG } }
-				CRO = { transfer_state = 1109 }
+				limit = { 163 = { is_owned_and_controlled_by = YUG } }
+				CRO = { transfer_state = 163 }
 			}
 			IF = {
-				limit = { 1110 = { is_owned_and_controlled_by = YUG } }
-				CRO = { transfer_state = 1110 }
-			}
-			IF = {
-				limit = { 1115 = { is_owned_and_controlled_by = YUG } }
-				CRO = { transfer_state = 1115 }
-			}
-			IF = {
-				limit = { 804 = { is_owned_and_controlled_by = YUG } }
-				CRO = { transfer_state = 804 }
+				limit = { 852 = { is_owned_and_controlled_by = YUG } }
+				CRO = { transfer_state = 852 }
 			}
 			hidden_effect = {
-				104 =  { add_claim_by = CRO }
-				1114 =  { add_claim_by = CRO }
-				1115 =  { add_claim_by = CRO }
-				1116 =  { add_claim_by = CRO }
-				1117 =  { add_claim_by = CRO }
-				CRO = { add_state_core = 804 }
-				CRO = { add_state_core = 1110 }
+				104 =  {
+					add_claim_by = CRO
+				}
+				804 =  {
+					add_claim_by = CRO
+				}
 
 				IF = {
 					limit = {
@@ -520,39 +503,29 @@ country_event = {
 				109 = { is_owned_by = YUG }
 			}
 			CRO = { transfer_state = 109 }
-			if = {
-				limit = { 1112 = { is_owned_by = YUG } }
-				CRO = { transfer_state = 1112 }
-			}
-			if = {
-				limit = { 1111 = { is_owned_by = YUG } }
-				CRO = { transfer_state = 1111 }
-			}
 			IF = {
 				limit = { 103 = { is_owned_and_controlled_by = YUG } }
 				CRO = { transfer_state = 103 }
 			}
 			IF = {
-				limit = { 1109 = { is_owned_and_controlled_by = YUG } }
-				CRO = { transfer_state = 1109 }
+				limit = {
+					163 = { is_owned_and_controlled_by = YUG }
+				}
+				CRO = { transfer_state = 163 }
 			}
 			IF = {
-				limit = { 1115 = { is_owned_and_controlled_by = YUG } }
-				CRO = { transfer_state = 1115 }
-			}
-			IF = {
-				limit = { 804 = { is_owned_and_controlled_by = YUG } }
-				CRO = { transfer_state = 804 }
+				limit = {
+					852 = { is_owned_and_controlled_by = YUG }
+				}
+				CRO = { transfer_state = 852 }
 			}
 			hidden_effect = {
-				104 =  { add_claim_by = CRO }
-				1114 =  { add_claim_by = CRO }
-				1115 =  { add_claim_by = CRO }
-				1116 =  { add_claim_by = CRO }
-				1117 =  { add_claim_by = CRO }
-				CRO = { add_state_core = 804 }
-				CRO = { add_state_core = 1110 }
-				HUN = { country_event = hungaryfix.1 }
+				104 =  {
+					add_claim_by = CRO
+				}
+				804 =  {
+					add_claim_by = CRO
+				}
 			}
 
 			custom_effect_tooltip = generic_skip_one_line_tt

@@ -10044,7 +10044,6 @@ focus_tree = {
 				controls_state = 687
 				controls_state = 309
 				controls_state = 310
-				controls_state = 1091
 
 				# Brazil
 				controls_state = 939

@@ -1218,7 +1218,6 @@
 
 		completion_reward = {
 			annex_country = { target = MEN transfer_troops = yes }
-			annex_country = { target = EHB transfer_troops = yes }
 		}
 	}
 

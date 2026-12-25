@@ -3931,16 +3931,12 @@ country_event = {
 			9 = { add_core_of = ROOT }
 			75 = { add_core_of = ROOT }
 			74 = { add_core_of = ROOT }
-			1135 = { add_core_of = ROOT }
 			72 = { add_core_of = ROOT }
 			70 = { add_core_of = ROOT }
 			664 = { add_core_of = ROOT }
-			1132 = { add_core_of = ROOT }
 			71 = { add_core_of = ROOT }
 			73 = { add_core_of = ROOT }
-			1133 = { add_core_of = ROOT }
 			972 = { add_core_of = ROOT }
-			1134 = { add_core_of = ROOT }
 			974 = { add_core_of = ROOT }
 			973 = { add_core_of = ROOT }
 			GER = { add_to_faction = AUS }
@@ -3963,16 +3959,12 @@ country_event = {
 			9 = { add_core_of = ROOT }
 			75 = { add_core_of = ROOT }
 			74 = { add_core_of = ROOT }
-			1135 = { add_core_of = ROOT }
 			72 = { add_core_of = ROOT }
 			70 = { add_core_of = ROOT }
 			664 = { add_core_of = ROOT }
-			1132 = { add_core_of = ROOT }
 			71 = { add_core_of = ROOT }
 			73 = { add_core_of = ROOT }
-			1133 = { add_core_of = ROOT }
 			972 = { add_core_of = ROOT }
-			1134 = { add_core_of = ROOT }
 			GER = { add_to_faction = HUN }
 		}
 		if = {
@@ -3995,7 +3987,6 @@ country_event = {
 			973 = { add_core_of = ROOT }
 			974 = { add_core_of = ROOT }
 			972 = { add_core_of = ROOT }
-			1134 = { add_core_of = ROOT }
 			GER = { add_to_faction = CZE }
 		}
 		set_cosmetic_tag = HUN_EMPIRE

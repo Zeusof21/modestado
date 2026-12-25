@@ -3123,21 +3123,21 @@ prospect_for_resources = {
 
 		highlight_states = {
 			highlight_state_targets = {
-				state = 1090
+				state = 378
 			}
 		}
 
 		available = {
 			has_tech = excavation3
 			num_of_civilian_factories_available_for_projects > 11
-			owns_state = 1090
-			controls_state = 1090
+			owns_state = 378
+			controls_state = 378
 		}
 
 		visible = {
-			owns_state = 1090
-			controls_state = 1090
-			1090 = {
+			owns_state = 378
+			controls_state = 378
+			378 = {
 				NOT = {
 					has_state_flag = {
 						flag = california_tungsten_developed
@@ -3186,7 +3186,7 @@ prospect_for_resources = {
 		remove_effect = {
 			custom_effect_tooltip = repeatable_decision_tt
 			add_to_variable = { var = USA_california_tungsten_duration value = 30 }
-			1090 = {
+			378 = {
 				if = {
 					limit = {
 						NOT = {
@@ -3205,7 +3205,7 @@ prospect_for_resources = {
 					}
 				}
 			}
-			1090 = {
+			378 = {
 				add_resource = {
 					type = tungsten
 					amount = 6
@@ -3962,22 +3962,22 @@ prospect_for_resources = {
 
 		highlight_states = {
 			highlight_state_targets = {
-				state = 1090
+				state = 378
 			}
 		}
 
 		available = {
 			has_tech = excavation4
 			num_of_civilian_factories_available_for_projects > 11
-			owns_state = 1090
-			controls_state = 1090
+			owns_state = 378
+			controls_state = 378
 		}
 
 		visible = {
-			owns_state = 1090
-			controls_state = 1090
+			owns_state = 378
+			controls_state = 378
 			has_tech = excavation3
-			1090 = {
+			378 = {
 				NOT = {
 					has_state_flag = {
 						flag = california_chromium_developed
@@ -4025,7 +4025,7 @@ prospect_for_resources = {
 		remove_effect = {
 			custom_effect_tooltip = repeatable_decision_tt
 			add_to_variable = { var = USA_california_chromium_duration value = 30 }
-			1090 = {
+			378 = {
 				if = {
 					limit = {
 						NOT = {
@@ -4044,7 +4044,7 @@ prospect_for_resources = {
 					}
 				}
 			}
-			1090 = {
+			378 = {
 				add_resource = {
 					type = chromium
 					amount = 6

@@ -4330,9 +4330,6 @@ country_event = {
 
 		add_opinion_modifier = { target = SOV modifier = border_conflict_reconciled }
 		transfer_state = 655
-		SOV = { remove_state_core = 655 }
-		FER = { remove_state_core = 655 }
-		SIB = { remove_state_core = 655 }
 		diplomatic_relation = {
 			country = SOV
 			relation = non_aggression_pact
@@ -6378,17 +6375,6 @@ country_event = {
 				add_ai_strategy = {
 					type = alliance
 					id = GXC		
-					value = 100
-				}
-			}
-			if = {
-				limit = {
-					XIK = { is_faction_leader = yes }
-					NOT = { has_war_with = XIK }	
-				}
-				add_ai_strategy = {
-					type = alliance
-					id = XIK		
 					value = 100
 				}
 			}

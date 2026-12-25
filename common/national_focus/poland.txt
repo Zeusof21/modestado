@@ -7844,10 +7844,6 @@ focus_tree = {
 							state = 74
 							state = 75
 							state = 9
-							state = 1132
-							state = 1133
-							state = 1134
-							state = 1135
 						}
 					}
 					add_claim_by = POL
@@ -7865,10 +7861,6 @@ focus_tree = {
 							owns_state = 74
 							owns_state = 75
 							owns_state = 9
-							owns_state = 1132
-							owns_state = 1133
-							owns_state = 1134
-							owns_state = 1135
 						}
 					}
 					custom_effect_tooltip = gain_take_claim_tt
@@ -7878,7 +7870,7 @@ focus_tree = {
 								type = take_state_focus
 								target = PREV
 								generator = {
-									664 69 70 71 72 73 74 75 9 1132 1133
+									664 69 70 71 72 73 74 75 9
 								}
 							}
 						}
@@ -9221,8 +9213,6 @@ focus_tree = {
 							owns_state = 71
 							owns_state = 70
 							owns_state = 72
-							owns_state = 1132
-							owns_state = 1133
 						}
 					}
 				}
@@ -9241,8 +9231,6 @@ focus_tree = {
 					controls_state = 71
 					controls_state = 70
 					controls_state = 72
-					controls_state = 1132
-					controls_state = 1133
 				}
 			}
 		}
@@ -9264,12 +9252,6 @@ focus_tree = {
 				add_claim_by = POL
 			}
 			72 = {
-				add_claim_by = POL
-			}
-			1132 = {
-				add_claim_by = POL
-			}
-			1133 = {
 				add_claim_by = POL
 			}
 			if = {
@@ -11240,8 +11222,6 @@ focus_tree = {
 							owns_state = 71
 							owns_state = 70
 							owns_state = 72
-							owns_state = 1132
-							owns_state = 1133
 						}
 					}
 				}
@@ -11261,8 +11241,6 @@ focus_tree = {
 					controls_state = 71
 					controls_state = 70
 					controls_state = 72
-					controls_state = 1132
-					controls_state = 1133
 				}
 			}
 		}
@@ -11284,12 +11262,6 @@ focus_tree = {
 				add_claim_by = POL
 			}
 			72 = {
-				add_claim_by = POL
-			}
-			1132 = {
-				add_claim_by = POL
-			}
-			1133 = {
 				add_claim_by = POL
 			}
 			if = {

@@ -392,12 +392,6 @@ focus_tree = {
 			71 = { add_core_of = ROOT }
 			73 = { add_core_of = ROOT }
 			972 = { add_core_of = ROOT }
-			975 = { add_core_of = ROOT }
-			976 = { add_core_of = ROOT }
-			1132 = { add_core_of = ROOT }
-			1133 = { add_core_of = ROOT }
-			1134 = { add_core_of = ROOT }
-			1135 = { add_core_of = ROOT }
 			hidden_effect = {
 				news_event = { id = news.295 }
 			}
@@ -544,29 +538,12 @@ focus_tree = {
 		}
 
 		bypass = {
-			controls_state = 1099
-			controls_state = 1100
-			controls_state = 45
-			controls_state = 764
 			controls_state = 102
 			controls_state = 853
-			controls_state = 109
-			controls_state = 1112
-			controls_state = 1113
-			controls_state = 1111
 			controls_state = 103
-			controls_state = 1104
-			controls_state = 1105
-			controls_state = 1109
-			controls_state = 1106
-			controls_state = 163
-			controls_state = 1108
+			controls_state = 109
 			controls_state = 104
 			controls_state = 804
-			controls_state = 1114
-			controls_state = 1115
-			controls_state = 1116
-			controls_state = 1117
 		}
 
 		cancel_if_invalid = yes
@@ -575,29 +552,14 @@ focus_tree = {
 
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		completion_reward = {
-			add_state_core = 1099
-			add_state_core = 1100
-			add_state_core = 45
-			add_state_core = 764
 			add_state_claim = 102
 			add_state_claim = 853
-			add_state_claim = 109
-			add_state_claim = 1112
-			add_state_claim = 1113
-			add_state_claim = 1111
 			add_state_claim = 103
-			add_state_claim = 1104
-			add_state_claim = 1105
-			add_state_claim = 1109
-			add_state_claim = 1106
-			add_state_claim = 163
-			add_state_claim = 1108
+			add_state_claim = 109
 			add_state_claim = 104
 			add_state_claim = 804
-			add_state_claim = 1114
-			add_state_claim = 1115
-			add_state_claim = 1116
-			add_state_claim = 1117
+			add_state_core = 764
+			add_state_core = 45
 			if = {
 				limit = {
 					OR = {
@@ -641,15 +603,6 @@ focus_tree = {
 			controls_state = 160
 			controls_state = 39
 			controls_state = 850
-			controls_state = 163
-			controls_state = 1095
-			controls_state = 1096
-			controls_state = 1097
-			controls_state = 1098
-			controls_state = 1101
-			controls_state = 1102
-			controls_state = 1103
-			controls_state = 1107
 		}
 
 		cancel_if_invalid = yes
@@ -663,14 +616,6 @@ focus_tree = {
 			add_state_claim = 160
 			add_state_claim = 39
 			add_state_claim = 850
-			add_state_claim = 163
-			add_state_claim = 1095
-			add_state_claim = 1096
-			add_state_claim = 1097
-			add_state_claim = 1098
-			add_state_claim = 1101
-			add_state_claim = 1102
-			add_state_claim = 1107
 			if = {
 				limit = {
 					160 = { is_controlled_by = ITA }
@@ -1970,8 +1915,6 @@ focus_tree = {
 			add_state_core = 664
 			add_state_core = 45
 			add_state_core = 764
-			add_state_core = 1099
-			add_state_core = 1100
 			add_state_claim = 82
 		}
 	}
@@ -2187,48 +2130,15 @@ focus_tree = {
 				YUG = {
 					exists = no
 				}
-				AND = {
-					owns_state = 45
-					owns_state = 764
-					owns_state = 1099
-					owns_state = 1100
+				owns_state = 45
+				45 = {
+					OWNER = {
+						is_in_faction_with = ROOT
+					}
 				}
-				AND = {
-					45 = {
-						OWNER = {
-							OR = {
-								is_in_faction_with = ROOT
-								is_subject_of = ROOT
-								has_war_with = ROOT
-							}
-						}
-					}
-					764 = {
-						OWNER = {
-							OR = {
-								is_in_faction_with = ROOT
-								is_subject_of = ROOT
-								has_war_with = ROOT
-							}
-						}
-					}
-					1099 = {
-						OWNER = {
-							OR = {
-								is_in_faction_with = ROOT
-								is_subject_of = ROOT
-								has_war_with = ROOT
-							}
-						}
-					}
-					1100 = {
-						OWNER = {
-							OR = {
-								is_in_faction_with = ROOT
-								is_subject_of = ROOT
-								has_war_with = ROOT
-							}
-						}
+				45 = {
+					OWNER = {
+						has_war_with = ROOT
 					}
 				}
 			}
@@ -2246,47 +2156,40 @@ focus_tree = {
 				limit = {
 					OR = {
 						has_war_with = YUG
-						AND = {
-							45 = {
-								NOT = {
-									is_owned_by = YUG
-									owner = { is_subject_of = YUG }
-								}
-							}
-							764 = {
-								NOT = {
-									is_owned_by = YUG
-									owner = { is_subject_of = YUG }
-								}
-							}
-							1099 = {
-								NOT = {
-									is_owned_by = YUG
-									owner = { is_subject_of = YUG }
-								}
-							}
-							1100 = {
-								NOT = {
-									is_owned_by = YUG
-									owner = { is_subject_of = YUG }
-								}
+						45 = {
+							NOT = {
+								is_owned_by = YUG
+								owner = { is_subject_of = YUG }
 							}
 						}
 					}
 				}
 				45 = { add_core_of = HUN }
-				764 = { add_core_of = HUN }
-				1099 = { add_core_of = HUN }
-				1100 = { add_core_of = HUN }
-			}
-			else_if = {
-				limit = {
-					YUG = { 
-						is_subject = yes 
-						owns_state = 45
-						owns_state = 764
-						owns_state = 1099
-						owns_state = 1100
+				else = {
+					if = {
+						limit = {
+							YUG = { 
+								is_subject = yes 
+								owns_state = 45
+							}
+						}
+						create_wargoal = {
+							type = take_state_focus
+							target = YUG
+							expire = 0
+							generator = { 45 }
+						}
+						else = {
+							if = {
+								limit = {
+									OR = {
+										45 = { is_owned_by = YUG }
+										45 = { owner = { is_subject_of = YUG } }
+									}
+								}
+								YUG = { country_event = DOD_hungary.90 }
+							}
+						}
 					}
 				}
 				create_wargoal = {
@@ -2328,7 +2231,8 @@ focus_tree = {
 				any_other_country = {
 					owns_state = 70
 					owns_state = 71
-					owns_state = 1133
+					owns_state = 72
+					owns_state = 73
 					NOT = {
 						has_war_with = HUN
 					}
@@ -2350,7 +2254,8 @@ focus_tree = {
 				AND = {
 					owns_state = 70
 					owns_state = 71
-					owns_state = 1133
+					owns_state = 72
+					owns_state = 73
 				}
 			}
 		}
@@ -2377,7 +2282,8 @@ focus_tree = {
 						NOT = {
 							owns_state = 70
 							owns_state = 71
-							owns_state = 1133
+							owns_state = 72
+							owns_state = 73
 						}
 					}
 				}
@@ -2440,8 +2346,6 @@ focus_tree = {
 				owns_state = 83
 				owns_state = 82
 				owns_state = 45
-				owns_state = 1132
-				owns_state = 1133
 			}
 			NOT = { has_global_flag = GER_reformed_austro_hungarian_empire }
 		}

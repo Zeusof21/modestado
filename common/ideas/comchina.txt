@@ -1806,32 +1806,6 @@ ideas = {
 				breakthrough_bonus_against = 0.1
 			}
 		}
-		PRC_the_internal_enemy_XIK = {
-			allowed = {
-				always = no
-			}
-
-			removal_cost = -1
-			
-			targeted_modifier = {
-				tag = XIK
-				attack_bonus_against = 0.05
-				breakthrough_bonus_against = 0.05
-			}
-		}
-		PRC_the_internal_enemy_XIK_upgraded = {
-			allowed = {
-				always = no
-			}
-
-			removal_cost = -1
-			
-			targeted_modifier = {
-				tag = XIK
-				attack_bonus_against = 0.1
-				breakthrough_bonus_against = 0.1
-			}
-		}
 
 		
 		PRC_a_new_central_committe_hidden_idea = { ## Hidden idea

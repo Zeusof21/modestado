@@ -2855,26 +2855,6 @@ characters={
 			legacy_id=-1
 		}
 
-		country_leader={
-			ideology=despotism
-			traits={ }
-			expire="1965.1.1.1"
-			id=-1
-		}
-		advisor={
-			cost = 100	
-			slot = theorist
-			idea_token = SIC_liu_wenhui
-			ledger = army
-			allowed = {
-				original_tag = XIK
-			}
-			
-			traits = {
-				military_theorist
-			}
-		}
-
 	}
 
 # _____  _                _                

@@ -32,7 +32,6 @@ is_independent_china_or_warlord = { #Does not include sinkiang
 		original_tag = KUM
 		original_tag = RNG
 		original_tag = HBC
-		original_tag = XIK
 	}
 	is_subject = no
 }
@@ -91,7 +90,6 @@ is_literally_china = {
 		original_tag = KUM
 		original_tag = RNG
 		original_tag = HBC
-		original_tag = XIK
 	}
 }
 is_literally_china_tooltip = {
@@ -120,7 +118,6 @@ is_literally_china_not_prc = { ## Needed for SEA MIO reasons
 		original_tag = KUM
 		original_tag = RNG
 		original_tag = HBC
-		original_tag = XIK
 	}
 }
 
@@ -140,7 +137,6 @@ is_chinese_warlord = {
 		original_tag = KHM
 		original_tag = KUM
 		original_tag = HBC
-		original_tag = XIK
 	}
 }
 is_chinese_warlord_tooltip = {
@@ -416,7 +412,6 @@ CHI_western_warlords = {
 		tag = SIK
 		tag = SIC
 		tag = KUM
-		tag = XIK
 	}
 }
 

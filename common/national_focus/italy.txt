@@ -3974,7 +3974,7 @@ focus_tree = {
 				has_full_control_of_state = 39 #ALTO ADIGE
 				has_full_control_of_state = 160 #VENETO
 				has_full_control_of_state = 736 #LITORALE
-				has_full_control_of_state = 1102 #FIUME
+				has_full_control_of_state = 852 #FIUME
 			}
 		}
 
@@ -4103,9 +4103,9 @@ focus_tree = {
 			}
 			if = { #ISTRIA
 				limit = {
-					1102 = { is_fully_controlled_by = ROOT }
+					852 = { is_fully_controlled_by = ROOT }
 				}
-				1102 = {
+				852 = {
 					add_building_construction = {
 						type = bunker
 						level = 2
@@ -5796,7 +5796,7 @@ focus_tree = {
 		available = {
 			OR = {
 				has_full_control_of_state = 162
-				has_full_control_of_state = 1095
+				has_full_control_of_state = 736
 				has_full_control_of_state = 114
 				has_full_control_of_state = 117
 				has_full_control_of_state = 849
@@ -5849,7 +5849,7 @@ focus_tree = {
 
 			if = {
 				limit = {
-					1095 = {
+					736 = {
 						is_fully_controlled_by = ROOT
 						free_building_slots = {
 							building = dockyard
@@ -5858,7 +5858,7 @@ focus_tree = {
 						}
 					}
 				}
-				1095 = { #TRIESTE
+				736 = { #LITORALE (Trieste)
 					add_extra_state_shared_building_slots = 1
 					add_building_construction = {
 						type = dockyard
@@ -5920,7 +5920,7 @@ focus_tree = {
 				}
 			}
 
-			1102 = { #FIUME
+			852 = { #ISTRIA (Fiume)
 				add_building_construction = {
 					type = naval_base
 					level = 2
@@ -9743,14 +9743,11 @@ focus_tree = {
 		bypass = {
 			458 = { is_claimed_by = ROOT }
 			665 = { is_claimed_by = ROOT }
-			1104 = { is_claimed_by = ROOT }
-			1105 = { is_claimed_by = ROOT }
-			1106 = { is_claimed_by = ROOT }
-			1108 = { is_claimed_by = ROOT }
+			103 = { is_claimed_by = ROOT }
+			105 = { is_claimed_by = ROOT }
 			44 = { is_claimed_by = ROOT }
 			805 = { is_claimed_by = ROOT }
 			934 = { is_claimed_by = ROOT }
-			1129 = { is_claimed_by = ROOT }
 		}
 
 		available = {
@@ -9830,12 +9827,12 @@ focus_tree = {
 			#CLAIMS IN DALMATIAN COAST (Yugoslavia)
 			if = {
 				limit = {
-					1104 = { NOT = { is_claimed_by = ROOT } }
+					103 = { NOT = { is_claimed_by = ROOT } }
 				}
-				add_state_claim = 1104 #BAKAR
+				add_state_claim = 103 #DALMATIA
 				if = {
 					limit = {
-						1104 = {
+						103 = {
 							controller = {
 								NOT = { has_war_with = ROOT }
 								NOT = { is_in_faction_with = ROOT }
@@ -9846,9 +9843,9 @@ focus_tree = {
 					}
 					if = { #Same controller for both Yugoslavian states
 						limit = {
-							1104 = {
+							103 = {
 								controller = {
-									controls_state = 1105
+									controls_state = 105
 								}
 							}
 						}
@@ -9870,14 +9867,14 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					1105 = { NOT = { is_claimed_by = ROOT } }
+					105 = { NOT = { is_claimed_by = ROOT } }
 				}
-				add_state_claim = 1105 #KRK
+				add_state_claim = 105 #MONTENEGRO
 				if = {
 					limit = {
-						1105 = {
+						105 = {
 							controller = {
-								NOT = { controls_state = 1104 } #Otherwise already received the wargoal above
+								NOT = { controls_state = 103 } #Otherwise already received the wargoal above
 								NOT = { has_war_with = ROOT }
 								NOT = { is_in_faction_with = ROOT }
 								NOT = { has_non_aggression_pact_with = ROOT }
@@ -9887,56 +9884,8 @@ focus_tree = {
 					}
 					create_wargoal = {
 						type = take_state_focus
-						target = 1105.controller
-						generator = { 1105 }
-					}
-				}
-			}
-			if = {
-				limit = {
-					1106 = { NOT = { is_claimed_by = ROOT } }
-				}
-				add_state_claim = 1106 #SPLIT
-				if = {
-					limit = {
-						1106 = {
-							controller = {
-								NOT = { controls_state = 1105 } #Otherwise already received the wargoal above
-								NOT = { has_war_with = ROOT }
-								NOT = { is_in_faction_with = ROOT }
-								NOT = { has_non_aggression_pact_with = ROOT }
-								NOT = { is_guaranteed_by = ROOT }
-							}
-						}
-					}
-					create_wargoal = {
-						type = take_state_focus
-						target = 1106.controller
-						generator = { 1106 }
-					}
-				}
-			}
-			if = {
-				limit = {
-					1108 = { NOT = { is_claimed_by = ROOT } }
-				}
-				add_state_claim = 1108 #KOTOR
-				if = {
-					limit = {
-						1108 = {
-							controller = {
-								NOT = { controls_state = 1106 } #Otherwise already received the wargoal above
-								NOT = { has_war_with = ROOT }
-								NOT = { is_in_faction_with = ROOT }
-								NOT = { has_non_aggression_pact_with = ROOT }
-								NOT = { is_guaranteed_by = ROOT }
-							}
-						}
-					}
-					create_wargoal = {
-						type = take_state_focus
-						target = 1108.controller
-						generator = { 1108 }
+						target = 105.controller
+						generator = { 105 }
 					}
 				}
 			}
@@ -10029,33 +9978,6 @@ focus_tree = {
 						type = take_state_focus
 						target = 934.controller
 						generator = { 934 }
-					}
-				}
-			}
-
-			if = {
-				limit = {
-					1129 = { NOT = { is_claimed_by = ROOT } }
-				}
-				add_state_claim = 1129 #NORTHERN ALBANIA
-				if = {
-					limit = {
-						1129 = {
-							controller = {
-								NOT = { controls_state = 44 } #Otherwise already received the wargoal above
-								NOT = { controls_state = 805 } #Otherwise already received the wargoal above
-								NOT = { controls_state = 934 } #Otherwise already received the wargoal above
-								NOT = { has_war_with = ROOT }
-								NOT = { is_in_faction_with = ROOT }
-								NOT = { has_non_aggression_pact_with = ROOT }
-								NOT = { is_guaranteed_by = ROOT }
-							}
-						}
-					}
-					create_wargoal = {
-						type = take_state_focus
-						target = 1129.controller
-						generator = { 1129 }
 					}
 				}
 			}
@@ -13528,7 +13450,7 @@ focus_tree = {
 			44 = {
 				state_is_fully_controlled_by_ROOT_or_subject = yes
 			}
-			1106 = {
+			103 = {
 				state_is_fully_controlled_by_ROOT_or_subject = yes
 			}
 		}
@@ -15088,23 +15010,15 @@ focus_tree = {
 
 		completion_reward = {
 			add_state_claim = 853 #LJUBLJANA
-			add_state_claim = 1104
-			add_state_claim = 1105
-			add_state_claim = 1106
-			add_state_claim = 1109
-			add_state_claim = 1110
-			add_state_claim = 1108
+			add_state_claim = 103 #DALMATIA
+			add_state_claim = 105 #MONTENEGRO
 
 			if = {
 				limit = {
 					country_exists = CRO
 					OR = {
-						1104 = { is_fully_controlled_by = CRO }
-						1105 = { is_fully_controlled_by = CRO }
-						1106 = { is_fully_controlled_by = CRO }
-						1109 = { is_fully_controlled_by = CRO }
-						1110 = { is_fully_controlled_by = CRO }
-						1108 = { is_fully_controlled_by = CRO }
+						103 = { is_fully_controlled_by = CRO }
+						105 = { is_fully_controlled_by = CRO }
 					}
 				}
 				activate_targeted_decision = { target = CRO decision = ITA_send_ultimatum_to_country_balkan }
@@ -15113,7 +15027,8 @@ focus_tree = {
 				limit = {
 					country_exists = MNT
 					OR = {
-						1108 = { is_fully_controlled_by = MNT }
+						103 = { is_fully_controlled_by = MNT }
+						105 = { is_fully_controlled_by = MNT }
 					}
 				}
 				activate_targeted_decision = { target = MNT decision = ITA_send_ultimatum_to_country_balkan }
@@ -15122,12 +15037,8 @@ focus_tree = {
 				limit = {
 					country_exists = YUG
 					OR = {
-						1104 = { is_fully_controlled_by = YUG }
-						1105 = { is_fully_controlled_by = YUG }
-						1106 = { is_fully_controlled_by = YUG }
-						1109 = { is_fully_controlled_by = YUG }
-						1110 = { is_fully_controlled_by = YUG }
-						1108 = { is_fully_controlled_by = YUG }
+						103 = { is_fully_controlled_by = YUG }
+						105 = { is_fully_controlled_by = YUG }
 					}
 				}
 				activate_targeted_decision = { target = YUG decision = ITA_send_ultimatum_to_country_balkan }
@@ -15347,25 +15258,14 @@ focus_tree = {
 			add_state_claim = 802 #KOSOVO
 			add_state_claim = 970 #DEBAR
 			add_state_claim = 185 #EPIRUS
-			add_state_claim = 1118 #ULCINJ
-			add_state_claim = 1120 #PLAV
-			add_state_claim = 1121 #PEC
-			add_state_claim = 1122 #JAVOROVA
-			add_state_claim = 1124 #TUTIN
-			add_state_claim = 1127 #KACHANIK
+			add_state_claim = 105 #MONTENEGRO
 
 			hidden_effect = { #Representing the Albanian Irredentism recognized by ITA.
 				ALB = {
 					add_state_claim = 802 #KOSOVO
 					add_state_claim = 970 #DEBAR
 					add_state_claim = 185 #EPIRUS
-					add_state_claim = 1118 #ULCINJ
-					add_state_claim = 1120 #PLAV
-					add_state_claim = 1121 #PEC
-					add_state_claim = 1122 #JAVOROVA
-					add_state_claim = 1124 #TUTIN
-					add_state_claim = 1127 #KACHANIK
-
+					add_state_claim = 105 #MONTENEGRO
 				}
 			}
 
@@ -16166,8 +16066,6 @@ focus_tree = {
 				44 = { owner = { is_subject_of = ROOT } }
 				owns_state = 853
 				853 = { owner = { is_subject_of = ROOT } }
-				owns_state = 1109
-				1109 = { owner = { is_subject_of = ROOT } }
 			}
 		}
 
@@ -16327,35 +16225,19 @@ focus_tree = {
 			add_named_threat = { threat = 4 name = ITA_italian_irredentism } #Comes from the old Claims in Yugoslavia focus
 			if = {
 				limit = {
-					1104 = {
+					103 = {
 						NOT = { is_claimed_by = ROOT }
 					}
 				}
-				add_state_claim = 1104 #BAKAR
+				add_state_claim = 103 #DALMATIA
 			}
 			if = {
 				limit = {
-					1105 = {
+					105 = {
 						NOT = { is_claimed_by = ROOT }
 					}
 				}
-				add_state_claim = 1105 #KRK
-			}
-			if = {
-				limit = {
-					1106 = {
-						NOT = { is_claimed_by = ROOT }
-					}
-				}
-				add_state_claim = 1106 #SPLIT
-			}
-			if = {
-				limit = {
-					1108 = {
-						NOT = { is_claimed_by = ROOT }
-					}
-				}
-				add_state_claim = 1108 #KOTOR
+				add_state_claim = 105 #MONTENEGRO
 			}
 			add_state_claim = 268 #DJIBUTI/FRENCH SOMALILAND
 			add_state_claim = 269 #BRITISH SOMALILAND

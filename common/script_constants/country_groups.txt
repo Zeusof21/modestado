@@ -57,9 +57,7 @@ country_groups = {
 		KHM
 		KUM
 		RNG
-		HBC
-		EHB
-		XIK
+        HBC
     }
     
     chinese_warlords = {
@@ -77,7 +75,6 @@ country_groups = {
         KHM
         KUM
         HBC
-        XIK
     }
 
     islamic_world = {

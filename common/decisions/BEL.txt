@@ -1324,14 +1324,9 @@ BEL_closer_european_union_cat =  {
 				state = 115
 				state = 114
 				state = 736
-				state = 1095
-				state = 1096
-				state = 1097
-				state = 1098
 				state = 849
 				state = 850
 				state = 852
-				state = 1101
 				state = 51
 				state = 42
 				state = 56
@@ -1441,14 +1436,9 @@ BEL_closer_european_union_cat =  {
 				115 = { controls_or_subject_of = yes }
 				114 = { controls_or_subject_of = yes }
 				736 = { controls_or_subject_of = yes }
-				1095 = { controls_or_subject_of = yes }
-				1096 = { controls_or_subject_of = yes }
-				1097 = { controls_or_subject_of = yes }
-				1098 = { controls_or_subject_of = yes }
 				849 = { controls_or_subject_of = yes }
 				850 = { controls_or_subject_of = yes }
 				852 = { controls_or_subject_of = yes }
-				1101 = { controls_or_subject_of = yes }
 			}
 
 			# Germany
@@ -1535,14 +1525,9 @@ BEL_closer_european_union_cat =  {
 								state = 115
 								state = 114
 								state = 736
-								state = 1095
-								state = 1096
-								state = 1097
-								state = 1098
 								state = 849
 								state = 850
 								state = 852
-								state = 1101
 								state = 51
 								state = 42
 								state = 56
@@ -1643,18 +1628,10 @@ BEL_closer_european_union_cat =  {
 				115 = { add_core_of = ROOT } # Sicily
 				114 = { add_core_of = ROOT } # Sardinia
 				736 = { add_core_of = ROOT } # Litorale
-				1095 = { add_core_of = ROOT } # Trieste
-				1096 = { add_core_of = ROOT } # Capodistria
-				1097 = { add_core_of = ROOT } # Villa del Nevoso
-				1098 = { add_core_of = ROOT } # Umago
 				163 = { add_core_of = ROOT } # Zara
 				849 = { add_core_of = ROOT } # Puglia
 				850 = { add_core_of = ROOT } # Trentino
 				852 = { add_core_of = ROOT } # Istria
-				1101 = { add_core_of = ROOT } # East Istria
-				1102 = { add_core_of = ROOT } # Fiume
-				1103 = { add_core_of = ROOT } # Cherso-Lussino
-				1107 = { add_core_of = ROOT } # Lagosta
 			}
 
 			# Germany
@@ -2853,47 +2830,20 @@ BEL_closer_european_union_cat =  {
 				state = 77 # Dobruja
 				state = 102 # North Slovenia
 				state = 853 # Ljubljana
-				state = 1099 # Prekmurje
-				state = 1100 # Medimurje
-				state = 103 # Old Croatia
-				state = 1104 # Bakar
-				state = 1105 # Krk
-				state = 1106 # Split
-				state = 1108 # Kotor
-				state = 1109 # Dalmatia
-				state = 1110 # Neum
+				state = 103 # Dalmatia
 				state = 109 # Croatia
-				state = 1111 # Karlovac
-				state = 1112 # Slavonia
-				state = 1113 # Srem
 				state = 45 # Vojvodina
 				state = 764 # West Banat
 				state = 104 # Bosnia
-				state = 1114 # Bosanska Krajina
-				state = 1115 # Posavina
-				state = 1116 # Podrinje
 				state = 804 # Herzegovina
-				state = 1117 # East Herzegovina
 				state = 105 # Montenegro
-				state = 1118 # Ulcinj
-				state = 1119 # Montenegrin Sandzak
-				state = 1120 # Plav
-				state = 1122 # Javorova
 				state = 107 # Serbia
-				state = 1123 # Serbian Sandzak
-				state = 1124 # Tutin
-				state = 1125 # Novi Pazar
-				state = 1126 # Mitrovica
 				state = 108 # Morava
 				state = 802 # Kosovo
-				state = 1121 # Peja
-				state = 1128 # Gjilan
 				state = 803 # Southern Serbia
-				state = 1127 # Kachanik
 				state = 970 # Debar
 				state = 106 # Macedonia
 				state = 934 # Schkoder
-				state = 1129 # North Albania
 				state = 44 # Tirana
 				state = 805 # Northern Epirus
 				state = 48 # Sofia
@@ -2938,47 +2888,20 @@ BEL_closer_european_union_cat =  {
 				77 = { controls_or_subject_of = yes } # Dobruja
 				102 = { controls_or_subject_of = yes } # North Slovenia
 				853 = { controls_or_subject_of = yes } # Ljubljana
-				1099 = { controls_or_subject_of = yes } # Prekmurje
-				1100 = { controls_or_subject_of = yes } # Medimurje
 				103 = { controls_or_subject_of = yes } # Dalmatia
-				1104 = { controls_or_subject_of = yes } # Bakar
-				1105 = { controls_or_subject_of = yes } # Krk
-				1106 = { controls_or_subject_of = yes } # Split
-				1108 = { controls_or_subject_of = yes } # Kotor
-				1109 = { controls_or_subject_of = yes } # Dalmatia
-				1110 = { controls_or_subject_of = yes } # Neum
 				109 = { controls_or_subject_of = yes } # Croatia
-				1111 = { controls_or_subject_of = yes } # Karlovac
-				1112 = { controls_or_subject_of = yes } # Slavonia
-				1113 = { controls_or_subject_of = yes } # Srem
 				45 = { controls_or_subject_of = yes } # Vojvodina
 				764 = { controls_or_subject_of = yes } # West Banat
 				104 = { controls_or_subject_of = yes } # Bosnia
-				1114 = { controls_or_subject_of = yes } # Bosanska Krajina
-				1115 = { controls_or_subject_of = yes } # Posavina
-				1116 = { controls_or_subject_of = yes } # Podrinje
 				804 = { controls_or_subject_of = yes } # Herzegovina
-				1117 = { controls_or_subject_of = yes } # East Herzegovina
 				105 = { controls_or_subject_of = yes } # Montenegro
-				1118 = { controls_or_subject_of = yes } # Ulcinj
-				1119 = { controls_or_subject_of = yes } # Montenegrin Sandzak
-				1120 = { controls_or_subject_of = yes } # Plav
-				1122 = { controls_or_subject_of = yes } # Javorova
 				107 = { controls_or_subject_of = yes } # Serbia
-				1123 = { controls_or_subject_of = yes } # Serbian Sandzak
-				1124 = { controls_or_subject_of = yes } # Tutin
-				1125 = { controls_or_subject_of = yes } # Novi Pazar
-				1126 = { controls_or_subject_of = yes } # Mitrovica
 				108 = { controls_or_subject_of = yes } # Morava
 				802 = { controls_or_subject_of = yes } # Kosovo
-				1121 = { controls_or_subject_of = yes } # Peja
-				1128 = { controls_or_subject_of = yes } # Gjilan
 				803 = { controls_or_subject_of = yes } # Southern Serbia
-				1127 = { controls_or_subject_of = yes } # Kachanik
 				970 = { controls_or_subject_of = yes } # Debar
 				106 = { controls_or_subject_of = yes } # Macedonia
 				934 = { controls_or_subject_of = yes } # Schkoder
-				1129 = { controls_or_subject_of = yes } # North Albania
 				44 = { controls_or_subject_of = yes } # Tirana
 				805 = { controls_or_subject_of = yes } # Northern Epirus
 				48 = { controls_or_subject_of = yes } # Sofia
@@ -3017,47 +2940,20 @@ BEL_closer_european_union_cat =  {
 								state = 77
 								state = 102
 								state = 853
-								state = 1099
-								state = 1100
 								state = 103
-								state = 1104
-								state = 1105
-								state = 1106
-								state = 1108
-								state = 1109
-								state = 1110
 								state = 109
-								state = 1111
-								state = 1112
-								state = 1113
 								state = 45
 								state = 764
 								state = 104
-								state = 1114
-								state = 1115
-								state = 1116
 								state = 804
-								state = 1117
 								state = 105
-								state = 1118
-								state = 1119
-								state = 1120
-								state = 1122
 								state = 107
-								state = 1123
-								state = 1124
-								state = 1125
-								state = 1126
 								state = 108
 								state = 802
-								state = 1121
-								state = 1128
 								state = 803
-								state = 1127
 								state = 970
 								state = 106
 								state = 934
-								state = 1129
 								state = 44
 								state = 805
 								state = 48
@@ -3097,47 +2993,20 @@ BEL_closer_european_union_cat =  {
 							state = 77 # Dobruja
 							state = 102 # North Slovenia
 							state = 853 # Ljubljana
-							state = 1099 # Prekmurje
-							state = 1100 # Medimurje
-							state = 103 # Old Croatia
-							state = 1104 # Bakar
-							state = 1105 # Krk
-							state = 1106 # Split
-							state = 1108 # Kotor
-							state = 1109 # Dalmatia
-							state = 1110 # Neum
+							state = 103 # Dalmatia
 							state = 109 # Croatia
-							state = 1111 # Karlovac
-							state = 1112 # Slavonia
-							state = 1113 # Srem
 							state = 45 # Vojvodina
 							state = 764 # West Banat
 							state = 104 # Bosnia
-							state = 1114 # Bosanska Krajina
-							state = 1115 # Posavina
-							state = 1116 # Podrinje
 							state = 804 # Herzegovina
-							state = 1117 # East Herzegovina
 							state = 105 # Montenegro
-							state = 1118 # Ulcinj
-							state = 1119 # Montenegrin Sandzak
-							state = 1120 # Plav
-							state = 1122 # Javorova
 							state = 107 # Serbia
-							state = 1123 # Serbian Sandzak
-							state = 1124 # Tutin
-							state = 1125 # Novi Pazar
-							state = 1126 # Mitrovica
 							state = 108 # Morava
 							state = 802 # Kosovo
-							state = 1121 # Peja
-							state = 1128 # Gjilan
 							state = 803 # Southern Serbia
-							state = 1127 # Kachanik
 							state = 970 # Debar
 							state = 106 # Macedonia
 							state = 934 # Schkoder
-							state = 1129 # North Albania
 							state = 44 # Tirana
 							state = 805 # Northern Epirus
 							state = 48 # Sofia

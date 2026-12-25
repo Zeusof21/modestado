@@ -371,22 +371,6 @@ country_event = {
 				}
 				transfer_state = 664
 			}
-			if = {
-				limit = {
-					CZE = {
-						owns_state = 1132
-					}
-				}
-				transfer_state = 1132
-			}
-			if = {
-				limit = {
-					CZE = {
-						owns_state = 1133
-					}
-				}
-				transfer_state = 1133
-			}
 			
 		}
 		declare_war_on = {
@@ -396,7 +380,6 @@ country_event = {
 		SLO = { add_state_core = 70 }
 		SLO = { add_state_core = 71 }
 		SLO = { add_state_core = 664 }
-		SLO = { add_state_core = 1133 }
 		
 		hidden_effect = {
 			SLO = {
@@ -666,41 +649,9 @@ country_event = {
 				transfer_state = 69
 			}
 			add_state_core = 972
-			if = {
-				limit = {
-					972 = {
-						is_owned_and_controlled_by = CZE
-					}
-				}
-				transfer_state = 972
-			}
-			add_state_core = 1134
-			if = {
-				limit = {
-					1134 = {
-						is_owned_and_controlled_by = CZE
-					}
-				}
-				transfer_state = 1134
-			}
+			transfer_state = 972
 			add_state_core = 74
-			if = {
-				limit = {
-					74 = {
-						is_owned_and_controlled_by = CZE
-					}
-				}
-				transfer_state = 74
-			}
-			add_state_core = 1135
-			if = {
-				limit = {
-					1135 = {
-						is_owned_and_controlled_by = CZE
-					}
-				}
-				transfer_state = 1135
-			}
+			transfer_state = 74
 		}
 		CZE = {
 			country_event = { id = czech.23 hours = 6 }
@@ -996,12 +947,6 @@ country_event = {
 				remove_state_claim = 664
 			}
 		}
-		if = {
-			limit = { 1132 = { is_claimed_by = HUN } }
-			HUN = {
-				remove_state_claim = 1132
-			}
-		}
 		
 		hidden_effect = {
 			
@@ -1037,8 +982,6 @@ country_event = {
 			owns_state = 71
 			owns_state = 73
 			owns_state = 664
-			owns_state = 1132
-			owns_state = 1133
 		}
 		NOT = { has_war_with = SLO }
 		NOT = { has_global_flag = CZE_became_czech }
@@ -1081,8 +1024,6 @@ country_event = {
 			owns_state = 71
 			owns_state = 73
 			owns_state = 664
-			owns_state = 1132
-			owns_state = 1133
 		}
 		has_global_flag = CZE_became_czech
 	}
@@ -1096,8 +1037,6 @@ country_event = {
 		add_state_core = 71
 		add_state_core = 73
 		add_state_core = 664
-		add_state_core = 1132
-		add_state_core = 1133
 		drop_cosmetic_tag = yes
 		clr_global_flag = CZE_became_czech
 	}

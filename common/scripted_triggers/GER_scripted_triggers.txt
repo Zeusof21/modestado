@@ -355,7 +355,6 @@ GER_is_RKK_state = {
 		state = 821
 		state = 828
 		state = 827
-		state = 1130
 		state = 233
 		state = 234
 		state = 235
@@ -449,7 +448,6 @@ GER_is_RK_south_urals_state = {
 		state = 256 # Chuvashia 
 		state = 833 # Mari El
 		state = 399 # Udmurtia
-		state = 1131 # Mordovia
 	}
 }
 
@@ -575,42 +573,17 @@ GER_is_RKI_state = {
 GER_is_RKC_state = {
 	OR = {
 		state = 109
-		state = 1111
-		state = 1112
-		state = 1113
 		state = 103
-		state = 1104
-		state = 1105
-		state = 1106
-		state = 1108
-		state = 1109
-		state = 1110
 		state = 104
-		state = 1114
-		state = 1115
-		state = 1116
 		state = 804
-		state = 1117
 		state = 105
-		state = 1118
-		state = 1119
-		state = 1120
-		state = 1122
 		state = 107
-		state = 1123
-		state = 1124
-		state = 1125
-		state = 1126
 		state = 108
 		state = 802
-		state = 1121
-		state = 1128
 		state = 803
-		state = 1127
 		state = 106
 		state = 970
 		state = 934
-		state = 1129
 		state = 44
 		state = 805
 		state = 48
@@ -657,8 +630,6 @@ GER_is_far_north_RKC_state = {
 		state = 664 # South Slovakia
 		state = 71 # East Slovakia
 		state = 70 # West Slovakia
-		state = 1132 # Berehovo
-		state = 1133 # Sobrance
 	}
 }
 
@@ -798,7 +769,6 @@ GER_is_RKA_state = {
 		state = 838
 		state = 837
 		state = 546
-		state = 1094
 		state = 297
 		state = 539
 		state = 772
@@ -835,8 +805,6 @@ GER_is_additional_RKA_state = {
 		state = 275
 		state = 719
 		state = 681
-		state = 1092
-		state = 1093
 	}
 }
 
@@ -1033,7 +1001,6 @@ GER_is_west_coast_north_america_state = {
 	OR = {
 		state = 484
 		state = 378
-		state = 1090
 		state = 379
 		state = 387
 		state = 385

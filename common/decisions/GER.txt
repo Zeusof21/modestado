@@ -578,11 +578,6 @@ GER_operational_planning_category = {
 						size > 5
 						#type = armor
 					}
-					divisions_in_state = {
-						state = 1082
-						size > 5
-						#type = armor
-					}
 				}
 			}
 			modifier = { #Don't Blitzkrieg France unless you can bypass the Maginot
@@ -612,7 +607,6 @@ GER_operational_planning_category = {
 					}
 				}
 				980 = {	state_is_fully_controlled_by_ROOT_subject_or_faction_member = no }
-				1082 = {	state_is_fully_controlled_by_ROOT_subject_or_faction_member = no }
 				28 = { state_is_fully_controlled_by_ROOT_subject_or_faction_member = no }
 			}
 			modifier = { #Save CP and XP for the French offensive
@@ -4805,9 +4799,6 @@ GER_reichskommissariats = {
 				827 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1130 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 				233 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
@@ -4835,7 +4826,6 @@ GER_reichskommissariats = {
 				state = 821
 				state = 828
 				state = 827
-				state = 1130
 				state = 233
 				state = 234
 				state = 235
@@ -5716,9 +5706,6 @@ GER_reichskommissariats = {
 				399 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1131 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 			}
 		}
 
@@ -5733,7 +5720,6 @@ GER_reichskommissariats = {
 				state = 256 # Chuvashia 
 				state = 833 # Mari El
 				state = 399 # Udmurtia
-				state = 1131 # Mordovia
 			}
 		}
 
@@ -6815,82 +6801,19 @@ GER_reichskommissariats = {
 				109 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1111 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1112 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1113 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 				103 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1104 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1105 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1106 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1107 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1108 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1109 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
 				104 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1114 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1115 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1116 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 				804 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1117 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
 				105 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1118 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1119 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1120 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1122 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 				107 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1123 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1124 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1125 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1126 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
 				108 = {
@@ -6899,16 +6822,7 @@ GER_reichskommissariats = {
 				802 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1121 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1128 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 				803 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1127 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
 				106 = {
@@ -6918,9 +6832,6 @@ GER_reichskommissariats = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
 				934 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1129 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
 				44 = {
@@ -6971,41 +6882,17 @@ GER_reichskommissariats = {
 		highlight_states = {
 			highlight_state_targets = {
 				state = 109
-				state = 1111
-				state = 1112
-				state = 1113
 				state = 103
-				state = 1104
-				state = 1105
-				state = 1106
-				state = 1108
-				state = 1109
 				state = 104
-				state = 1114
-				state = 1115
-				state = 1116
 				state = 804
-				state = 1117
 				state = 105
-				state = 1118
-				state = 1119
-				state = 1120
-				state = 1122
 				state = 107
-				state = 1123
-				state = 1124
-				state = 1125
-				state = 1126
 				state = 108
 				state = 802
-				state = 1121
-				state = 1128
 				state = 803
-				state = 1127
 				state = 106
 				state = 970
 				state = 934
-				state = 1129
 				state = 44
 				state = 805
 				state = 48
@@ -7765,13 +7652,7 @@ GER_reichskommissariats = {
 					73 = {
 						is_owned_and_controlled_by = ROOT
 					}
-					1133 = {
-						is_owned_and_controlled_by = ROOT
-					}
 					664 = {
-						is_owned_and_controlled_by = ROOT
-					}
-					1132 = {
 						is_owned_and_controlled_by = ROOT
 					}
 					71 = {
@@ -7814,13 +7695,7 @@ GER_reichskommissariats = {
 				73 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1133 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 				664 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1132 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
 				71 = {
@@ -7835,9 +7710,7 @@ GER_reichskommissariats = {
 		highlight_states = {
 			highlight_state_targets = {
 				state = 73 # Carpathian Ruthenia
-				state = 1133 # Sobrance
 				state = 664 # South Slovakia
-				state = 1132 # Berehovo
 				state = 71 # East Slovakia
 				state = 70 # West Slovakia
 			}
@@ -8423,9 +8296,6 @@ GER_reichskommissariats = {
 				837 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1094 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 				546 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
@@ -8554,7 +8424,6 @@ GER_reichskommissariats = {
 				state = 271
 				state = 838
 				state = 837
-				state = 1094
 				state = 546
 				state = 297
 				state = 539
@@ -8740,12 +8609,6 @@ GER_reichskommissariats = {
 				681 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1092 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1093 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 			}
 		}
 
@@ -8754,8 +8617,6 @@ GER_reichskommissariats = {
 				state = 275
 				state = 719
 				state = 681
-				state = 1092
-				state = 1093
 			}
 		}
 
@@ -8850,9 +8711,6 @@ GER_reichskommissariats = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
 				687 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
-				1091 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
 				309 = {
@@ -8966,7 +8824,6 @@ GER_reichskommissariats = {
 				state = 489
 				state = 488
 				state = 687
-				state = 1091
 				state = 309
 				state = 310
 				state = 969
@@ -9561,9 +9418,6 @@ GER_reichskommissariats = {
 				372 = {
 				    is_controlled_by_ROOT_or_subject = yes
 				}
-				1083 = {
-				    is_controlled_by_ROOT_or_subject = yes
-				}
 			}
 		}
 
@@ -9611,7 +9465,6 @@ GER_reichskommissariats = {
 				state = 377
 				state = 374
 				state = 372
-				state = 1083
 			}
 		}
 
@@ -10235,9 +10088,6 @@ GER_reichskommissariats = {
 				378 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1090 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 				379 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
@@ -10275,7 +10125,6 @@ GER_reichskommissariats = {
 			highlight_state_targets = {
 				state = 484
 				state = 378
-				state = 1090
 				state = 379
 				state = 387
 				state = 385
@@ -13430,9 +13279,7 @@ special_projects = {
 			#has_war = yes
 			controls_state = 69 # Sudetenland
 			controls_state = 972 # Southern Sudetenland
-			controls_state = 1134 # Znojmo
 			controls_state = 74 # Eastern Sudetenland
-			controls_state = 1135 # Svitavy
 			controls_state = 9 # Bohemia
 			controls_state = 75 # Moravia
 		}
@@ -13458,9 +13305,7 @@ special_projects = {
 			#has_war = yes
 			controls_state = 69 # Sudetenland
 			controls_state = 972 # Southern Sudetenland
-			controls_state = 1134 # Znojmo
 			controls_state = 74 # Eastern Sudetenland
-			controls_state = 1135 # Svitavy
 			controls_state = 9 # Bohemia
 			controls_state = 75 # Moravia
 		}
@@ -13596,45 +13441,7 @@ special_projects = {
 							}
 						}
 					}
-				}
-				972 = {
-					set_building_level = {
-						type = bunker
-						level = 0
-						province = {
-							all_provinces = yes
-							limit_to_border = no
-							level > 0
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					1134 = {
-						controller = {
-							OR = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				1134 = {
-					set_building_level = {
-						type = bunker
-						level = 0
-						province = {
-							all_provinces = yes
-							limit_to_border = no
-							level > 0
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					73 = {
+					972 = {
 						controller = {
 							OR = {
 								tag = ROOT
@@ -13654,42 +13461,7 @@ special_projects = {
 						}
 					}
 				}
-			}
-			if = {
-				limit = {
-					1132 = {
-						controller = {
-							OR = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				1132 = {
-					set_building_level = {
-						type = bunker
-						level = 0
-						province = {
-							all_provinces = yes
-							limit_to_border = no
-							level > 0
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					1133 = {
-						controller = {
-							OR = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				1133 = {
+				972 = {
 					set_building_level = {
 						type = bunker
 						level = 0
@@ -19208,7 +18980,6 @@ GER_realpolitik_cat = {
 
 				custom_effect_tooltip = generic_skip_one_line_tt
 
-				add_state_claim = 1082
 				add_state_claim = 980
 				add_state_claim = 34
 				add_to_faction = HOL
@@ -19987,9 +19758,6 @@ GER_realpolitik_cat = {
 				233 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				1130 = {
-					is_controlled_by_ROOT_or_subject = yes
-				}
 			}
 		}
 
@@ -20000,7 +19768,6 @@ GER_realpolitik_cat = {
 				state = 821
 				state = 232
 				state = 233
-				state = 1130
 			}
 		}
 
@@ -20036,7 +19803,6 @@ GER_realpolitik_cat = {
 							state = 821
 							state = 232
 							state = 233
-							state = 1130
 						}
 					}
 					add_core_of = GEO
@@ -20321,9 +20087,6 @@ GER_realpolitik_cat = {
 					transfer_state_to = BEL
 				}
 				980 = {
-					remove_core_of = BEL
-				}
-				1082 = {
 					remove_core_of = BEL
 				}
 			}

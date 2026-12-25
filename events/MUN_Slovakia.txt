@@ -19,12 +19,6 @@ country_event = { #Winner Event
 		ai_chance = {
 			factor = 1
 		}
-		if = {
-			limit = {
-				SLO = { owns_state = 1133 }
-			}
-			transfer_state = 1133
-		}
 		add_political_power = 10
 		army_experience = 10
 		add_mastery = {

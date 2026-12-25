@@ -641,7 +641,6 @@ germany_formable_category = {
 			original_tag = HAN # Hannover
 			original_tag = HES # Hesse
 			original_tag = RHI # Rhineland 
-			original_tag = BAD # Baden
 			original_tag = WUR # Wurtemmburg
 			original_tag = BAY # Bavaria
 			original_tag = THU # Thuringia

@@ -6127,9 +6127,6 @@
 						NOT = {
 							state = 980
 						}
-						NOT = {
-							state = 1082
-						}
 					}
 					prioritize = { 977 }
 					add_extra_state_shared_building_slots = 2	
@@ -6159,9 +6156,6 @@
 						is_fully_controlled_by = BEL
 						NOT = {
 							state = 980
-						}
-						NOT = {
-							state = 1082
 						}
 					}
 					prioritize = { 977 }

@@ -6109,13 +6109,6 @@
 				add_claim_by = ROOT
 			}
 
-			IF = {
-				limit = {
-					1082 = { is_owned_by = BEL }
-				}
-				1082 = { add_claim_by = ROOT }
-			}
-
 			custom_effect_tooltip = generic_skip_one_line_tt
 
 			create_wargoal = {
@@ -6266,7 +6259,6 @@
 					add_state_claim = 7
 					add_state_claim = 35
 					add_state_claim = 36
-					add_state_claim = 1082
 					add_to_faction = ROOT
 				}
 				ROOT = {
@@ -8378,18 +8370,6 @@
 				}
 				puppet = AUS
 			}
-			if = { #set up Baden puppet
-				limit = {
-					978 = {
-						is_owned_or_subject_trigger = yes
-					}
-				}
-				BAD = {
-					transfer_state = 978
-					add_state_core = 978
-				}
-				puppet = BAD
-			}
 			if = { #set up Wurtemberg puppet
 				limit = {
 					50 = {
@@ -8519,7 +8499,6 @@
 								tag = SAX
 								tag = HAN
 								tag = SHL
-								tag = BAD
 								tag = WUR
 								tag = CZE
 							}

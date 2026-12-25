@@ -15,7 +15,6 @@ CZE_ckd_organization = {
 	allowed = {	
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = RKH
 			AND = {
 				tag = ETH 
@@ -127,7 +126,6 @@ CZE_tatra_organization = {
 	allowed = {
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = RKH
 			tag = POL
 		}
@@ -198,7 +196,6 @@ CZE_skoda_armor_organization = {
 		OR = {
 			tag = CZE
 			tag = SLO
-			tag = MRV
 			AND = {
 				tag = ETH 
 				has_dlc = "By Blood Alone"
@@ -332,7 +329,6 @@ CZE_skoda_plzen_tank_destroyer_organization = {
 	allowed = {
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = AUS
 			tag = SLO
 			tag = POL
@@ -568,7 +564,6 @@ CZE_skoda_shipyards_organization = {
 	allowed = { 
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = RKH
 		}
 	}
@@ -600,7 +595,6 @@ CZE_avia_organization = {
 	allowed = { 
 		OR = {
 			tag = CZE 
-			tag = MRV
 			AND = {
 				tag = ETH
 				has_dlc = "By Blood Alone"
@@ -722,7 +716,6 @@ CZE_ckd_praga_organization = {
 	allowed = { 
 		OR = {
 			tag = CZE
-			tag = MRV
 			AND = {
 				tag = ETH 
 				has_dlc = "By Blood Alone"
@@ -903,7 +896,6 @@ CZE_aero_organization = {
 	allowed = {
 		OR = {
 			original_tag = CZE
-			tag = MRV
 			tag = RKH
 		}
 	}
@@ -1004,7 +996,6 @@ CZE_letov_organization = {
 	allowed = { 
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = SLO
 			tag = RKH
 		}
@@ -1096,7 +1087,6 @@ CZE_benees_mraz_organization = {
 		has_dlc = "Peace For Our Time"
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = RKH
 		}
 	}
@@ -1185,10 +1175,7 @@ CZE_zlin_aircraft_organization = {
 	icon = GFX_idea_CZE_zlin_aircraft
 	allowed = {
 		has_dlc = "Peace For Our Time"
-		OR = {
-			tag = CZE
-			tag = MRV
-		}
+		tag = CZE
 	}
 
 	add_trait = {
@@ -1424,7 +1411,6 @@ CZE_zbrojovka_brno_organization = {
 	allowed = {
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = RKH
 			AND = {
 				has_dlc = "Peace For Our Time"
@@ -1545,7 +1531,6 @@ CZE_ceska_zbrojovka_uhersky_brod_organization = {
 		OR = {
 			tag = CZE
 			tag = SLO
-			tag = MRV
 			tag = GER
 			tag = RKH
 			tag = POL
@@ -1747,7 +1732,6 @@ CZE_skoda_artillery_organization = {
 		OR = {
 			tag = CZE 
 			tag = SLO
-			tag = MRV
 			tag = RKH
 			AND = {
 				tag = ETH
@@ -1899,7 +1883,6 @@ CZE_praga_organization = {
 	allowed = {
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = RKH
 		}
 	}
@@ -1981,7 +1964,6 @@ CZE_ringhoffer_tatra_organization = {
 	allowed = {	
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = RKH
 		}
 	}
@@ -2062,7 +2044,6 @@ CZE_zbrojovka_vsetin_organization = {
 		has_dlc = "Peace For Our Time"
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = POL
 			tag = RKH
 		}
@@ -2143,7 +2124,6 @@ CZE_CKD_plzen_organization = {
 		has_dlc = "Peace For Our Time"
 		OR = {
 			tag = CZE
-			tag = MRV
 			tag = POL
 		}
 	}

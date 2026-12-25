@@ -42,20 +42,6 @@ country_event = {
 		every_army_leader = {
 			set_nationality = CHI
 		}
-		SIC = { 
-			SIC_liu_wenhui = { set_nationality = XIK }
-			release = XIK
-			add_field_marshal_role = {
-				character = SIC_liu_wenhui
-				traits={ harsh_leader }
-				skill=2
-				attack_skill=3
-				defense_skill=1
-				planning_skill=1
-				logistics_skill=2
-				legacy_id=-1
-			}
-		}
 		CHI = { 
 			annex_country = {
     			target = SIC
@@ -76,14 +62,6 @@ country_event = {
 					SIC = { has_autonomy_state = autonomy_sea_integrated_warlord_subject }
 				}
 				add_faction_influence_ratio = 0.1
-			}
-		}
-		XIK = { 
-			if = {
-				limit = {
-					has_character = SIC_liu_wenhui
-				}
-				promote_character = SIC_liu_wenhui
 			}
 		}
 	}
@@ -4148,19 +4126,6 @@ country_event = {
 	option = {
 		name = tsr_sichuan_border_war.1.a
 		trigger = {
-			tag = XIK
-		}
-
-		transfer_state = 601
-		601 = {
-			add_core_of = CHI
-			add_core_of = PRC
-			add_core_of = XIK
-		}
-	}
-	option = {
-		name = tsr_sichuan_border_war.1.a
-		trigger = {
 			original_tag = SIC
 		}
 
@@ -4176,10 +4141,7 @@ country_event = {
 		name = tsr_sichuan_border_war.1.b
 		trigger = {
 			NOT = {
-				OR = {
-					original_tag = SIC
-					tag = XIK
-				}
+				original_tag = SIC
 			}
 		}
 		effect_tooltip = {
@@ -4199,14 +4161,6 @@ country_event = {
 	option = {
 		name = tsr_sichuan_border_war.2.a
 		trigger = {
-			tag = XIK
-		}
-
-		army_experience = 25
-	}
-	option = {
-		name = tsr_sichuan_border_war.2.a
-		trigger = {
 			original_tag = SIC
 		}
 
@@ -4217,10 +4171,7 @@ country_event = {
 		name = tsr_sichuan_border_war.2.b
 		trigger = {
 			NOT = {
-				OR = {
-					original_tag = SIC
-					tag = XIK
-				}
+				original_tag = SIC
 			}
 		}
 		add_political_power = 25

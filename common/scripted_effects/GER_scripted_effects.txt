@@ -1396,31 +1396,9 @@ GER_set_array_of_sudetenland_targeted_states = {
 	}
 	if = {
 		limit = {
-			controls_state = 1134
-		}
-		1134 = {
-			add_to_array = {
-				array = PREV.sudetenland_states_for_wargoal
-				value = THIS
-			}
-		}
-	}
-	if = {
-		limit = {
 			controls_state = 74
 		}
 		74 = {
-			add_to_array = {
-				array = PREV.sudetenland_states_for_wargoal
-				value = THIS
-			}
-		}
-	}
-	if = {
-		limit = {
-			controls_state = 1135
-		}
-		1135 = {
 			add_to_array = {
 				array = PREV.sudetenland_states_for_wargoal
 				value = THIS
@@ -1508,11 +1486,9 @@ GER_setup_GER_sphere_of_influence_array = { #REMEMBER to update the focus toolti
 						#CZECHIA
 						state = 69
 						state = 972
-						state = 1134
 						state = 9
 						state = 75
 						state = 74
-						state = 1135
 						state = 72
 					}
 				}

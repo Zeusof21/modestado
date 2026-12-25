@@ -3505,7 +3505,6 @@ CHL_hispanic_unity_decisions = {
 			controls_state = 379
 			controls_state = 380
 			controls_state = 382
-			controls_state = 1090
 
 		}
 
@@ -3544,7 +3543,6 @@ CHL_hispanic_unity_decisions = {
 						state = 379
 						state = 380
 						state = 382
-						state = 1090
 					}
 				}
 				add_core_of = ROOT
@@ -7730,7 +7728,6 @@ CHL_mapuche_nationalism_decisions = {
 				state = 488
 				state = 939
 				state = 969
-				state = 1091
 			}
 		}
 
@@ -7768,15 +7765,6 @@ CHL_mapuche_nationalism_decisions = {
 					}
 
 					687 = {
-						controller = {
-							OR = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-
-					1091 = {
 						controller = {
 							OR = {
 								tag = ROOT
@@ -7846,7 +7834,6 @@ CHL_mapuche_nationalism_decisions = {
 							state = 488
 							state = 939
 							state = 969
-							state = 1091
 						}
 					}
 					add_core_of = SUR
@@ -8457,7 +8444,6 @@ CHL_mapuche_nationalism_decisions = {
 				state = 386
 				state = 385
 				state = 378
-				state = 1090
 				state = 379
 				state = 387
 				state = 388
@@ -8535,15 +8521,6 @@ CHL_mapuche_nationalism_decisions = {
 						}
 
 						378 = {
-							controller = {
-								OR = {
-									is_subject_of = ROOT
-									tag = ROOT
-								}
-							}
-						}
-
-						1090 = {
 							controller = {
 								OR = {
 									is_subject_of = ROOT
@@ -8929,7 +8906,6 @@ CHL_mapuche_nationalism_decisions = {
 							state = 386
 							state = 385
 							state = 378
-							state = 1090
 							state = 379
 							state = 387
 							state = 388
@@ -10414,7 +10390,6 @@ CHL_monarchist_decisions = {
 				state = 488
 				state = 939
 				state = 969
-				state = 1091
 			}
 		}
 
@@ -10452,15 +10427,6 @@ CHL_monarchist_decisions = {
 					}
 
 					687 = {
-						controller = {
-							OR = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-
-					1091 = {
 						controller = {
 							OR = {
 								tag = ROOT
@@ -10523,7 +10489,6 @@ CHL_monarchist_decisions = {
 						state = 488
 						state = 939
 						state = 969
-						state = 1091
 					}
 
 					controller = {

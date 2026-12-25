@@ -2968,11 +2968,6 @@ SOV_approach_sinkiang_diplomacy_effect = {
 			id = HBC		
 			value = -5
 		}
-		add_ai_strategy = {
-			type = alliance
-			id = XIK		
-			value = -5
-		}
 	}
 }
 

@@ -290,13 +290,7 @@ ideas = {
 					972 = {
 						is_controlled_by = ROOT
 					}
-					1134 = {
-						is_controlled_by = ROOT
-					}
 					74 = {
-						is_controlled_by = ROOT
-					}
-					1135 = {
 						is_controlled_by = ROOT
 					}
 				}

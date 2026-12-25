@@ -499,7 +499,6 @@ country_event = { #Triggers MUN_czech.2
 			original_tag = HAN
 			original_tag = SHL
 			original_tag = RHI
-			original_tag = BAD
 			original_tag = WUR
 			original_tag = KSH
 			original_tag = MEK
@@ -516,13 +515,6 @@ country_event = { #Triggers MUN_czech.2
 			original_tag_to_check = CZE
 			has_idea = CZE_sudeten_german_quandary
 			is_neighbor_of = ROOT
-			OR = {
-				controls_state = 69 #North Sudetenland
-				controls_state = 972 #South Sudetenland
-				controls_state = 1134 #Znojmo
-				controls_state = 74 #Czeske Slezsko
-				controls_state = 1135 #Svirovy
-			}
 		}
 		NOT = {
 			any_country_with_original_tag = { #Can't already be at war
@@ -678,13 +670,6 @@ country_event = {
 				original_tag_to_check = CZE
 				limit = {
 					has_idea = CZE_sudeten_german_quandary
-					OR = {
-						controls_state = 69 #North Sudetenland
-						controls_state = 972 #South Sudetenland
-						controls_state = 1134 #Znojmo
-						controls_state = 74 #Czeske Slezsko
-						controls_state = 1135 #Svirovy
-					}
 				}
 				country_event = { id = MUN_czech.3 }
 				every_country = {
@@ -753,13 +738,6 @@ country_event = {
 				original_tag_to_check = CZE
 				limit = {
 					has_idea = CZE_sudeten_german_quandary
-					OR = {
-						controls_state = 69 #North Sudetenland
-						controls_state = 972 #South Sudetenland
-						controls_state = 1134 #Znojmo
-						controls_state = 74 #Czeske Slezsko
-						controls_state = 1135 #Svirovy
-					}
 				}
 				country_event = { id = MUN_czech.3 hours = 2 }
 				every_country = {
@@ -831,39 +809,11 @@ country_event = {
 			}
 			if = {
 				limit = {
-					1134 = {
-						is_controlled_by = ROOT
-					}
-				}
-				1134 = {
-					add_core_of = SDL
-					add_dynamic_modifier = { 
-						modifier = CZE_sudetenland_paramilitaries_modifier
-						scope = ROOT
-					}
-				}
-			}
-			if = {
-				limit = {
 					74 = {
 						is_controlled_by = ROOT
 					}
 				}
 				74 = {
-					add_core_of = SDL
-					add_dynamic_modifier = { 
-						modifier = CZE_sudetenland_paramilitaries_modifier
-						scope = ROOT
-					}
-				}
-			}
-			if = {
-				limit = {
-					1135 = {
-						is_controlled_by = ROOT
-					}
-				}
-				1135 = {
 					add_core_of = SDL
 					add_dynamic_modifier = { 
 						modifier = CZE_sudetenland_paramilitaries_modifier
@@ -925,13 +875,6 @@ country_event = {
 		effect_tooltip = {
 			every_controlled_state = {
 				limit = {
-					OR = {
-						state = 74
-						state = 1135
-						state = 972
-						state = 1134
-						state = 69
-					}
 				}
 				add_dynamic_modifier = { modifier = CZE_sudetenland_paramilitaries_modifier }
 			}	
@@ -1467,20 +1410,6 @@ country_event = {
 		}
 		every_owned_state = {
 			limit = {
-				OR = {
-					state = 102
-					state = 853
-					state = 736
-					state = 852	#never theirs, but avoids Italian exclave
-					#state = 160	#partially theirs, but only the northern 1/3rd
-					state = 1095
-					state = 1096
-					state = 1097
-					state = 1098
-					state = 1101
-					state = 1102
-					state = 1103
-				}
 			}
 			transfer_state_to = CZE
 		}
@@ -1705,26 +1634,6 @@ country_event = {	#Czechoslovakia invites country that claims its territory into
 	option = {		#we want that land - probably needs a trigger
 		name = MUN_czech.1009.b
 		trigger = {
-			OR = {
-				AND = {
-					original_tag = HUN
-					FROM = {
-						owns_state = 664
-					}
-				}
-				AND = {
-					original_tag = HUN
-					FROM = {
-						owns_state = 1132
-					}
-				}
-				AND = {
-					original_tag = POL
-					FROM = {
-						owns_state = 72
-					}
-				}
-			}
 		}
 		FROM = {
 			country_event = MUN_czech.1013
@@ -1749,15 +1658,6 @@ country_event = {	#Czechoslovakia invites country that claims its territory into
 					}
 				}
 				transfer_state = 664
-			}
-			if = {
-				limit = {
-					original_tag = HUN
-					FROM = {
-						owns_state = 1132
-					}
-				}
-				transfer_state = 1132
 			}
 			FROM = {
 				add_to_faction = ROOT
@@ -2119,17 +2019,6 @@ country_event = {
 				#origin event checks that they own it
 			}
 			664 = {
-				transfer_state_to = FROM
-			}
-		}
-		else_if = {
-			limit = {
-				FROM = {
-					original_tag = HUN
-				}
-				#origin event checks that they own it
-			}
-			1132 = {
 				transfer_state_to = FROM
 			}
 		}
@@ -4145,103 +4034,6 @@ country_event = {
 		ai_chance = {
 			base = 1
 		}
-		if = {
-			limit = {
-				has_country_flag = CZE_hlinka_guard_forms_due_to_the_fall_of_the_republic
-			}
-			if = {
-				limit = {
-					NOT = {
-						has_cosmetic_tag = CZE_fall_of_the_republic
-					}
-				}
-				set_country_flag = achievement_became_second_cze_republic
-				set_cosmetic_tag = CZE_second_republic
-			}
-			set_country_flag = CZE_gave_in_to_hlinka_guard
-			release_autonomy = {
-    			target = SLO
-    			autonomy_state = autonomy_integrated_puppet
-    			freedom_level = 0.25
-			}
-			hidden_effect = {
-				if = {
-					limit = {
-						has_country_flag = CZE_hlinka_guard_forms_due_to_the_fall_of_the_republic
-						has_war = no
-					}
-					SLO = {
-						set_popularities = {
-							democratic = 5
-							fascism = 90
-							communism = 5
-						}
-						set_politics = { #Yeah man the elections we just had we're very legit, why do you ask?
-							ruling_party = fascism
-						}
-					}
-				}
-				#Giving CZE it's core back - patch 1.18.2 handles it, but it is better this way to keep the core order as the first core is preferred by the AI on a peace conference
-				if = {
-					limit = {
-						70 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					70 = {
-						remove_core_of = SLO
-						add_core_of = CZE
-						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-					}
-				}
-				if = {
-					limit = {
-						71 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					71 = {
-						remove_core_of = SLO
-						add_core_of = CZE
-						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-					}
-				}
-				if = {
-					limit = {
-						1133 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					1133 = {
-						remove_core_of = SLO
-						remove_claim_by = RUT
-						add_core_of = CZE
-						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-						add_claim_by = RUT
-					}
-				}
-				if = {
-					limit = {
-						664 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					664 = {
-						remove_core_of = SLO
-						add_core_of = CZE
-						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-					}
-				}
-			}
-		}
 		else = {
 			hidden_effect = {
 			release_autonomy = {
@@ -4279,22 +4071,6 @@ country_event = {
 				}
 				if = {
 					limit = {
-						1133 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					1133 = {
-						remove_core_of = SLO
-						remove_claim_by = RUT
-						add_core_of = CZE
-						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-						add_claim_by = RUT
-					}
-				}
-				if = {
-					limit = {
 						664 = {
 							NOT = {
 								is_core_of = CZE
@@ -4320,104 +4096,6 @@ country_event = {
 			has_war = no
 			is_ai = no
 			has_country_flag = CZE_hlinka_guard_forms_due_to_the_fall_of_the_republic
-		}
-		if = {
-			limit = {
-				has_country_flag = CZE_hlinka_guard_forms_due_to_the_fall_of_the_republic
-			}
-			if = {
-				limit = {
-					NOT = {
-						has_cosmetic_tag = CZE_fall_of_the_republic
-					}
-				}
-				set_country_flag = achievement_became_second_cze_republic
-				set_cosmetic_tag = CZE_second_republic
-			}
-			set_country_flag = CZE_gave_in_to_hlinka_guard
-			release_autonomy = {
-    			target = SLO
-    			autonomy_state = autonomy_integrated_puppet
-    			freedom_level = 0.25
-			}
-			hidden_effect = {
-				if = {
-					limit = {
-						has_country_flag = CZE_hlinka_guard_forms_due_to_the_fall_of_the_republic
-						has_war = no
-					}
-					SLO = {
-						inherit_technology = CZE #Doing this now so it's not a massive popup later during Germany.55 event
-						set_popularities = {
-							democratic = 5
-							fascism = 90
-							communism = 5
-						}
-						set_politics = { #Yeah man the elections we just had we're very legit, why do you ask?
-							ruling_party = fascism
-						}
-					}
-				}
-				#Giving CZE it's core back
-				if = {
-					limit = {
-						70 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					70 = {
-						remove_core_of = SLO
-						add_core_of = CZE
-						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-					}
-				}
-				if = {
-					limit = {
-						71 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					71 = {
-						remove_core_of = SLO
-						add_core_of = CZE
-						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-					}
-				}
-				if = {
-					limit = {
-						1133 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					1133 = {
-						remove_core_of = SLO
-						remove_claim_by = RUT
-						add_core_of = CZE
-						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-						add_claim_by = RUT
-					}
-				}
-				if = {
-					limit = {
-						664 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					664 = {
-						remove_core_of = SLO
-						add_core_of = CZE
-						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-					}
-				}
-			}
 		}
 		else = {
 			hidden_effect = {
@@ -4452,22 +4130,6 @@ country_event = {
 						remove_core_of = SLO
 						add_core_of = CZE
 						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-					}
-				}
-				if = {
-					limit = {
-						1133 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					1133 = {
-						remove_core_of = SLO
-						remove_claim_by = RUT
-						add_core_of = CZE
-						add_core_of = SLO #keep the order so CZE is preferred at a peace conference
-						add_claim_by = RUT
 					}
 				}
 				if = {
@@ -6000,75 +5662,6 @@ country_event = { #Now Ruthenian wants out
 		}
 		trigger = {
 			has_war = no
-		}
-		if = {
-			limit = {
-				RUT = {
-					exists = no
-				}
-				73 = {
-					is_fully_controlled_by = ROOT
-				}
-			}
-			release_autonomy = {
-    			target = RUT
-    			autonomy_state = autonomy_integrated_puppet
-    			freedom_level = 0.5
-			}
-			hidden_effect = {
-				#Giving CZE it's core back
-				if = {
-					limit = {
-						73 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					73 = {
-						remove_core_of = RUT
-						remove_core_of = UKR
-						add_core_of = CZE
-						add_core_of = RUT #keep the order so CZE is preferred at a peace conference
-						add_core_of = UKR
-					}
-				}
-				if = {
-					limit = {
-						1132 = {
-							NOT = {
-								is_core_of = CZE
-							}
-						}
-					}
-					1132 = {
-						remove_core_of = RUT
-						remove_core_of = UKR
-						add_core_of = CZE
-						add_core_of = RUT #keep the order so CZE is preferred at a peace conference
-						add_core_of = UKR
-					}
-				}
-				RUT = {
-					#add_ideas = CZE_back_against_the_mountains_RUT Set in history file
-					set_popularities = {
-						democratic = 76
-						fascism = 9
-						communism = 14
-						neutrality = 1
-					}
-					set_politics = { #No one is listening to me :(
-						ruling_party = democratic 
-					}
-					#load_oob = "RUT_fall_of_the_republic"
-					if = {
-						limit = {
-							num_of_military_factories < 1
-						}
-						add_offsite_building = { type = arms_factory level = 1 }
-					}
-				}
-			}
 		}
 	}
 

@@ -1267,17 +1267,6 @@ ITA_missiolinis = {
 					}
 				}
 			}
-			1129 = { #NORTH ALBANIA
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = {
-						is_subject_of = ROOT
-						hidden_trigger = { #To prevent unnecessary overcrowding
-							has_full_control_of_state = PREV
-						}
-					}
-				}
-			}
 		}
 
 		activation = {
@@ -1325,7 +1314,7 @@ ITA_missiolinis = {
 		}
 
 		available = { #GOAL
-			1106 = { #DALMATIA
+			103 = { #DALMATIA
 				OR = {
 					is_fully_controlled_by = ROOT
 					controller = {
@@ -6173,9 +6162,6 @@ ITA_diplomacy_balkan_decision_category = {
 			934 = {
 				is_controlled_by = ITA
 			}
-			1129 = {
-				is_controlled_by = ITA
-			}
 		}
 
 		visible = {
@@ -6200,47 +6186,6 @@ ITA_diplomacy_balkan_decision_category = {
 				transfer_state = 44
 				transfer_state = 805
 				transfer_state = 934
-				transfer_state = 1129
-				IF = {
-					limit = {
-						1118 = {
-							is_controlled_by = ITA
-						}
-					}
-					transfer_state = 1118
-				}
-				IF = {
-					limit = {
-						1120 = {
-							is_controlled_by = ITA
-						}
-					}
-					transfer_state = 1120
-				}
-				IF = {
-					limit = {
-						1121 = {
-							is_controlled_by = ITA
-						}
-					}
-					transfer_state = 1121
-				}
-				IF = {
-					limit = {
-						1122 = {
-							is_controlled_by = ITA
-						}
-					}
-					transfer_state = 1122
-				}
-				IF = {
-					limit = {
-						1124 = {
-							is_controlled_by = ITA
-						}
-					}
-					transfer_state = 1124
-				}
 				IF = {
 					limit = {
 						802 = {
@@ -6248,14 +6193,6 @@ ITA_diplomacy_balkan_decision_category = {
 						}
 					}
 					transfer_state = 802
-				}
-				IF = {
-					limit = {
-						1128 = {
-							is_controlled_by = ITA
-						}
-					}
-					transfer_state = 1128
 				}
 				IF = {
 					limit = {
@@ -6267,25 +6204,7 @@ ITA_diplomacy_balkan_decision_category = {
 				}
 				add_ideas = ITA_ALB_italian_settlers
 			}
-			1118 = {
-				add_core_of = ALB
-			}
-			1120 = {
-				add_core_of = ALB
-			}
-			1121 = {
-				add_core_of = ALB
-			}
-			1122 = {
-				add_core_of = ALB
-			}
-			1124 = {
-				add_core_of = ALB
-			}
 			802 = {
-				add_core_of = ALB
-			}
-			1128 = {
 				add_core_of = ALB
 			}
 			970 = {
@@ -6340,14 +6259,6 @@ ITA_diplomacy_balkan_decision_category = {
 			}
 			hidden_effect = {
 				set_country_flag = ITA_established_albania
-				1118 = { remove_claim_by = ALB }
-				1120 = { remove_claim_by = ALB }
-				1121 = { remove_claim_by = ALB }
-				1122 = { remove_claim_by = ALB }
-				1124 = { remove_claim_by = ALB }
-				802 = { remove_claim_by = ALB }
-				1128 = { remove_claim_by = ALB }
-				970 = { remove_claim_by = ALB }
 			}
 		}
 	}
@@ -6403,18 +6314,6 @@ ITA_diplomacy_balkan_decision_category = {
 		complete_effect = {
 			MNT = {
 				transfer_state = 105
-			}
-			IF = {
-				limit = {
-					1119 = { is_controlled_by = ITA }
-				}
-				MNT = { transfer_state = 1119 }
-			}
-			IF = {
-				limit = {
-					1123 = { is_controlled_by = ITA }
-				}
-				MNT = { transfer_state = 1123 }
 			}
 			IF = {
 				limit = {
@@ -6574,18 +6473,10 @@ ITA_diplomacy_balkan_decision_category = {
 				}
 				OR = {
 					controls_state = 163
-					controls_state = 1106
-					controls_state = 1108
-					controls_state = 1109
-					controls_state = 1110
 					any_subject_country = {
 						is_ai = yes
 						OR = {
 							controls_state = 163
-							controls_state = 1106
-							controls_state = 1108
-							controls_state = 1109
-							controls_state = 1110
 						}
 					}
 				}
@@ -6676,7 +6567,7 @@ ITA_diplomacy_balkan_decision_category = {
 				}
 			}
 			OR = {
-				1129 = {
+				44 = {
 					is_controlled_by = ITA
 				}
 				ITA = {
@@ -6684,7 +6575,7 @@ ITA_diplomacy_balkan_decision_category = {
 						controls_state = 44
 					}
 				}
-				1108 = {
+				103 = {
 					is_controlled_by = ITA
 				}
 			}
@@ -7357,18 +7248,10 @@ ITA_vallo_alpino_del_littorio_dec_cat = {
 						level < 10
 					}
 				}
-				1101 = { #EAST ISTRIA
+				852 = { #ISTRIA
 					any_province_building_level = {
 						province = {
-							id = 13424
-						}
-						building = bunker
-						level < 10
-					}
-				}
-				1102 = { #FIUME
-					any_province_building_level = {
-						province = {
+							id = 11735
 							id = 11564
 						}
 						building = bunker
@@ -7381,8 +7264,7 @@ ITA_vallo_alpino_del_littorio_dec_cat = {
 		available = {
 			has_full_control_of_state = 160 #VENETO
 			has_full_control_of_state = 736 #LITORALE
-			has_full_control_of_state = 1101 #EAST ISTRIA
-			has_full_control_of_state = 1102 #FIUME
+			has_full_control_of_state = 852 #ISTRIA
 			NOT = { has_country_flag = ITA_vallo_alpino_project_ongoing_flag }
 		}
 
@@ -7404,8 +7286,6 @@ ITA_vallo_alpino_del_littorio_dec_cat = {
 				NOT = { has_full_control_of_state = 160 } #TRENTINO
 				NOT = { has_full_control_of_state = 736 } #ALTO ADIGE
 				NOT = { has_full_control_of_state = 852 } #ISTRIA
-				NOT = { has_full_control_of_state = 1101 } #EAST ISTRIA
-				NOT = { has_full_control_of_state = 1102 } #FIUME
 			}
 		}
 
@@ -7449,21 +7329,12 @@ ITA_vallo_alpino_del_littorio_dec_cat = {
 						instant_build = yes
 					}
 				}
-				1101 = { #EAST ISTRIA
+				852 = { #ISTRIA
 					add_building_construction = {
 						type = bunker
 						level = 2
 						province = {
-							id = 13424
-						}
-						instant_build = yes
-					}
-				}
-				1102 = { #FIUME
-					add_building_construction = {
-						type = bunker
-						level = 2
-						province = {
+							id = 11735
 							id = 11564
 						}
 						instant_build = yes

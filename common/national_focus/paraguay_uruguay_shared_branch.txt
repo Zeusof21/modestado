@@ -1948,7 +1948,6 @@
 					}
 				}
 			}
-			1091 = { is_controlled_by = ROOT }
 			687 = { is_controlled_by = ROOT }
 			309 = { is_controlled_by = ROOT }
 			310 = { is_controlled_by = ROOT }

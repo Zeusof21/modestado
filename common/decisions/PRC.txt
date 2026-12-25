@@ -1541,7 +1541,7 @@ PRC_anti_japanese_expedition = {
 			custom_trigger_tooltip = {
 				tooltip = PRC_uprising_is_available
 				any_country_with_original_tag_of = {
-					target = { EHB MAN MEN JAP }
+					target = { MAN MEN JAP }
 					any_controlled_state = {
 						PRC_is_infiltrated_by_ROOT = yes
 					}
@@ -6982,7 +6982,6 @@ PRC_war_of_resistance_cat = {
 							NOT = { has_war_with = KHM }
 							NOT = { has_war_with = KUM }
 							NOT = { has_war_with = HBC }
-							NOT = { has_war_with = XIK }
 						}
 					}
 				}

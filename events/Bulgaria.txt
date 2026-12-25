@@ -82,15 +82,6 @@ country_event = {
 			}
 			transfer_state = 803
 		}
-		if = {
-			limit = {
-				OR = {
-					1127 = { is_owned_by = YUG }
-					1127 = { is_owned_by = GER }
-				}
-			}
-			transfer_state = 1127
-		}
 	}
 }
 

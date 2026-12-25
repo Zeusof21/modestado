@@ -900,7 +900,6 @@ on_actions = {
 							state = 310
 							state = 309
 							state = 687
-							state = 1091
 							state = 488
 							state = 939
 							state = 969
@@ -1560,7 +1559,6 @@ on_actions = {
 					delete_unit = { state = 551 }
 					delete_unit = { state = 547 }
 					delete_unit = { state = 546 }
-					delete_unit = { state = 1094 }
 					delete_unit = { state = 558 }
 					delete_unit = { state = 274 }
 					release = EGY
@@ -2517,14 +2515,6 @@ on_actions = {
 				852 = {
 					remove_core_of = YUG
 				}
-				1095 = { remove_claim_by = YUG }
-				1096 = { remove_core_of = YUG }
-				1097 = { remove_core_of = YUG }
-				1098 = { remove_core_of = YUG }
-				1101 = { remove_core_of = YUG }
-				1102 = { remove_core_of = YUG }
-				1103 = { remove_core_of = YUG }
-				1107 = { remove_core_of = YUG }
 				YUG = {
 					release = SLV
 					release = BOS
@@ -3039,7 +3029,6 @@ on_actions = {
 					release = THU
 					release = HES
 					release = RHI
-					release = BAD
 					release = WUR
 					release = BAY
 

@@ -473,13 +473,6 @@ ITA_is_north_eastern_state_for_cw = {
 		state = 160 #VENETO
 		state = 736 #LITORALE
 		state = 852 #ISTRIA
-		state = 1095 #TRIESTE
-		state = 1096 #CAPODISTRIA
-		state = 1097 #VILLA DEL NEVOSO
-		state = 1098 #UMAGO
-		state = 1101 #EAST ISTRIA
-		state = 1102 #FIUME
-		state = 1103 #CHERSO-LUSSINO
 	}
 }
 

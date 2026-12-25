@@ -3516,7 +3516,7 @@ ideas = {
 			}
 
 			available = {
-				controls_state = 1095 #TRIESTE
+				controls_state = 736 #LITORALE (Trieste)
 				ITA_is_northern_designer = yes
 			}
 						
@@ -3542,7 +3542,7 @@ ideas = {
 			}
 
 			available = {
-				controls_state = 1095 #TRIESTE
+				controls_state = 736 #LITORALE (Trieste)
 				ITA_is_northern_designer_improved = yes
 			}
 						
@@ -4110,7 +4110,7 @@ ideas = {
 						has_idea = ITA_crda_improved
 					}
 				}
-				controls_State = 1095 #TRIESTE
+				controls_State = 736 #LITORALE (Trieste)
 				ITA_is_northern_designer = yes
 			}
 
@@ -4145,7 +4145,7 @@ ideas = {
 						has_idea = ITA_crda_improved
 					}
 				}
-				controls_State = 1095 #TRIESTE
+				controls_State = 736 #LITORALE (Trieste)
 				ITA_is_northern_designer_improved = yes
 			}
 

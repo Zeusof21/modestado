@@ -239,20 +239,6 @@ AUS_set_danubian_cosmetic_for_country = {
 		set_cosmetic_tag = BOS_AUS_danubian_state
 	}
 	ELSE_IF = {
-		limit = { original_tag = BNT }
-
-		drop_cosmetic_tag = yes
-
-		set_cosmetic_tag = BNT_AUS_danubian_state
-	}
-	ELSE_IF = {
-		limit = { original_tag = RUT }
-
-		drop_cosmetic_tag = yes
-
-		set_cosmetic_tag = RUT_AUS_danubian_state
-	}
-	ELSE_IF = {
 		limit = { original_tag = SLV }
 
 		drop_cosmetic_tag = yes
