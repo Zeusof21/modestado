@@ -64,7 +64,6 @@ peace_ai_desires = {
             FROM.FROM.FROM = {
                 OR = {
 			state = 73
-			state = 1132
                 }
             }
         }
@@ -80,7 +79,6 @@ peace_ai_desires = {
             FROM.FROM.FROM = {
                 OR = {
 			state = 73
-			state = 1132
                 }
             }
         }
@@ -107,7 +105,6 @@ peace_ai_desires = {
             FROM.FROM.FROM = {
                 OR = {
 			state = 73
-			state = 1132
                 }
             }
         }
@@ -143,7 +140,6 @@ peace_ai_desires = {
                     state = 722
                     state = 763
                     state = 766
-                    state = 1132
     		# Bulgaria
                     state = 48
                     state = 77
@@ -160,7 +156,6 @@ peace_ai_desires = {
                     state = 75
                     state = 664
                     state = 972
-                    state = 1133
     		# Hungary
                     state = 43
                     state = 154
@@ -237,36 +232,6 @@ peace_ai_desires = {
                     state = 852
                     state = 853
                     state = 970
-                    state = 1097
-                    state = 1099
-                    state = 1100
-                    state = 1101
-                    state = 1102
-                    state = 1104
-                    state = 1105
-                    state = 1106
-                    state = 1107
-                    state = 1108
-                    state = 1109
-                    state = 1110
-                    state = 1111
-                    state = 1112
-                    state = 1113
-                    state = 1114
-                    state = 1115
-                    state = 1116
-                    state = 1117
-                    state = 1118
-                    state = 1119
-                    state = 1120
-                    state = 1121
-                    state = 1122
-                    state = 1123
-                    state = 1124
-                    state = 1125
-                    state = 1126
-                    state = 1127
-                    state = 1128
                 }
             }
         }
@@ -296,40 +261,12 @@ peace_ai_desires = {
                     state = 44
                     state = 805
                     state = 934
-                    state = 1129
                 }
             }
         }
         ai_desire = -250
     }
     # Don't contest Trieste at all
-    soviet_litorale = {
-        peace_action_type = { puppet take_states liberate force_government }
-        enable = {
-			NOT = {
-				AND = {
-					has_global_flag = germany_capitulated
-					has_global_flag = germany_peaced_out
-				}
-			}
-            has_global_flag = yalta_agreed_flag
-            has_global_flag = YUG_revolt_fired
-            ROOT = {
-                original_tag = SOV
-                SOV = { has_war_with = GER }
-                NOT = { ENG = { has_war_with = SOV } }
-                NOT = { USA = { has_war_with = SOV } }
-            }
-            FROM.FROM.FROM = {
-                OR = {
-                    state = 1095
-                    state = 1096
-                    state = 1098
-                }
-            }
-        }
-        ai_desire = -250
-    }
     # Don't contest the allied sphere
     soviets_leave_allied_sphere = {
         peace_action_type = { puppet take_states liberate force_government }

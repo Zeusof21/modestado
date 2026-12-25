@@ -23,12 +23,6 @@ country_event = {
 						is_core_of = CRO
 						NOT = { state = 163 }
 						NOT = { state = 852 }
-						NOT = { state = 1100 }
-						NOT = { state = 1101 }
-						NOT = { state = 1102 }
-						NOT = { state = 1103 }
-						NOT = { state = 1107 }
-						NOT = { state = 1108 }
 					}
 				}
 				transfer_state_to = CRO
@@ -44,9 +38,6 @@ country_event = {
 						is_core_of = LBA
 						is_core_of = ETH
 						is_core_of = TUR
-						state = 1104
-						state = 1105
-						state = 1106
 						state = 853
 						state = 550
 						state = 908

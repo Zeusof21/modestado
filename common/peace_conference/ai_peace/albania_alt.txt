@@ -27,7 +27,6 @@ peace_ai_desires = {
                     state = 44
                     state = 805
                     state = 934
-                    state = 1129
                 }
             }
         }

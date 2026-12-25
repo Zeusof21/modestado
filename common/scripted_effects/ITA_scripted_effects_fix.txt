@@ -318,7 +318,7 @@ ITA_cw_manage_states_split_effect_alt = {
 			set_state_flag = ITA_cw_state_split
 			if = {
 				limit = {
-					state = 1095 #TRIESTE
+					state = 736 #LITORALE (Trieste)
 				}
 				ROOT = { set_variable = { ITA_cw_rsi_capital = PREV } }
 			}

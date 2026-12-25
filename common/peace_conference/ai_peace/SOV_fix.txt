@@ -18,7 +18,6 @@ peace_ai_desires = {
             FROM.FROM.FROM = {
                 OR = {
 			state = 664
-			state = 1132
 		}
             }
         }
@@ -45,38 +44,7 @@ peace_ai_desires = {
     }
 
     # Sobrance should be attached to Czechoslovakia
-    SOV_sob_fix = {
-        peace_action_type = { puppet }
-        enable = {
-            has_global_flag = yalta_agreed_flag
-            FROM = {
-                original_tag = CZE
-            }
-            ROOT = {
-                original_tag = SOV
-                SOV = { has_war_with = GER }
-            }
-            FROM.FROM.FROM = {
-		state = 1133
-            }
-        }
-        ai_desire = 250
-    }
     # and not taken
-    SOV_sob_fix2 = {
-        peace_action_type = { take_states }
-        enable = {
-            has_global_flag = yalta_agreed_flag
-            ROOT = {
-                original_tag = SOV
-                SOV = { has_war_with = GER }
-            }
-            FROM.FROM.FROM = {
-		state = 1133
-            }
-        }
-        ai_desire = -250
-    }
 
     # Vojvodina should be attached to Yugoslavia
     SOV_voi_fix = {

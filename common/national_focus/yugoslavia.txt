@@ -1,4 +1,4 @@
-focus_tree = {
+﻿focus_tree = {
 	id = yugoslavian_focus
 	
 	country = {
@@ -1150,7 +1150,125 @@ focus_tree = {
 		completion_reward = {
 			remove_ideas = YUG_idea_macedonian_opposition
 			remove_ideas = YUG_idea_serbian_general_staff
-			country_event = yugofocus.6
+			release_puppet = MAC
+			MAC = {
+				custom_effect_tooltip = create_two_units_tt
+			}
+			hidden_effect = {
+				MAC = { save_event_target_as = released_nation_target }
+				event_target:released_nation_target = {
+					division_template = {
+						name = "Yugoslavian Division"
+						priority = 1
+						division_names_group = YUG_INF_01
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+				
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+				
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Macedonian Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+				}
+			}
+			release_puppet = KOS 
+			KOS = {
+				custom_effect_tooltip = create_one_units_tt
+			}
+			hidden_effect = {
+				KOS = { save_event_target_as = released_nation_target }
+				event_target:released_nation_target = {
+					division_template = {
+						name = "Yugoslavian Division"
+						priority = 1
+						division_names_group = YUG_INF_01
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+				
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+				
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Kosovan Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+				}
+			}
+			release_puppet = MNT
+			MNT = {
+				custom_effect_tooltip = create_one_units_tt
+			}
+			hidden_effect = {
+				MNT = { save_event_target_as = released_nation_target }
+				event_target:released_nation_target = {
+					division_template = {
+						name = "Yugoslavian Division"
+						priority = 1
+						division_names_group = YUG_INF_01
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+				
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+				
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+					random_owned_controlled_state = {
+						limit = { PREV = { has_full_control_of_state = PREV } }
+						create_unit = {
+							division = "name = \"Montenegrin Division\" division_template = \"Yugoslavian Division\" start_experience_factor = 0.9" 
+							owner = PREV
+						}
+					}
+				}
+			}
+			set_autonomy = { target = MAC autonomy_state = autonomy_integrated_puppet }
+			set_autonomy = { target = KOS autonomy_state = autonomy_integrated_puppet }
+			set_autonomy = { target = MNT autonomy_state = autonomy_integrated_puppet }
+			
 		}
 	}
 	

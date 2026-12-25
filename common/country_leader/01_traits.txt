@@ -8,19 +8,7 @@ leader_traits = {
 		political_power_factor = 0.15
 	}
 
-	BNT_peacemaker_of_the_balkans = {
-		random = no
-		stability_factor = 0.1
-		political_power_gain = 0.15
-		conscription_factor = 0.05
-	}
 
-	BNT_steel_fisted_leader = {
-		random = no
-		resistance_target = -0.2
-		stability_factor = 0.05
-		political_power_gain = -0.08
-	}
 
 	liberal_grandee = {
 		random = no

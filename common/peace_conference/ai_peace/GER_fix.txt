@@ -101,8 +101,6 @@ peace_ai_desires = {
                 OR = {
                     state = 107
                     state = 108
-                    state = 1125
-                    state = 1126
                 }
             }
             ROOT = { original_tag = GER }
@@ -153,7 +151,6 @@ peace_ai_desires = {
                 OR = {
                     state = 106
                     state = 803
-                    state = 1127
                 }
             }
             ROOT = { original_tag = GER }
@@ -171,17 +168,9 @@ peace_ai_desires = {
             FROM.FROM.FROM = {
                 OR = {
                     state = 109
-                    state = 1112
-                    state = 1113
-                    state = 1111
                     state = 103
-                    state = 1115
-                    state = 1110
                     state = 804
-                    state = 1114
                     state = 104
-                    state = 1116
-                    state = 1117
                 }
             }
         }
@@ -216,15 +205,6 @@ peace_ai_desires = {
 				state = 914
 				state = 934
 				state = 970
-				state = 1118
-				state = 1119
-				state = 1120
-				state = 1121
-				state = 1122
-				state = 1123
-				state = 1124
-				state = 1128
-				state = 1129
 			}
 		}
         }
@@ -247,8 +227,6 @@ peace_ai_desires = {
            ROOT = { tag = GER }
            ROOT.FROM.FROM.FROM = {
                 OR = {
-			state = 1099
-			state = 1100
 			state = 45
                 }
             }
@@ -274,24 +252,8 @@ peace_ai_desires = {
                 OR = {
                     state = 163
                     state = 852
-                    state = 1098
-                    state = 1101
-                    state = 1104
-                    state = 1105
-                    state = 1106
-                    state = 1107
-                    state = 1108
                     state = 105
-                    state = 1118
-                    state = 1119
-                    state = 1120
-                    state = 1121
-                    state = 1122
-                    state = 1123
-                    state = 1124
-                    state = 1128
                     state = 934
-                    state = 1129
                 }
             }
         }
@@ -315,25 +277,9 @@ peace_ai_desires = {
            ROOT.FROM.FROM.FROM = {
                 OR = {
                     state = 109
-                    state = 1112
-                    state = 1113
-                    state = 1111
                     state = 103
-                    state = 1109
-                    state = 1110
-                    state = 1114
-                    state = 1115
-                    state = 1116
-                    state = 1117
-                    state = 1104
-                    state = 1105
-                    state = 1106
-                    state = 1108
                     state = 163
                     state = 852
-                    state = 1098
-                    state = 1101
-                    state = 1107
                 }
             }
         }
@@ -359,7 +305,6 @@ peace_ai_desires = {
                     state = 106
                     state = 970
                     state = 803
-                    state = 1127
                 }
             }
         }

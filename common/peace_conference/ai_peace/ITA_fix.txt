@@ -19,14 +19,6 @@ peace_ai_desires = {
 				state = 914
 				state = 934
 				state = 970
-				state = 1118
-				state = 1119
-				state = 1120
-				state = 1121
-				state = 1122
-				state = 1123
-				state = 1124
-				state = 1128
 			}
 		}
         }
@@ -43,8 +35,6 @@ peace_ai_desires = {
             FROM.FROM.FROM = {
                 OR = {
                     state = 45
-                    state = 1099
-                    state = 1100
                 }
             }
             ROOT = { original_tag = ITA }
@@ -63,7 +53,6 @@ peace_ai_desires = {
                 OR = {
                     state = 106
                     state = 803
-                    state = 1127
                 }
             }
             ROOT = { original_tag = ITA }
@@ -81,17 +70,9 @@ peace_ai_desires = {
             FROM.FROM.FROM = {
                 OR = {
                     state = 109
-                    state = 1112
-                    state = 1113
-                    state = 1111
                     state = 103
-                    state = 1115
-                    state = 1110
                     state = 804
-                    state = 1114
                     state = 104
-                    state = 1116
-                    state = 1117
                 }
             }
             ROOT = { original_tag = ITA }
@@ -121,15 +102,10 @@ peace_ai_desires = {
 				state = 102
 				state = 107
 				state = 108
-				state = 1125
-				state = 1126
 				state = 106
 				state = 803
-				state = 1127
 				state = 45
 				state = 764
-				state = 1099
-				state = 1100
                 	}
             	}
         }
@@ -149,17 +125,9 @@ peace_ai_desires = {
 		FROM.FROM.FROM = {
                 	OR = {
 				state = 109
-				state = 1112
-				state = 1113
-				state = 1111
 				state = 103
 				state = 104
 				state = 804
-				state = 1114
-				state = 1115
-				state = 1116
-				state = 1117
-				state = 1100
                 	}
             	}
         }
@@ -179,8 +147,6 @@ peace_ai_desires = {
                 	OR = {
 				state = 45
 				state = 764
-				state = 1099
-				state = 1100
                 	}
             	}
         }
@@ -200,7 +166,6 @@ peace_ai_desires = {
                 	OR = {
 				state = 106
 				state = 803
-				state = 1127
                 	}
             	}
         }

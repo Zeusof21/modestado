@@ -20,7 +20,6 @@ is_impossible_country_tag = {
 		tag = MEK
 		tag = SAX
 		tag = THU
-		tag = BAD
 		tag = WUR
 		tag = BAY
 		tag = KSH
@@ -37,10 +36,8 @@ is_impossible_country_tag = {
 		tag = CHU
 		tag = BSK
 		tag = MEL
-		tag = MRD
 		tag = UDM
 		tag = ABK
-		tag = KCH
 		tag = KBK
 		tag = NOA
 		tag = CIN
@@ -59,15 +56,11 @@ is_impossible_country_tag = {
 		tag = EVE
 		tag = FER
 		tag = VLA
-		tag = GUK
-		tag = TUG
-		tag = KMC
 		tag = CKK
 		tag = BYA
 		tag = YAK
 		tag = TAN
 		tag = ALT
-		tag = SIB
 		tag = KHA
 		tag = ANU
 # Western European indepence movements that aren't suppported by foreign nations atm
@@ -78,16 +71,11 @@ is_impossible_country_tag = {
 		tag = ADU
 		tag = OCC
 		tag = COR
-		tag = FLA
-		tag = WLL
 		tag = GRN
-		tag = FAR
 # Eastern European indepence movements that aren't suppported by foreign nations atm
 		tag = KOS
 		tag = MAC
 		tag = TRA
-		tag = BNT
-		tag = MRV
 # Italian states that nobody wants on a peace conference, Italians are able to release these by an alt focus
 		tag = LBV
 		tag = PAP
@@ -95,73 +83,11 @@ is_impossible_country_tag = {
 		tag = SPM
 		tag = TTS
 # Canadian states shouldn't be liberated
-		tag = ABT
-		tag = BRC
-		tag = MBA
-		tag = NBR
-		tag = NFL
-		tag = NSC
-		tag = ONT
-		tag = SKC
 # Mexican states shouldn't be liberated
 		tag = YUC
 		tag = RIG
-		tag = MCH
-		tag = MCI
-		tag = SON
 # US states shouldn't be liberated (Hawaii is an exception)
 		tag = PUE
-		tag = UAL
-		tag = UAK
-		tag = UAZ
-		tag = UAR
-		tag = UCA
-		tag = UCO
-		tag = UCT
-		tag = UDE
-		tag = UFL
-		tag = UGO
-		tag = UID
-		tag = UIL
-		tag = UIN
-		tag = UIA
-		tag = UJE
-		tag = UKS
-		tag = UKY
-		tag = ULA
-		tag = UME
-		tag = UMD
-		tag = UMA
-		tag = UMI
-		tag = UMN
-		tag = UMS
-		tag = UMO
-		tag = UMT
-		tag = UNE
-		tag = UNV
-		tag = UNG
-		tag = UNH
-		tag = UNJ
-		tag = UNM
-		tag = UNY
-		tag = UNC
-		tag = UND
-		tag = UOH
-		tag = UOK
-		tag = UOR
-		tag = UPA
-		tag = URI
-		tag = USC
-		tag = USD
-		tag = UTN
-		tag = UTX
-		tag = UUT
-		tag = UVT
-		tag = UVA
-		tag = UWA
-		tag = UWV
-		tag = UWI
-		tag = UWY
 # Welsh Argentina revolt isn't supported by anybody
 		tag = WLA
 # Chinese factions shouldn't be liberated (Hawaii is an exception)
@@ -180,8 +106,6 @@ is_impossible_country_tag = {
 		tag = KHM
 		tag = KUM
 		tag = HBC
-		tag = EHB
-		tag = XIK
 # Other Japanese tags shouldn't be liberated
 		tag = EZO
 		tag = OKN
@@ -239,14 +163,14 @@ is_turkestani_country_nokaz = {
 }
 is_idelural_country = {
 	OR = {
-		tag = TAT tag = CHU tag = BSK tag = MEL tag = MRD tag = UDM
-		original_tag = TAT original_tag = CHU original_tag = BSK original_tag = MEL original_tag = MRD original_tag = UDM
+ tag = TAT tag = CHU tag = BSK tag = MEL tag = UDM
+ original_tag = TAT original_tag = CHU original_tag = BSK original_tag = MEL original_tag = UDM
 	}
 }
 is_mountaineousrep_country = {
 	OR = {
-		tag = ABK tag = KCH tag = KBK tag = NOA tag = CIN tag = DAG
-		original_tag = ABK original_tag = KCH original_tag = KBK original_tag = NOA original_tag = CIN original_tag = DAG
+ tag = ABK tag = KBK tag = NOA tag = CIN tag = DAG
+ original_tag = ABK original_tag = KBK original_tag = NOA original_tag = CIN original_tag = DAG
 	}
 }
 is_transcaucasusia = {
@@ -275,50 +199,50 @@ is_siberian_finnish_country = {
 }
 is_fareastern_country = {
 	OR = {
-		tag = FER tag = VLA tag = GUK tag = TUG tag = KMC tag = CKK tag = BYA
-		original_tag = FER original_tag = VLA original_tag = GUK original_tag = TUG original_tag = KMC original_tag = CKK original_tag = BYA
+ tag = FER tag = VLA tag = CKK tag = BYA
+ original_tag = FER original_tag = VLA original_tag = CKK original_tag = BYA
 	}
 }
 is_fareastern_country_broader = {
 	OR = {
-		tag = FER tag = VLA tag = GUK tag = TUG tag = KMC tag = CKK tag = BYA tag = YAK tag = TAN tag = ALT
-		original_tag = FER original_tag = VLA original_tag = GUK original_tag = TUG original_tag = KMC original_tag = CKK original_tag = BYA original_tag = YAK original_tag = TAN original_tag = ALT
+ tag = FER tag = VLA tag = CKK tag = BYA tag = YAK tag = TAN tag = ALT
+ original_tag = FER original_tag = VLA original_tag = CKK original_tag = BYA original_tag = YAK original_tag = TAN original_tag = ALT
 	}
 }
 is_siberia_rest = {
 	OR = {
-		tag = SIB tag = KHA tag = ANU
-		original_tag = SIB original_tag = KHA original_tag = ANU
+ tag = KHA tag = ANU
+ original_tag = KHA original_tag = ANU
 	}
 }
 is_german_country = {
 	OR = {
-		tag = PRE tag = DNZ tag = HAN tag = HES tag = RHI tag = SHL tag = SIL tag = MEK tag = SAX tag = THU tag = BAD tag = WUR tag = BAY
-		original_tag = PRE original_tag = DNZ original_tag = HAN original_tag = HES original_tag = RHI original_tag = SCH original_tag = SIL original_tag = MEK original_tag = SAX original_tag = THU original_tag = BAD original_tag = WUR original_tag = BAY
+ tag = PRE tag = DNZ tag = HAN tag = HES tag = RHI tag = SHL tag = SIL tag = MEK tag = SAX tag = THU tag = WUR tag = BAY
+ original_tag = PRE original_tag = DNZ original_tag = HAN original_tag = HES original_tag = RHI original_tag = SCH original_tag = SIL original_tag = MEK original_tag = SAX original_tag = THU original_tag = WUR original_tag = BAY
 	}
 }
 is_german_country_broader = {
 	OR = {
-		tag = PRE tag = DNZ tag = HAN tag = HES tag = RHI tag = SCH tag = SIL tag = MEK tag = SAX tag = THU tag = BAD tag = WUR tag = BAY tag = KSH
-		original_tag = PRE original_tag = DNZ original_tag = HAN original_tag = HES original_tag = RHI original_tag = SCH original_tag = SIL original_tag = MEK original_tag = SAX original_tag = THU original_tag = BAD original_tag = WUR original_tag = BAY original_tag = KSH
+ tag = PRE tag = DNZ tag = HAN tag = HES tag = RHI tag = SCH tag = SIL tag = MEK tag = SAX tag = THU tag = WUR tag = BAY tag = KSH
+ original_tag = PRE original_tag = DNZ original_tag = HAN original_tag = HES original_tag = RHI original_tag = SCH original_tag = SIL original_tag = MEK original_tag = SAX original_tag = THU original_tag = WUR original_tag = BAY original_tag = KSH
 	}
 }
 is_usa_country = {
 	OR = {
-		tag = HAW tag = PUE tag = UAL tag = UAK tag = UAZ tag = UAR tag = UCA tag = UCO tag = UCT tag = UDE tag = UFL tag = UGO tag = UID tag = UIL tag = UIN tag = UIA tag = UJE tag = UKS tag = UKY tag = ULA tag = UME tag = UMD tag = UMA tag = UMI tag = UMN tag = UMS tag = UMO tag = UMT tag = UNE tag = UNV tag = UNG tag = UNH tag = UNJ tag = UNM tag = UNY tag = UNC tag = UND tag = UOH tag = UOK tag = UOR tag = UPA tag = URI tag = USC tag = USD tag = UTN tag = UTX tag = UUT tag = UVT tag = UVA tag = UWA tag = UWV tag = UWI tag = UWY
-		original_tag = HAW original_tag = PUE original_tag = UAL original_tag = UAK original_tag = UAZ original_tag = UAR original_tag = UCA original_tag = UCO original_tag = UCT original_tag = UDE original_tag = UFL original_tag = UGO original_tag = UID original_tag = UIL original_tag = UIN original_tag = UIA original_tag = UJE original_tag = UKS original_tag = UKY original_tag = ULA original_tag = UME original_tag = UMD original_tag = UMA original_tag = UMI original_tag = UMN original_tag = UMS original_tag = UMO original_tag = UMT original_tag = UNE original_tag = UNV original_tag = UNG original_tag = UNH original_tag = UNJ original_tag = UNM original_tag = UNY original_tag = UNC original_tag = UND original_tag = UOH original_tag = UOK original_tag = UOR original_tag = UPA original_tag = URI original_tag = USC original_tag = USD original_tag = UTN original_tag = UTX original_tag = UUT original_tag = UVT original_tag = UVA original_tag = UWA original_tag = UWV original_tag = UWI original_tag = UWY
+ tag = HAW tag = PUE
+ original_tag = HAW original_tag = PUE
 	}
 }
 is_canadian_country = {
 	OR = {
-		tag = QUE tag = ABT tag = BRC tag = MBA tag = NBR tag = NFL tag = NSC tag = ONT tag = SKC
-		original_tag = QUE original_tag = ABT original_tag = BRC original_tag = MBA original_tag = NBR original_tag = NFL original_tag = NSC original_tag = ONT original_tag = SKC
+ tag = QUE
+ original_tag = QUE
 	}
 }
 is_mexican_country = {
 	OR = {
-		tag = YUC tag = RIG tag = MCH tag = MCI tag = SON
-		original_tag = YUC original_tag = RIG original_tag = MCH original_tag = MCI original_tag = SON
+ tag = YUC tag = RIG
+ original_tag = YUC original_tag = RIG
 	}
 }
 

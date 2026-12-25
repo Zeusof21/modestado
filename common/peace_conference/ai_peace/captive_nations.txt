@@ -10,10 +10,7 @@ peace_ai_desires = {
 		OR = {
                 	original_tag = VLA
                 	original_tag = FER
-                	original_tag = SIB
                 	original_tag = CKK
-                	original_tag = KMC
-                	original_tag = TUG
                 	original_tag = YAK
                 	original_tag = BYA
                 	original_tag = EVE
@@ -30,7 +27,6 @@ peace_ai_desires = {
                 	original_tag = UDM
                 	original_tag = MEL
                 	original_tag = CHU
-                	original_tag = MRD
                 	original_tag = KAZ
                 	original_tag = KYR
                 	original_tag = KHI
@@ -47,7 +43,6 @@ peace_ai_desires = {
                 	original_tag = CIN
                 	original_tag = NOA
                 	original_tag = KBK
-                	original_tag = KCH
                 	original_tag = ABK
             	}
             }
@@ -113,9 +108,6 @@ peace_ai_desires = {
                 	original_tag = GEO
                 	original_tag = ARM
                 	original_tag = AZR
-                	original_tag = TRK
-                	original_tag = CSK
-                	original_tag = IDU
             	}
             }
             FROM.FROM.FROM = { state = 834 }
@@ -133,10 +125,7 @@ peace_ai_desires = {
 		OR = {
                 	original_tag = VLA
                 	original_tag = FER
-                	original_tag = SIB
                 	original_tag = CKK
-                	original_tag = KMC
-                	original_tag = TUG
                 	original_tag = YAK
                 	original_tag = BYA
                 	original_tag = EVE
@@ -153,7 +142,6 @@ peace_ai_desires = {
                 	original_tag = UDM
                 	original_tag = MEL
                 	original_tag = CHU
-                	original_tag = MRD
                 	original_tag = KAZ
                 	original_tag = KYR
                 	original_tag = KHI
@@ -170,7 +158,6 @@ peace_ai_desires = {
                 	original_tag = CIN
                 	original_tag = NOA
                 	original_tag = KBK
-                	original_tag = KCH
                 	original_tag = ABK
             	}
             }
@@ -228,7 +215,6 @@ peace_ai_desires = {
         enable = {
             FROM = {
 		OR = {
-                	original_tag = TRK
                 	original_tag = GEO
                 	original_tag = ARM
                 	original_tag = AZR
@@ -251,8 +237,6 @@ peace_ai_desires = {
                 	original_tag = LIT
                 	original_tag = BLR
                 	original_tag = UKR
-                	original_tag = CSK
-                	original_tag = IDU
             	}
             }
             FROM.FROM.FROM = { state = 834 }

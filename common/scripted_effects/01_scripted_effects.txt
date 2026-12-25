@@ -25,12 +25,6 @@ colony_tag_change = {
 		}
 		else_if = {
 			limit = {
-				original_tag = RHO
-			}
-			drop_cosmetic_tag = yes
-		}
-		else_if = {
-			limit = {
 				original_tag = RUT
 			}
 			drop_cosmetic_tag = yes

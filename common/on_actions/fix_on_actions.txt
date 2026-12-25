@@ -166,38 +166,9 @@ on_actions = {
 		}
 	}
 
-#Assign Liu Wenhui to Xikang if it's released - only for NCNS
 	on_release_as_free = {
 		effect = {
 			if = {
-				limit = {
-					AND = {
-						tag = XIK
-						has_dlc = "No Compromise, No Surrender"
-					}
-				}
-				SIC = {
-					SIC_liu_wenhui = { set_nationality = XIK }
-				}
-				add_field_marshal_role = {
-					character = SIC_liu_wenhui
-					traits={ harsh_leader }
-					skill=2
-					attack_skill=3
-					defense_skill=1
-					planning_skill=1
-					logistics_skill=2
-					legacy_id=-1
-				}
-
-				if = {
-					limit = {
-						has_character = SIC_liu_wenhui
-					}
-					promote_character = SIC_liu_wenhui
-				}
-			}
-			else_if = {
 				limit = {
 					tag = RUT
 				}
@@ -215,7 +186,6 @@ on_actions = {
 						original_tag = BHR
 						original_tag = FSA
 						original_tag = QAT
-						original_tag = RHO
 						original_tag = UAE
 					}
 				}
@@ -224,33 +194,6 @@ on_actions = {
 		}
 	}
 
-	# ROOT is the nation being released, FROM is the overlord
-	on_release_as_puppet = {
-		effect = {
-			if = {
-				limit = {
-					AND = {
-						tag = XIK
-						has_dlc = "No Compromise, No Surrender"
-					}
-				}
-				SIC = {
-					SIC_liu_wenhui = { set_nationality = XIK }
-				}
-				add_field_marshal_role = {
-					character = SIC_liu_wenhui
-					traits={ harsh_leader SIC_dubious_loyalty }
-					skill=2
-					attack_skill=3
-					defense_skill=1
-					planning_skill=1
-					logistics_skill=2
-					legacy_id=-1
-				}
-				retire_country_leader = yes
-			}
-		}
-	}
 
 #Revert Denmark to democratic if Germany capitulates
 	on_capitulation_immediate = {

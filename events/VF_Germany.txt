@@ -1,5 +1,4 @@
 ﻿add_namespace = fix_GER_reichskommissariats
-add_namespace = ger_banat
 
 # The Status of Crimea - event for GER
 country_event = { 
@@ -79,81 +78,3 @@ country_event = {
 }
 
 # Germany wants to establish their West Banat puppet - event for HUN or ROM
-country_event = { 
-	id = ger_banat.1
-	title = ger_banat.1.t
-	desc = ger_banat.1.d 
-	picture = GFX_report_event_fascist_speech
-
-	is_triggered_only = yes
-
-	option = { # Allow
-		name = ger_banat.1.a
-		ai_chance = {
-			base = 100
-		}
-		GER = { country_event = { id = ger_banat.2 hours = 1 } }
-	}
-
-	option = { # No
-		name = ger_banat.1.b
-		ai_chance = {
-			base = 0
-		}
-		GER = { country_event = { id = ger_banat.3 hours = 1 } }
-	}
-}
-country_event = { 
-	id = ger_banat.2
-	title = ger_banat.2.t
-	desc = ger_banat.2.d 
-	picture = GFX_report_event_fascist_speech
-
-	is_triggered_only = yes
-
-	option = {
-		name = ger_banat.2.a
-		BNT = {
-			transfer_state = 764
-			set_politics = {
-				ruling_party = fascism
-				elections_allowed = no
-			}
-		}
-		IF = {
-			limit = {
-				has_dlc = "Together for Victory"
-			}
-			GER = {
-				set_autonomy = {
-					target = BNT
-					    autonomy_state = autonomy_reichskommissariat
-					    end_wars = no
-					    end_civil_wars = no
-				}
-			}
-		}
-		IF = {
-			limit = {
-				NOT = {
-					has_dlc = "Together for Victory"
-				}
-			}
-			GER = {
-				puppet = BNT
-			}
-		}
-	}
-}
-country_event = { 
-	id = ger_banat.3
-	title = ger_banat.3.t
-	desc = ger_banat.3.d 
-	picture = GFX_report_event_fascist_speech
-
-	is_triggered_only = yes
-
-	option = {
-		name = ger_banat.3.a
-	}
-}

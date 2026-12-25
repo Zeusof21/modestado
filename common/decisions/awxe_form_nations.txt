@@ -20520,9 +20520,7 @@ formable_nations_mod_category = {
 		        original_tag = BRD		
 		        original_tag = RWA		
 		        original_tag = UGA		
-		        original_tag = ZAN		
 		        original_tag = SAF		
-		        original_tag = SWA		
 		        original_tag = LES		
 		    }
 		
@@ -26040,7 +26038,6 @@ formable_nations_mod_category = {
 		        original_tag = ICE		
 		        original_tag = GRN		
 		        original_tag = AHV		
-		        original_tag = FAR		
 		        original_tag = EST		
 		        original_tag = LAT		
 		        original_tag = LIT		

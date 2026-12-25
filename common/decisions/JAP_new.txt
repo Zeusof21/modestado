@@ -154,7 +154,6 @@ JAP_northern_expansion = {
 			655 = {
 				remove_core_of = SOV
 				remove_core_of = FER
-				remove_core_of = SIB
 			}
 
 			hidden_effect = {
