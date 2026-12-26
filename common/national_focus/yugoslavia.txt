@@ -877,7 +877,6 @@
 		icon = GFX_focus_YUG_safeguard_bosnia
 		prerequisite = { focus = YUG_united_autonomous_croatia focus = YUG_devolved_croatia }
 		mutually_exclusive = { focus = YUG_divide_bosnia }
-		mutually_exclusive = { focus = YUG_dissolve_bosnia }
 		x = 0
 		y = 1
 		relative_position_id = YUG_united_autonomous_croatia
@@ -988,7 +987,6 @@
 		icon = GFX_focus_YUG_divide_bosnia
 		prerequisite = { focus = YUG_united_autonomous_croatia focus = YUG_devolved_croatia }
 		mutually_exclusive = { focus = YUG_safeguard_bosnia }
-		mutually_exclusive = { focus = YUG_dissolve_bosnia }
 		x = 0
 		y = 1
 		relative_position_id = YUG_devolved_croatia
@@ -1276,7 +1274,7 @@
 		id = YUG_banat_for_support
 		icon = GFX_focus_generic_concessions
 		prerequisite = { focus = YUG_dissolve_serbia }
-		prerequisite = { focus = YUG_safeguard_bosnia focus = YUG_divide_bosnia focus = YUG_dissolve_bosnia }
+		prerequisite = { focus = YUG_safeguard_bosnia focus = YUG_divide_bosnia }
 		mutually_exclusive = { focus = YUG_autonomous_transylvania focus = YUG_fortify_banat }
 		x = 0
 		y = 1
@@ -1375,7 +1373,7 @@
 		id = YUG_autonomous_transylvania
 		icon = GFX_goal_YUG_vojvodina
 		prerequisite = { focus = YUG_dissolve_serbia }
-		prerequisite = { focus = YUG_safeguard_bosnia focus = YUG_divide_bosnia focus = YUG_dissolve_bosnia }
+		prerequisite = { focus = YUG_safeguard_bosnia focus = YUG_divide_bosnia }
 		mutually_exclusive = { focus = YUG_banat_for_support focus = YUG_fortify_banat }
 		x = 2
 		y = 1
@@ -1531,7 +1529,7 @@
 		id = YUG_fortify_banat
 		icon = GFX_goal_generic_fortify_city
 		prerequisite = { focus = YUG_dissolve_serbia }
-		prerequisite = { focus = YUG_safeguard_bosnia focus = YUG_divide_bosnia focus = YUG_dissolve_bosnia }
+		prerequisite = { focus = YUG_safeguard_bosnia focus = YUG_divide_bosnia }
 		mutually_exclusive = { focus = YUG_autonomous_transylvania focus = YUG_banat_for_support }
 		x = -2
 		y = 1

@@ -391,7 +391,7 @@ units= {
 		### ATLANTIC SUBMARINES ###
 		task_force = {					
 			name = "2nd Submarine Squadron"			# CO: Edwards		
-			location = 6909 # New Haven, CT
+			location = 9832 # New London, CT
 			# 4th Submarine Division			
 			ship = { name = "USS R-2" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = USA version_name = "S Class" } } }
 			ship = { name = "USS R-4" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = USA version_name = "S Class" } } }
